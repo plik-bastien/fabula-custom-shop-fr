@@ -1,0 +1,27 @@
+require('./build-icons.cjs');
+const fs=require('node:fs');
+const path=require('node:path');
+// Normal builds use the versioned JSON. Refreshing book data is an explicit task;
+// installing or updating the app never requires the original PDFs.
+const catalogue=JSON.parse(fs.readFileSync(path.join(__dirname,'data/equipements.json'),'utf8'));
+fs.writeFileSync(path.join(__dirname,'shop-data.js'),'globalThis.FabulaShopData='+JSON.stringify(catalogue).replace(/</g,'\\u003c')+';\n');
+if(!fs.existsSync(path.join(__dirname,'data/objets-crees.json')))fs.writeFileSync(path.join(__dirname,'data/objets-crees.json'),'{"schemaVersion":1,"entries":[]}\n');
+let html=fs.readFileSync(path.join(__dirname,'index.html'),'utf8');
+html=html.replace('<!-- merchant-ui -->',()=>fs.readFileSync(path.join(__dirname,'merchant-ui.html'),'utf8'));
+html=html.replace('<!-- server-ui -->',()=>fs.readFileSync(path.join(__dirname,'server-ui.html'),'utf8'));
+html=html.replace('<link rel="stylesheet" href="style.css">',()=>'<style>'+fs.readFileSync(path.join(__dirname,'style.css'),'utf8')+'</style>');
+html=html.replace('<link rel="stylesheet" href="book-style.css">',()=>'<style>'+fs.readFileSync(path.join(__dirname,'book-style.css'),'utf8')+'</style>');
+for(const name of ['engine.js','bonus-complete.js','app.js','book-icon-data.js','icon-effects.js','item-image.js','basket.js','shop-data.js','server.js','shop.js','merchant-model.js','merchants.js'])html=html.replace('<script src="'+name+'"></script>',()=>'<script>'+fs.readFileSync(path.join(__dirname,name),'utf8')+'</script>');
+const dist=path.join(__dirname,'dist'),legacy=fs.existsSync(path.resolve(__dirname,'../../base-connaissances'));
+const output=legacy?path.resolve(__dirname,'../../output/atelier-fabula.html'):path.join(dist,'atelier-fabula.html');
+fs.mkdirSync(path.dirname(output),{recursive:true});fs.writeFileSync(output,html);const detailed=path.join(path.dirname(output),'atelier-fabula-detaille.html');fs.writeFileSync(detailed,html);const visuals=path.join(path.dirname(output),'atelier-fabula-visuels.html');fs.writeFileSync(visuals,html);console.log(output);console.log(detailed);console.log(visuals);
+const ftp=dist;fs.mkdirSync(path.join(ftp,'data'),{recursive:true});fs.writeFileSync(path.join(ftp,'index.html'),html);for(const file of ['equipements.json','objets-crees.json'])fs.copyFileSync(path.join(__dirname,'data',file),path.join(ftp,'data',file));
+fs.cpSync(path.join(__dirname,'assets/catalogue-icons'),path.join(ftp,'assets/catalogue-icons'),{recursive:true});
+fs.mkdirSync(path.join(ftp,'api/storage'),{recursive:true});for(const file of ['index.php','config.example.php'])fs.copyFileSync(path.join(__dirname,'api',file),path.join(ftp,'api',file));for(const file of ['.htaccess','index.php'])fs.copyFileSync(path.join(__dirname,'api/storage',file),path.join(ftp,'api/storage',file));
+if(fs.existsSync(path.join(__dirname,'api/config.local.php'))&&!fs.existsSync(path.join(ftp,'api/config.local.php')))fs.copyFileSync(path.join(__dirname,'api/config.local.php'),path.join(ftp,'api/config.local.php'));
+fs.copyFileSync(path.join(__dirname,'FTP.md'),path.join(ftp,'LIRE-MOI.txt'));
+fs.copyFileSync(path.join(__dirname,'README.md'),path.join(ftp,'README.md'));fs.cpSync(path.join(__dirname,'docs'),path.join(ftp,'docs'),{recursive:true});fs.mkdirSync(path.join(ftp,'tools'),{recursive:true});fs.copyFileSync(path.join(__dirname,'tools/create-admin.php'),path.join(ftp,'tools/create-admin.php'));
+const bookHtml=html.replace('<title>L’Atelier · Forge et boutique</title>','<title>L’Atelier · Essai style du livre</title>').replace('VOTRE ÉTABLI DE FORGEAGE','FABULA ULTIMA · ATELIER').replace(/<h1>[\s\S]*?<\/h1>/,'<h1>Équipements</h1>').replace('</body>','<script>setMode("shop");</script></body>');
+fs.writeFileSync(path.join(path.dirname(output),'atelier-fabula-style-livre.html'),bookHtml);fs.writeFileSync(path.join(ftp,'essai-style-livre.html'),bookHtml);
+if(legacy)fs.cpSync(dist,path.resolve(__dirname,'../../output/atelier-fabula-ftp'),{recursive:true,filter:src=>!(/[/\\]api[/\\]storage[/\\].+\.(json|lock)$/.test(src))});
+console.log('Prêt pour FTP : '+ftp);

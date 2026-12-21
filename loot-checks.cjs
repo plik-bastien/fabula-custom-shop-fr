@@ -1,0 +1,8 @@
+const assert=require('node:assert/strict');require('./loot-engine.js');const L=global.FabulaLoot;
+assert.equal(L.monsters.length,20);
+for(const m of L.monsters){const drops=L.drops(m);assert.equal(drops[0].chance,100);assert.ok(drops.every(d=>d.name&&d.chance>0&&d.chance<=100));assert.equal(drops.some(d=>d.rarity==='Très rare'),['puissant','legendaire'].includes(m.tier));const low=L.generate([{id:m.id,quantity:1}],()=>0),high=L.generate([{id:m.id,quantity:1}],()=>0.99999);assert.equal(low.items.length,drops.length);assert.equal(high.items.length,1);const [n,d,k]=L.tiers[m.tier].dice;assert.equal(low.items[0].quantity,n+k);assert.equal(high.items[0].quantity,n*d+k);assert.equal(low.total,low.items.reduce((s,x)=>s+x.quantity*x.unitValue,0));}
+const wolf=L.generate([{id:'loup',quantity:2}],()=>0);assert.equal(wolf.count,2);assert.equal(wolf.items.find(x=>x.rarity==='Commun').quantity,2);assert.equal(wolf.items.find(x=>x.rarity==='Rare').quantity,2);assert.equal(wolf.items.some(x=>x.rarity==='Très rare'),false);
+assert.throws(()=>L.generate([]));assert.throws(()=>L.generate([{id:'absent',quantity:1}]));assert.throws(()=>L.generate([{id:'loup',quantity:1.5}]));assert.throws(()=>L.generate([{id:'loup',quantity:51}]));assert.throws(()=>L.generate([{id:'loup',quantity:50},{id:'rat',quantity:50},{id:'dragon',quantity:1}]));
+const values=[0,0.299,0.099];let i=0;assert.equal(L.generate([{id:'loup',quantity:1}],()=>values[i++]).items.length,3);
+const failValues=[0,0.30,0.10];i=0;assert.equal(L.generate([{id:'loup',quantity:1}],()=>failValues[i++]).items.length,1);
+console.log('Catalogue, raretés par puissance, quantités, seuils d100, agrégation et limites : OK.');

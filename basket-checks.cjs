@@ -1,0 +1,25 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
+const {pathToFileURL}=require('node:url'),{chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
+(async()=>{const browser=await chromium.launch({headless:true,channel:'chrome'});try{
+ const page=await browser.newPage({viewport:{width:1440,height:1000}}),errors=[];page.on('pageerror',e=>errors.push(e.message));
+ await page.goto(pathToFileURL(path.resolve(__dirname,'../../output/atelier-fabula.html')).href);
+ await page.locator('#name').fill('Étoiles jumelles');await page.locator('#save').click();await page.locator('#addToBasket').click();
+ await page.locator('#base').selectOption('arc');await page.locator('#name').fill('Arc des rafales');await page.locator('#precision').check();await page.locator('#quality').selectOption('pierce');await page.locator('#addToBasket').click();
+ await page.locator('#type').selectOption('armor');await page.locator('#base').selectOption('acier');await page.locator('#qualityOrigin').selectOption('maison');await page.locator('#quality').selectOption('armor-def-1');await page.locator('#name').fill('Garde d’acier');await page.locator('#addToBasket').click();
+ await page.locator('#name').fill('Changement non ajouté');await page.locator('[data-mode="basket"]').click();
+ assert.equal(await page.locator('.basketrow').count(),3);assert.equal(await page.locator('.basketrow h3').first().innerText(),'Étoiles jumelles');assert.match(await page.locator('.basketrow').first().innerText(),/1\s?400 z/);
+ await page.locator('[data-basket-move="2"][data-direction="-1"]').click();assert.equal(await page.locator('.basketrow h3').nth(1).innerText(),'Garde d’acier');
+ await page.locator('#generateBasketImage').click();await page.waitForFunction(()=>!document.getElementById('downloadItemImage').disabled);
+ assert.equal(await page.locator('.imageHotspot').count(),3);assert.match(await page.locator('[data-visual-index="1"]').getAttribute('aria-label'),/Garde d’acier/);
+ assert.equal(await page.locator('[data-visual-index="1"]').getAttribute('data-visual-id'),'acier');await page.locator('[data-visual-index="1"]').click();assert.equal(await page.locator('#iconCarousel .iconChoice').count(),9);await page.locator('[data-icon-id="brigandine"]').click();await page.waitForFunction(()=>!document.getElementById('downloadItemImage').disabled);
+ const dims=await page.locator('#itemImagePreview').evaluate(img=>({width:img.naturalWidth,height:img.naturalHeight}));assert.equal(dims.width,1600);assert.ok(dims.height>450);
+ const topColor=await page.locator('#itemImagePreview').evaluate(img=>{const c=document.createElement('canvas');c.width=img.naturalWidth;c.height=img.naturalHeight;const g=c.getContext('2d');g.drawImage(img,0,0);return [...g.getImageData(300,10,1,1).data];});assert.deepEqual(topColor,[231,239,232,255]);
+ const dl=page.waitForEvent('download');await page.locator('#downloadItemImage').click();const file=await dl;assert.equal(file.suggestedFilename(),'panier-equipements.png');fs.copyFileSync(await file.path(),path.resolve(__dirname,'../../output/exemple-panier-equipements.png'));
+ await page.locator('#closeItemImage').click();await page.reload();await page.locator('[data-mode="basket"]').click();assert.equal(await page.locator('.basketrow').count(),3);assert.equal(await page.locator('.basketrow h3').nth(1).innerText(),'Garde d’acier');
+ await page.locator('#generateBasketImage').click();await page.waitForFunction(()=>!document.getElementById('downloadItemImage').disabled);assert.equal(await page.locator('[data-visual-index="1"]').getAttribute('data-visual-id'),'brigandine');await page.locator('#closeItemImage').click();
+ await page.locator('.basketIconButton').nth(1).click();assert.ok(await page.locator('#iconPickerDialog').isVisible());assert.equal(await page.locator('#itemImageDialog').evaluate(x=>x.open),false);assert.equal(await page.locator('.iconChoice[aria-pressed="true"]').getAttribute('data-icon-id'),'brigandine');await page.locator('[data-icon-id="acier"]').click();assert.equal(await page.locator('#iconPickerDialog').evaluate(x=>x.open),false);await page.setViewportSize({width:390,height:844});await page.screenshot({path:path.resolve(__dirname,'../../output/atelier-panier-mobile.png'),fullPage:true});assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+ await page.locator('.basketrow [data-basket-remove]').first().click();assert.equal(await page.locator('.basketrow').count(),2);
+ await page.locator('[data-mode="collection"]').click();await page.locator('[data-add-saved-basket]').click();assert.ok(await page.locator('#basket').isVisible());assert.equal(await page.locator('.basketrow').count(),3);
+ await page.locator('#clearBasket').click();assert.equal(await page.locator('.basketrow').count(),0);assert.ok(await page.locator('#generateBasketImage').isDisabled());assert.deepEqual(errors,[]);
+ console.log('Panier : instantanés, ordre, image commune sans en-tête, visuels, persistance, fiches, suppression et mobile : OK.');
+}finally{await browser.close();}})().catch(e=>{console.error(e);process.exit(1);});

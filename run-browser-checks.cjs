@@ -1,0 +1,5 @@
+const fs=require('node:fs'),path=require('node:path'),{spawnSync,execFileSync}=require('node:child_process');
+const env={...process.env};
+if(!env.PLAYWRIGHT_MODULE){try{env.PLAYWRIGHT_MODULE=require.resolve('playwright');}catch{if(process.platform==='win32'){try{const poppler=execFileSync('where.exe',['pdftoppm'],{encoding:'utf8',windowsHide:true}).trim().split(/\r?\n/)[0],runtime=poppler.replace(/\\dependencies\\.*$/,'');const modulePath=path.join(runtime,'dependencies/node/node_modules/playwright');if(fs.existsSync(modulePath))env.PLAYWRIGHT_MODULE=modulePath;}catch{}}}}
+if(!env.PLAYWRIGHT_MODULE){console.error('Playwright introuvable. Installez-le avec npm install --no-save playwright ou définissez PLAYWRIGHT_MODULE.');process.exit(1);}
+for(const file of ['none-menu-checks.cjs','resource-checks.cjs','shop-checks.cjs','catalogue-icon-checks.cjs','server-checks.cjs']){const result=spawnSync(process.execPath,[path.join(__dirname,file)],{stdio:'inherit',env,windowsHide:true});if(result.status!==0)process.exit(result.status||1);}

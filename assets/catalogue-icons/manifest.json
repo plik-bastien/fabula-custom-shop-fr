@@ -1,0 +1,4967 @@
+{
+  "version": 1,
+  "icons": [
+    {
+      "id": "arbalete",
+      "itemId": "s15-131-0",
+      "name": "Arbalète",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 130,
+      "physicalPage": 131,
+      "file": "s15-131-0.png",
+      "pdfImage": "/Im0",
+      "x": 59.119096549999995,
+      "y": 470.64934375
+    },
+    {
+      "id": "arc",
+      "itemId": "s15-131-1",
+      "name": "Arc court",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 130,
+      "physicalPage": 131,
+      "file": "s15-131-1.png",
+      "pdfImage": "/Im1",
+      "x": 59.11908885,
+      "y": 436.14845875000003
+    },
+    {
+      "id": "baton",
+      "itemId": "s15-131-2",
+      "name": "Bâton",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 130,
+      "physicalPage": 131,
+      "file": "s15-131-2.png",
+      "pdfImage": "/Im2",
+      "x": 59.119085049999995,
+      "y": 384.51833175
+    },
+    {
+      "id": "grimoire",
+      "itemId": "s15-131-3",
+      "name": "Grimoire",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 130,
+      "physicalPage": 131,
+      "file": "s15-131-3.png",
+      "pdfImage": "/Im3",
+      "x": 59.11910415,
+      "y": 349.74159835
+    },
+    {
+      "id": "pistolet",
+      "itemId": "s15-131-4",
+      "name": "Pistolet",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 130,
+      "physicalPage": 131,
+      "file": "s15-131-4.png",
+      "pdfImage": "/Im4",
+      "x": 59.11910415,
+      "y": 298.00173025000004
+    },
+    {
+      "id": "chaine",
+      "itemId": "s15-131-5",
+      "name": "Chaîne-fouet",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 130,
+      "physicalPage": 131,
+      "file": "s15-131-5.png",
+      "pdfImage": "/Im5",
+      "x": 59.11910035,
+      "y": 246.26714155000002
+    },
+    {
+      "id": "dague",
+      "itemId": "s15-131-6",
+      "name": "Dague en acier",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 130,
+      "physicalPage": 131,
+      "file": "s15-131-6.png",
+      "pdfImage": "/Im6",
+      "x": 59.11910415,
+      "y": 194.90753775000002
+    },
+    {
+      "id": "poing",
+      "itemId": "s15-131-7",
+      "name": "Coup-de-poing en fer",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 130,
+      "physicalPage": 131,
+      "file": "s15-131-7.png",
+      "pdfImage": "/Im8",
+      "x": 59.11908885,
+      "y": 98.06841115
+    },
+    {
+      "id": "book-s15-131-extra-7",
+      "itemId": "s15-131-extra-7",
+      "name": "Arme improvisée (corps à corps)",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 130,
+      "physicalPage": 131,
+      "file": "s15-131-extra-7.png",
+      "pdfImage": "/Im7",
+      "x": 59.11908885,
+      "y": 137.96483445
+    },
+    {
+      "id": "book-s15-131-extra-9",
+      "itemId": "s15-131-extra-9",
+      "name": "Main nue",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 130,
+      "physicalPage": 131,
+      "file": "s15-131-extra-9.png",
+      "pdfImage": "/Im9",
+      "x": 59.11908885,
+      "y": 63.56752615
+    },
+    {
+      "id": "epee2",
+      "itemId": "s15-132-0",
+      "name": "Épée à deux mains",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 131,
+      "physicalPage": 132,
+      "file": "s15-132-0.png",
+      "pdfImage": "/Im0",
+      "x": 73.29233715,
+      "y": 470.27437425
+    },
+    {
+      "id": "epee",
+      "itemId": "s15-132-1",
+      "name": "Épée de bronze",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 131,
+      "physicalPage": 132,
+      "file": "s15-132-1.png",
+      "pdfImage": "/Im1",
+      "x": 73.29236765,
+      "y": 435.77348925
+    },
+    {
+      "id": "katana",
+      "itemId": "s15-132-2",
+      "name": "Katana",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 131,
+      "physicalPage": 132,
+      "file": "s15-132-2.png",
+      "pdfImage": "/Im2",
+      "x": 73.29238295,
+      "y": 401.27263475
+    },
+    {
+      "id": "rapiere",
+      "itemId": "s15-132-3",
+      "name": "Rapière",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 131,
+      "physicalPage": 132,
+      "file": "s15-132-3.png",
+      "pdfImage": "/Im3",
+      "x": 73.29236765,
+      "y": 366.77174975
+    },
+    {
+      "id": "shuriken",
+      "itemId": "s15-132-4",
+      "name": "Shuriken",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 131,
+      "physicalPage": 132,
+      "file": "s15-132-4.png",
+      "pdfImage": "/Im5",
+      "x": 73.29238295,
+      "y": 269.37016895
+    },
+    {
+      "id": "lance",
+      "itemId": "s15-132-5",
+      "name": "Lance légère",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 131,
+      "physicalPage": 132,
+      "file": "s15-132-5.png",
+      "pdfImage": "/Im6",
+      "x": 73.29237535,
+      "y": 217.63551925000002
+    },
+    {
+      "id": "lance2",
+      "itemId": "s15-132-6",
+      "name": "Lance lourde",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 131,
+      "physicalPage": 132,
+      "file": "s15-132-6.png",
+      "pdfImage": "/Im7",
+      "x": 73.29237915,
+      "y": 183.13466475
+    },
+    {
+      "id": "hache2",
+      "itemId": "s15-132-7",
+      "name": "Hache de guerre",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 131,
+      "physicalPage": 132,
+      "file": "s15-132-7.png",
+      "pdfImage": "/Im8",
+      "x": 73.29236005,
+      "y": 131.21256085000002
+    },
+    {
+      "id": "hache",
+      "itemId": "s15-132-8",
+      "name": "Hache large",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 131,
+      "physicalPage": 132,
+      "file": "s15-132-8.png",
+      "pdfImage": "/Im9",
+      "x": 73.29236765,
+      "y": 96.71166065
+    },
+    {
+      "id": "marteau",
+      "itemId": "s15-132-9",
+      "name": "Marteau de fer",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 131,
+      "physicalPage": 132,
+      "file": "s15-132-9.png",
+      "pdfImage": "/Im10",
+      "x": 73.29237915,
+      "y": 62.210806149999996
+    },
+    {
+      "id": "book-s15-132-extra-4",
+      "itemId": "s15-132-extra-4",
+      "name": "Arme improvisée (distance)",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 131,
+      "physicalPage": 132,
+      "file": "s15-132-extra-4.png",
+      "pdfImage": "/Im4",
+      "x": 73.29237309999999,
+      "y": 309.45407159999996
+    },
+    {
+      "id": "soie",
+      "itemId": "s15-133-0",
+      "name": "Chemise en soie",
+      "type": "armor",
+      "types": [
+        "armor"
+      ],
+      "source": "S15",
+      "page": 132,
+      "physicalPage": 133,
+      "file": "s15-133-0.png",
+      "pdfImage": "/Im1",
+      "x": 59.135823949999995,
+      "y": 427.58074025
+    },
+    {
+      "id": "voyage",
+      "itemId": "s15-133-1",
+      "name": "Tenue de voyage",
+      "type": "armor",
+      "types": [
+        "armor"
+      ],
+      "source": "S15",
+      "page": 132,
+      "physicalPage": 133,
+      "file": "s15-133-1.png",
+      "pdfImage": "/Im2",
+      "x": 59.135823949999995,
+      "y": 393.48821095
+    },
+    {
+      "id": "combat",
+      "itemId": "s15-133-2",
+      "name": "Tunique de combat",
+      "type": "armor",
+      "types": [
+        "armor"
+      ],
+      "source": "S15",
+      "page": 132,
+      "physicalPage": 133,
+      "file": "s15-133-2.png",
+      "pdfImage": "/Im3",
+      "x": 59.135823949999995,
+      "y": 359.39571215
+    },
+    {
+      "id": "sage",
+      "itemId": "s15-133-3",
+      "name": "Robe de sage",
+      "type": "armor",
+      "types": [
+        "armor"
+      ],
+      "source": "S15",
+      "page": 132,
+      "physicalPage": 133,
+      "file": "s15-133-3.png",
+      "pdfImage": "/Im4",
+      "x": 59.135823949999995,
+      "y": 325.30318285
+    },
+    {
+      "id": "brigandine",
+      "itemId": "s15-133-4",
+      "name": "Brigandine",
+      "type": "armor",
+      "types": [
+        "armor"
+      ],
+      "source": "S15",
+      "page": 132,
+      "physicalPage": 133,
+      "file": "s15-133-4.png",
+      "pdfImage": "/Im5",
+      "x": 59.135823949999995,
+      "y": 290.98570845
+    },
+    {
+      "id": "bronze",
+      "itemId": "s15-133-5",
+      "name": "Plates de bronze",
+      "type": "armor",
+      "types": [
+        "armor"
+      ],
+      "source": "S15",
+      "page": 132,
+      "physicalPage": 133,
+      "file": "s15-133-5.png",
+      "pdfImage": "/Im6",
+      "x": 59.135823949999995,
+      "y": 257.19328905
+    },
+    {
+      "id": "runiques",
+      "itemId": "s15-133-6",
+      "name": "Plates runiques",
+      "type": "armor",
+      "types": [
+        "armor"
+      ],
+      "source": "S15",
+      "page": 132,
+      "physicalPage": 133,
+      "file": "s15-133-6.png",
+      "pdfImage": "/Im7",
+      "x": 59.135823949999995,
+      "y": 222.83838485
+    },
+    {
+      "id": "acier",
+      "itemId": "s15-133-7",
+      "name": "Plates d’acier",
+      "type": "armor",
+      "types": [
+        "armor"
+      ],
+      "source": "S15",
+      "page": 132,
+      "physicalPage": 133,
+      "file": "s15-133-7.png",
+      "pdfImage": "/Im8",
+      "x": 59.135823949999995,
+      "y": 188.07843615000002
+    },
+    {
+      "id": "book-s15-133-extra-0",
+      "itemId": "s15-133-extra-0",
+      "name": "Aucune armure",
+      "type": "armor",
+      "types": [
+        "armor"
+      ],
+      "source": "S15",
+      "page": 132,
+      "physicalPage": 133,
+      "file": "s15-133-extra-0.png",
+      "pdfImage": "/Im0",
+      "x": 59.135823949999995,
+      "y": 461.67326955
+    },
+    {
+      "id": "bouclier",
+      "itemId": "s15-134-0",
+      "name": "Bouclier de bronze",
+      "type": "shield",
+      "types": [
+        "shield"
+      ],
+      "source": "S15",
+      "page": 133,
+      "physicalPage": 134,
+      "file": "s15-134-0.png",
+      "pdfImage": "/Im0",
+      "x": 73.30910655,
+      "y": 464.00786425
+    },
+    {
+      "id": "bouclierRune",
+      "itemId": "s15-134-1",
+      "name": "Bouclier runique",
+      "type": "shield",
+      "types": [
+        "shield"
+      ],
+      "source": "S15",
+      "page": 133,
+      "physicalPage": 134,
+      "file": "s15-134-1.png",
+      "pdfImage": "/Im1",
+      "x": 73.30910655,
+      "y": 429.69038985000003
+    },
+    {
+      "id": "book-s15-271-0",
+      "itemId": "s15-271-0",
+      "name": "Arbalète de poing",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 270,
+      "physicalPage": 271,
+      "file": "s15-271-0.png",
+      "pdfImage": "/Im0",
+      "x": 59.11909275,
+      "y": 461.01039715
+    },
+    {
+      "id": "book-s15-271-1",
+      "itemId": "s15-271-1",
+      "name": "Arc composite",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 270,
+      "physicalPage": 271,
+      "file": "s15-271-1.png",
+      "pdfImage": "/Im1",
+      "x": 59.11910035,
+      "y": 426.25951215000003
+    },
+    {
+      "id": "book-s15-271-2",
+      "itemId": "s15-271-2",
+      "name": "Brise-siège",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 270,
+      "physicalPage": 271,
+      "file": "s15-271-2.png",
+      "pdfImage": "/Im2",
+      "x": 59.119085049999995,
+      "y": 391.75865765000003
+    },
+    {
+      "id": "book-s15-271-3",
+      "itemId": "s15-271-3",
+      "name": "Yoichi",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 270,
+      "physicalPage": 271,
+      "file": "s15-271-3.png",
+      "pdfImage": "/Im3",
+      "x": 59.11909275,
+      "y": 357.25777265
+    },
+    {
+      "id": "book-s15-271-4",
+      "itemId": "s15-271-4",
+      "name": "Arc-tonnerre",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 270,
+      "physicalPage": 271,
+      "file": "s15-271-4.png",
+      "pdfImage": "/Im4",
+      "x": 59.119085049999995,
+      "y": 322.75691815
+    },
+    {
+      "id": "book-s15-271-5",
+      "itemId": "s15-271-5",
+      "name": "Arc de pillard",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 270,
+      "physicalPage": 271,
+      "file": "s15-271-5.png",
+      "pdfImage": "/Im5",
+      "x": 59.119085049999995,
+      "y": 287.67330005
+    },
+    {
+      "id": "book-s15-271-6",
+      "itemId": "s15-271-6",
+      "name": "Arbalète Gatling",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 270,
+      "physicalPage": 271,
+      "file": "s15-271-6.png",
+      "pdfImage": "/Im6",
+      "x": 59.119085049999995,
+      "y": 236.54540085000002
+    },
+    {
+      "id": "book-s15-271-7",
+      "itemId": "s15-271-7",
+      "name": "Arc piège-à-dragon",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 270,
+      "physicalPage": 271,
+      "file": "s15-271-7.png",
+      "pdfImage": "/Im7",
+      "x": 59.11910035,
+      "y": 195.96181325
+    },
+    {
+      "id": "book-s15-271-8",
+      "itemId": "s15-271-8",
+      "name": "Jalousie glaciale",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 270,
+      "physicalPage": 271,
+      "file": "s15-271-8.png",
+      "pdfImage": "/Im8",
+      "x": 59.11909275,
+      "y": 148.66042165000002
+    },
+    {
+      "id": "book-s15-271-9",
+      "itemId": "s15-271-9",
+      "name": "Œil de Gorgone",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 270,
+      "physicalPage": 271,
+      "file": "s15-271-9.png",
+      "pdfImage": "/Im9",
+      "x": 59.11910035,
+      "y": 101.94173264999999
+    },
+    {
+      "id": "book-s15-271-10",
+      "itemId": "s15-271-10",
+      "name": "Artemis",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 270,
+      "physicalPage": 271,
+      "file": "s15-271-10.png",
+      "pdfImage": "/Im10",
+      "x": 59.11905455,
+      "y": 67.06062915
+    },
+    {
+      "id": "book-s15-272-0",
+      "itemId": "s15-272-0",
+      "name": "Masse d’armes bénie",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 271,
+      "physicalPage": 272,
+      "file": "s15-272-0.png",
+      "pdfImage": "/Im0",
+      "x": 73.29233715,
+      "y": 460.62459395
+    },
+    {
+      "id": "book-s15-272-1",
+      "itemId": "s15-272-1",
+      "name": "Encyclopédie",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 271,
+      "physicalPage": 272,
+      "file": "s15-272-1.png",
+      "pdfImage": "/Im1",
+      "x": 73.29235245,
+      "y": 425.10222455
+    },
+    {
+      "id": "book-s15-272-2",
+      "itemId": "s15-272-2",
+      "name": "Ars Goetia",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 271,
+      "physicalPage": 272,
+      "file": "s15-272-2.png",
+      "pdfImage": "/Im2",
+      "x": 73.29233715,
+      "y": 389.63286425
+    },
+    {
+      "id": "book-s15-272-3",
+      "itemId": "s15-272-3",
+      "name": "Férule",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 271,
+      "physicalPage": 272,
+      "file": "s15-272-3.png",
+      "pdfImage": "/Im3",
+      "x": 73.29235245,
+      "y": 342.52812795
+    },
+    {
+      "id": "book-s15-272-4",
+      "itemId": "s15-272-4",
+      "name": "Sceptre de tyran",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 271,
+      "physicalPage": 272,
+      "file": "s15-272-4.png",
+      "pdfImage": "/Im4",
+      "x": 73.29238295,
+      "y": 307.06871625
+    },
+    {
+      "id": "book-s15-272-5",
+      "itemId": "s15-272-5",
+      "name": "Culte des goules",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 271,
+      "physicalPage": 272,
+      "file": "s15-272-5.png",
+      "pdfImage": "/Im5",
+      "x": 73.29236765,
+      "y": 259.77721235
+    },
+    {
+      "id": "book-s15-272-6",
+      "itemId": "s15-272-6",
+      "name": "Caducée",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 271,
+      "physicalPage": 272,
+      "file": "s15-272-6.png",
+      "pdfImage": "/Im6",
+      "x": 73.29236765,
+      "y": 212.47548505
+    },
+    {
+      "id": "book-s15-272-7",
+      "itemId": "s15-272-7",
+      "name": "Necronomicon",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 271,
+      "physicalPage": 272,
+      "file": "s15-272-7.png",
+      "pdfImage": "/Im7",
+      "x": 73.29236765,
+      "y": 166.58409715000002
+    },
+    {
+      "id": "book-s15-272-8",
+      "itemId": "s15-272-8",
+      "name": "Livre jaune",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 271,
+      "physicalPage": 272,
+      "file": "s15-272-8.png",
+      "pdfImage": "/Im8",
+      "x": 73.29236765,
+      "y": 119.86540815
+    },
+    {
+      "id": "book-s15-272-9",
+      "itemId": "s15-272-9",
+      "name": "Bâton de rafflésie",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 271,
+      "physicalPage": 272,
+      "file": "s15-272-9.png",
+      "pdfImage": "/Im9",
+      "x": 73.29236385,
+      "y": 84.78182054999999
+    },
+    {
+      "id": "book-s15-273-0",
+      "itemId": "s15-273-0",
+      "name": "Revolver",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 272,
+      "physicalPage": 273,
+      "file": "s15-273-0.png",
+      "pdfImage": "/Im0",
+      "x": 59.11909275,
+      "y": 462.42772505
+    },
+    {
+      "id": "book-s15-273-1",
+      "itemId": "s15-273-1",
+      "name": "Istinggar",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 272,
+      "physicalPage": 273,
+      "file": "s15-273-1.png",
+      "pdfImage": "/Im1",
+      "x": 59.11910035,
+      "y": 430.51149585
+    },
+    {
+      "id": "book-s15-273-2",
+      "itemId": "s15-273-2",
+      "name": "Calibre magique",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 272,
+      "physicalPage": 273,
+      "file": "s15-273-2.png",
+      "pdfImage": "/Im2",
+      "x": 59.119085049999995,
+      "y": 392.44362475
+    },
+    {
+      "id": "book-s15-273-3",
+      "itemId": "s15-273-3",
+      "name": "Pistolet diamant",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 272,
+      "physicalPage": 273,
+      "file": "s15-273-3.png",
+      "pdfImage": "/Im3",
+      "x": 59.11907745,
+      "y": 354.37572315
+    },
+    {
+      "id": "book-s15-273-4",
+      "itemId": "s15-273-4",
+      "name": "Chasseur de têtes",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 272,
+      "physicalPage": 273,
+      "file": "s15-273-4.png",
+      "pdfImage": "/Im4",
+      "x": 59.11910035,
+      "y": 320.70943285
+    },
+    {
+      "id": "book-s15-273-5",
+      "itemId": "s15-273-5",
+      "name": "Pistolet comète",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 272,
+      "physicalPage": 273,
+      "file": "s15-273-5.png",
+      "pdfImage": "/Im5",
+      "x": 59.11910035,
+      "y": 276.49886155
+    },
+    {
+      "id": "book-s15-273-6",
+      "itemId": "s15-273-6",
+      "name": "Canon bunker",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 272,
+      "physicalPage": 273,
+      "file": "s15-273-6.png",
+      "pdfImage": "/Im6",
+      "x": 59.11911555,
+      "y": 244.83266285000002
+    },
+    {
+      "id": "book-s15-273-7",
+      "itemId": "s15-273-7",
+      "name": "Alchimousquet",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 272,
+      "physicalPage": 273,
+      "file": "s15-273-7.png",
+      "pdfImage": "/Im7",
+      "x": 59.11911555,
+      "y": 211.16637255
+    },
+    {
+      "id": "book-s15-273-8",
+      "itemId": "s15-273-8",
+      "name": "Calamité",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 272,
+      "physicalPage": 273,
+      "file": "s15-273-8.png",
+      "pdfImage": "/Im8",
+      "x": 59.11910795,
+      "y": 161.45580125
+    },
+    {
+      "id": "book-s15-273-9",
+      "itemId": "s15-273-9",
+      "name": "Calibre glaçant",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 272,
+      "physicalPage": 273,
+      "file": "s15-273-9.png",
+      "pdfImage": "/Im9",
+      "x": 59.11910035,
+      "y": 124.28957205
+    },
+    {
+      "id": "book-s15-273-10",
+      "itemId": "s15-273-10",
+      "name": "Quatermain",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 272,
+      "physicalPage": 273,
+      "file": "s15-273-10.png",
+      "pdfImage": "/Im10",
+      "x": 59.119085049999995,
+      "y": 90.62331225
+    },
+    {
+      "id": "book-s15-274-0",
+      "itemId": "s15-274-0",
+      "name": "Vieux Fouet",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 273,
+      "physicalPage": 274,
+      "file": "s15-274-0.png",
+      "pdfImage": "/Im0",
+      "x": 73.29233715,
+      "y": 462.42772505
+    },
+    {
+      "id": "book-s15-274-1",
+      "itemId": "s15-274-1",
+      "name": "Étoile crépusculaire",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 273,
+      "physicalPage": 274,
+      "file": "s15-274-1.png",
+      "pdfImage": "/Im1",
+      "x": 73.29239825,
+      "y": 429.60985395
+    },
+    {
+      "id": "book-s15-274-2",
+      "itemId": "s15-274-2",
+      "name": "Fléau des sorcières",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 273,
+      "physicalPage": 274,
+      "file": "s15-274-2.png",
+      "pdfImage": "/Im2",
+      "x": 73.29242875,
+      "y": 395.04189135
+    },
+    {
+      "id": "book-s15-274-3",
+      "itemId": "s15-274-3",
+      "name": "Salamandre",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 273,
+      "physicalPage": 274,
+      "file": "s15-274-3.png",
+      "pdfImage": "/Im3",
+      "x": 73.29242875,
+      "y": 341.56789235
+    },
+    {
+      "id": "book-s15-274-4",
+      "itemId": "s15-274-4",
+      "name": "Nunchaku",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 273,
+      "physicalPage": 274,
+      "file": "s15-274-4.png",
+      "pdfImage": "/Im4",
+      "x": 73.29245925000001,
+      "y": 309.90166305
+    },
+    {
+      "id": "book-s15-274-5",
+      "itemId": "s15-274-5",
+      "name": "Dominatrix",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 273,
+      "physicalPage": 274,
+      "file": "s15-274-5.png",
+      "pdfImage": "/Im5",
+      "x": 73.29247455,
+      "y": 276.23537275
+    },
+    {
+      "id": "book-s15-274-6",
+      "itemId": "s15-274-6",
+      "name": "Lame-fouet",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 273,
+      "physicalPage": 274,
+      "file": "s15-274-6.png",
+      "pdfImage": "/Im6",
+      "x": 73.29250505,
+      "y": 226.52481675
+    },
+    {
+      "id": "book-s15-274-7",
+      "itemId": "s15-274-7",
+      "name": "Filament de soie",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 273,
+      "physicalPage": 274,
+      "file": "s15-274-7.png",
+      "pdfImage": "/Im7",
+      "x": 73.29250505,
+      "y": 189.35860275000002
+    },
+    {
+      "id": "book-s15-274-8",
+      "itemId": "s15-274-8",
+      "name": "Kusarigama",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 273,
+      "physicalPage": 274,
+      "file": "s15-274-8.png",
+      "pdfImage": "/Im8",
+      "x": 73.29248975,
+      "y": 157.69237355
+    },
+    {
+      "id": "book-s15-274-9",
+      "itemId": "s15-274-9",
+      "name": "Jormungand",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 273,
+      "physicalPage": 274,
+      "file": "s15-274-9.png",
+      "pdfImage": "/Im9",
+      "x": 73.29248975,
+      "y": 120.52614425
+    },
+    {
+      "id": "book-s15-274-10",
+      "itemId": "s15-274-10",
+      "name": "Moustache de koi",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 273,
+      "physicalPage": 274,
+      "file": "s15-274-10.png",
+      "pdfImage": "/Im10",
+      "x": 73.29250505,
+      "y": 77.67241505
+    },
+    {
+      "id": "book-s15-275-0",
+      "itemId": "s15-275-0",
+      "name": "Croissant tranchant",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 274,
+      "physicalPage": 275,
+      "file": "s15-275-0.png",
+      "pdfImage": "/Im0",
+      "x": 59.11909275,
+      "y": 456.92766405000003
+    },
+    {
+      "id": "book-s15-275-1",
+      "itemId": "s15-275-1",
+      "name": "Étoile météore",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 274,
+      "physicalPage": 275,
+      "file": "s15-275-1.png",
+      "pdfImage": "/Im1",
+      "x": 59.11909275,
+      "y": 419.51143475000003
+    },
+    {
+      "id": "book-s15-275-2",
+      "itemId": "s15-275-2",
+      "name": "Hache de lancer",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 274,
+      "physicalPage": 275,
+      "file": "s15-275-2.png",
+      "pdfImage": "/Im2",
+      "x": 59.11910035,
+      "y": 387.84520555
+    },
+    {
+      "id": "book-s15-275-3",
+      "itemId": "s15-275-3",
+      "name": "Boomerang",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 274,
+      "physicalPage": 275,
+      "file": "s15-275-3.png",
+      "pdfImage": "/Im3",
+      "x": 59.11910035,
+      "y": 356.17897625
+    },
+    {
+      "id": "book-s15-275-4",
+      "itemId": "s15-275-4",
+      "name": "Danseuse du vent",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 274,
+      "physicalPage": 275,
+      "file": "s15-275-4.png",
+      "pdfImage": "/Im4",
+      "x": 59.119085049999995,
+      "y": 324.51277755
+    },
+    {
+      "id": "book-s15-275-5",
+      "itemId": "s15-275-5",
+      "name": "Acuponcteur",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 274,
+      "physicalPage": 275,
+      "file": "s15-275-5.png",
+      "pdfImage": "/Im5",
+      "x": 59.11910035,
+      "y": 292.84654835000003
+    },
+    {
+      "id": "book-s15-275-6",
+      "itemId": "s15-275-6",
+      "name": "Moulin bleu",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 274,
+      "physicalPage": 275,
+      "file": "s15-275-6.png",
+      "pdfImage": "/Im6",
+      "x": 59.11910035,
+      "y": 261.18034955
+    },
+    {
+      "id": "book-s15-275-7",
+      "itemId": "s15-275-7",
+      "name": "Aiguille de sorcière",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 274,
+      "physicalPage": 275,
+      "file": "s15-275-7.png",
+      "pdfImage": "/Im7",
+      "x": 59.11910035,
+      "y": 229.51410505
+    },
+    {
+      "id": "book-s15-275-8",
+      "itemId": "s15-275-8",
+      "name": "Chakram",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 274,
+      "physicalPage": 275,
+      "file": "s15-275-8.png",
+      "pdfImage": "/Im8",
+      "x": 59.119085049999995,
+      "y": 192.34789105000002
+    },
+    {
+      "id": "book-s15-275-9",
+      "itemId": "s15-275-9",
+      "name": "Vajra",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 274,
+      "physicalPage": 275,
+      "file": "s15-275-9.png",
+      "pdfImage": "/Im9",
+      "x": 59.11907745,
+      "y": 155.18166185
+    },
+    {
+      "id": "book-s15-275-10",
+      "itemId": "s15-275-10",
+      "name": "Orbite noire",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 274,
+      "physicalPage": 275,
+      "file": "s15-275-10.png",
+      "pdfImage": "/Im10",
+      "x": 59.11905455,
+      "y": 118.01543255
+    },
+    {
+      "id": "book-s15-275-11",
+      "itemId": "s15-275-11",
+      "name": "Fléchettes de l’essaim",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 274,
+      "physicalPage": 275,
+      "file": "s15-275-11.png",
+      "pdfImage": "/Im11",
+      "x": 59.11907025000001,
+      "y": 80.66170665
+    },
+    {
+      "id": "book-s15-276-0",
+      "itemId": "s15-276-0",
+      "name": "Nekode",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 275,
+      "physicalPage": 276,
+      "file": "s15-276-0.png",
+      "pdfImage": "/Im0",
+      "x": 73.29232195,
+      "y": 462.42766405000003
+    },
+    {
+      "id": "book-s15-276-1",
+      "itemId": "s15-276-1",
+      "name": "Poing d’enfer",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 275,
+      "physicalPage": 276,
+      "file": "s15-276-1.png",
+      "pdfImage": "/Im1",
+      "x": 73.29232195,
+      "y": 425.01145335
+    },
+    {
+      "id": "book-s15-276-2",
+      "itemId": "s15-276-2",
+      "name": "Poigne glaciale",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 275,
+      "physicalPage": 276,
+      "file": "s15-276-2.png",
+      "pdfImage": "/Im2",
+      "x": 73.29233715,
+      "y": 387.84520555
+    },
+    {
+      "id": "book-s15-276-3",
+      "itemId": "s15-276-3",
+      "name": "Patte d’ours",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 275,
+      "physicalPage": 276,
+      "file": "s15-276-3.png",
+      "pdfImage": "/Im3",
+      "x": 73.29228805,
+      "y": 356.17897625
+    },
+    {
+      "id": "book-s15-276-4",
+      "itemId": "s15-276-4",
+      "name": "Coup-de-poing motorisé",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 275,
+      "physicalPage": 276,
+      "file": "s15-276-4.png",
+      "pdfImage": "/Im4",
+      "x": 73.29223035,
+      "y": 324.51277755
+    },
+    {
+      "id": "book-s15-276-5",
+      "itemId": "s15-276-5",
+      "name": "Serre d’argent",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 275,
+      "physicalPage": 276,
+      "file": "s15-276-5.png",
+      "pdfImage": "/Im5",
+      "x": 73.29221515,
+      "y": 292.84654835000003
+    },
+    {
+      "id": "book-s15-276-6",
+      "itemId": "s15-276-6",
+      "name": "Vieux bandages",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 275,
+      "physicalPage": 276,
+      "file": "s15-276-6.png",
+      "pdfImage": "/Im6",
+      "x": 73.29219985,
+      "y": 255.68031905
+    },
+    {
+      "id": "book-s15-276-7",
+      "itemId": "s15-276-7",
+      "name": "Poing-tempête",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 275,
+      "physicalPage": 276,
+      "file": "s15-276-7.png",
+      "pdfImage": "/Im7",
+      "x": 73.29221515,
+      "y": 213.01408985
+    },
+    {
+      "id": "book-s15-276-8",
+      "itemId": "s15-276-8",
+      "name": "Pince de homard",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 275,
+      "physicalPage": 276,
+      "file": "s15-276-8.png",
+      "pdfImage": "/Im8",
+      "x": 73.29221515,
+      "y": 175.84789105000002
+    },
+    {
+      "id": "book-s15-276-9",
+      "itemId": "s15-276-9",
+      "name": "Gant assommant",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 275,
+      "physicalPage": 276,
+      "file": "s15-276-9.png",
+      "pdfImage": "/Im9",
+      "x": 73.29218455,
+      "y": 144.18166185
+    },
+    {
+      "id": "book-s15-276-10",
+      "itemId": "s15-276-10",
+      "name": "Griffe venimeuse",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 275,
+      "physicalPage": 276,
+      "file": "s15-276-10.png",
+      "pdfImage": "/Im10",
+      "x": 73.29218455,
+      "y": 112.51543255
+    },
+    {
+      "id": "book-s15-276-11",
+      "itemId": "s15-276-11",
+      "name": "Main divine",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 275,
+      "physicalPage": 276,
+      "file": "s15-276-11.png",
+      "pdfImage": "/Im11",
+      "x": 73.29215405000001,
+      "y": 80.66170335
+    },
+    {
+      "id": "book-s15-277-0",
+      "itemId": "s15-277-0",
+      "name": "Bardiche",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 276,
+      "physicalPage": 277,
+      "file": "s15-277-0.png",
+      "pdfImage": "/Im0",
+      "x": 59.11909275,
+      "y": 462.42766405000003
+    },
+    {
+      "id": "book-s15-277-1",
+      "itemId": "s15-277-1",
+      "name": "Maillet d’artisan",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 276,
+      "physicalPage": 277,
+      "file": "s15-277-1.png",
+      "pdfImage": "/Im1",
+      "x": 59.11910035,
+      "y": 430.51143475000003
+    },
+    {
+      "id": "book-s15-277-2",
+      "itemId": "s15-277-2",
+      "name": "Béowulf",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 276,
+      "physicalPage": 277,
+      "file": "s15-277-2.png",
+      "pdfImage": "/Im2",
+      "x": 59.119085049999995,
+      "y": 398.84520555
+    },
+    {
+      "id": "book-s15-277-3",
+      "itemId": "s15-277-3",
+      "name": "Ventre de la bête",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 276,
+      "physicalPage": 277,
+      "file": "s15-277-3.png",
+      "pdfImage": "/Im3",
+      "x": 59.119085049999995,
+      "y": 367.17897625
+    },
+    {
+      "id": "book-s15-277-4",
+      "itemId": "s15-277-4",
+      "name": "Hachette de forestier",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 276,
+      "physicalPage": 277,
+      "file": "s15-277-4.png",
+      "pdfImage": "/Im4",
+      "x": 59.11911555,
+      "y": 335.51277755
+    },
+    {
+      "id": "book-s15-277-5",
+      "itemId": "s15-277-5",
+      "name": "Marteau adamantin",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 276,
+      "physicalPage": 277,
+      "file": "s15-277-5.png",
+      "pdfImage": "/Im5",
+      "x": 59.11910035,
+      "y": 303.84654835000003
+    },
+    {
+      "id": "book-s15-277-6",
+      "itemId": "s15-277-6",
+      "name": "Marteau à aura",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 276,
+      "physicalPage": 277,
+      "file": "s15-277-6.png",
+      "pdfImage": "/Im6",
+      "x": 59.11910035,
+      "y": 265.78362105
+    },
+    {
+      "id": "book-s15-277-7",
+      "itemId": "s15-277-7",
+      "name": "Masse de gravité",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 276,
+      "physicalPage": 277,
+      "file": "s15-277-7.png",
+      "pdfImage": "/Im7",
+      "x": 59.11909275,
+      "y": 227.72069385
+    },
+    {
+      "id": "book-s15-277-8",
+      "itemId": "s15-277-8",
+      "name": "Mjölnir",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 276,
+      "physicalPage": 277,
+      "file": "s15-277-8.png",
+      "pdfImage": "/Im8",
+      "x": 59.119085049999995,
+      "y": 196.05446455
+    },
+    {
+      "id": "book-s15-277-9",
+      "itemId": "s15-277-9",
+      "name": "Aile de wyrm",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 276,
+      "physicalPage": 277,
+      "file": "s15-277-9.png",
+      "pdfImage": "/Im9",
+      "x": 59.119085049999995,
+      "y": 164.38826585
+    },
+    {
+      "id": "book-s15-277-10",
+      "itemId": "s15-277-10",
+      "name": "Âme du pillage",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 276,
+      "physicalPage": 277,
+      "file": "s15-277-10.png",
+      "pdfImage": "/Im10",
+      "x": 59.119085049999995,
+      "y": 132.72203665
+    },
+    {
+      "id": "book-s15-277-11",
+      "itemId": "s15-277-11",
+      "name": "Kolosse d’hiver",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 276,
+      "physicalPage": 277,
+      "file": "s15-277-11.png",
+      "pdfImage": "/Im11",
+      "x": 59.119085049999995,
+      "y": 95.36830735
+    },
+    {
+      "id": "book-s15-278-0",
+      "itemId": "s15-278-0",
+      "name": "Zweihänder",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 277,
+      "physicalPage": 278,
+      "file": "s15-278-0.png",
+      "pdfImage": "/Im0",
+      "x": 73.29233715,
+      "y": 462.42766405000003
+    },
+    {
+      "id": "book-s15-278-1",
+      "itemId": "s15-278-1",
+      "name": "Averse d’acier",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 277,
+      "physicalPage": 278,
+      "file": "s15-278-1.png",
+      "pdfImage": "/Im1",
+      "x": 73.29233715,
+      "y": 425.01143475000003
+    },
+    {
+      "id": "book-s15-278-2",
+      "itemId": "s15-278-2",
+      "name": "Flamberge",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 277,
+      "physicalPage": 278,
+      "file": "s15-278-2.png",
+      "pdfImage": "/Im2",
+      "x": 73.29236765,
+      "y": 387.84520555
+    },
+    {
+      "id": "book-s15-278-3",
+      "itemId": "s15-278-3",
+      "name": "Élégante",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 277,
+      "physicalPage": 278,
+      "file": "s15-278-3.png",
+      "pdfImage": "/Im3",
+      "x": 73.29238295,
+      "y": 356.17897625
+    },
+    {
+      "id": "book-s15-278-4",
+      "itemId": "s15-278-4",
+      "name": "Joyeuse",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 277,
+      "physicalPage": 278,
+      "file": "s15-278-4.png",
+      "pdfImage": "/Im4",
+      "x": 73.29235245,
+      "y": 324.51277755
+    },
+    {
+      "id": "book-s15-278-5",
+      "itemId": "s15-278-5",
+      "name": "Épée-pistolet",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 277,
+      "physicalPage": 278,
+      "file": "s15-278-5.png",
+      "pdfImage": "/Im5",
+      "x": 73.29230665,
+      "y": 287.34654835000003
+    },
+    {
+      "id": "book-s15-278-6",
+      "itemId": "s15-278-6",
+      "name": "Lame de mort",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 277,
+      "physicalPage": 278,
+      "file": "s15-278-6.png",
+      "pdfImage": "/Im6",
+      "x": 73.29230665,
+      "y": 250.18031905
+    },
+    {
+      "id": "book-s15-278-7",
+      "itemId": "s15-278-7",
+      "name": "Main gauche",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 277,
+      "physicalPage": 278,
+      "file": "s15-278-7.png",
+      "pdfImage": "/Im7",
+      "x": 73.29233715,
+      "y": 218.51408985
+    },
+    {
+      "id": "book-s15-278-8",
+      "itemId": "s15-278-8",
+      "name": "Le Rikizo",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 277,
+      "physicalPage": 278,
+      "file": "s15-278-8.png",
+      "pdfImage": "/Im8",
+      "x": 73.29235245,
+      "y": 181.34789105000002
+    },
+    {
+      "id": "book-s15-278-9",
+      "itemId": "s15-278-9",
+      "name": "Carnivore",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 277,
+      "physicalPage": 278,
+      "file": "s15-278-9.png",
+      "pdfImage": "/Im9",
+      "x": 73.29233715,
+      "y": 142.38355085
+    },
+    {
+      "id": "book-s15-278-10",
+      "itemId": "s15-278-10",
+      "name": "Kusanagi",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 277,
+      "physicalPage": 278,
+      "file": "s15-278-10.png",
+      "pdfImage": "/Im10",
+      "x": 73.29236765,
+      "y": 103.41921065
+    },
+    {
+      "id": "book-s15-278-11",
+      "itemId": "s15-278-11",
+      "name": "Excalibur",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 277,
+      "physicalPage": 278,
+      "file": "s15-278-11.png",
+      "pdfImage": "/Im11",
+      "x": 73.29238295,
+      "y": 66.06548145000001
+    },
+    {
+      "id": "book-s15-279-0",
+      "itemId": "s15-279-0",
+      "name": "Latrodectus",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 278,
+      "physicalPage": 279,
+      "file": "s15-279-0.png",
+      "pdfImage": "/Im0",
+      "x": 59.11909275,
+      "y": 461.01039715
+    },
+    {
+      "id": "book-s15-279-1",
+      "itemId": "s15-279-1",
+      "name": "Couteau en cœur",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 278,
+      "physicalPage": 279,
+      "file": "s15-279-1.png",
+      "pdfImage": "/Im1",
+      "x": 59.119085049999995,
+      "y": 426.25951215000003
+    },
+    {
+      "id": "book-s15-279-2",
+      "itemId": "s15-279-2",
+      "name": "Tranche-atomes",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 278,
+      "physicalPage": 279,
+      "file": "s15-279-2.png",
+      "pdfImage": "/Im2",
+      "x": 59.119069849999995,
+      "y": 391.75865765000003
+    },
+    {
+      "id": "book-s15-279-3",
+      "itemId": "s15-279-3",
+      "name": "Tranchant silencieux",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 278,
+      "physicalPage": 279,
+      "file": "s15-279-3.png",
+      "pdfImage": "/Im3",
+      "x": 59.11905455,
+      "y": 357.25777265
+    },
+    {
+      "id": "book-s15-279-4",
+      "itemId": "s15-279-4",
+      "name": "Tranchesort",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 278,
+      "physicalPage": 279,
+      "file": "s15-279-4.png",
+      "pdfImage": "/Im4",
+      "x": 59.11900875,
+      "y": 322.17418505
+    },
+    {
+      "id": "book-s15-279-5",
+      "itemId": "s15-279-5",
+      "name": "Lame de l’assassin",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 278,
+      "physicalPage": 279,
+      "file": "s15-279-5.png",
+      "pdfImage": "/Im5",
+      "x": 59.11900875,
+      "y": 263.06975385
+    },
+    {
+      "id": "book-s15-279-6",
+      "itemId": "s15-279-6",
+      "name": "Hachoir de gourmet",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 278,
+      "physicalPage": 279,
+      "file": "s15-279-6.png",
+      "pdfImage": "/Im6",
+      "x": 59.11900875,
+      "y": 227.60040875
+    },
+    {
+      "id": "book-s15-279-7",
+      "itemId": "s15-279-7",
+      "name": "Couteau barbelé",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 278,
+      "physicalPage": 279,
+      "file": "s15-279-7.png",
+      "pdfImage": "/Im7",
+      "x": 59.11899355,
+      "y": 181.88173505
+    },
+    {
+      "id": "book-s15-279-8",
+      "itemId": "s15-279-8",
+      "name": "Doigt glacé",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 278,
+      "physicalPage": 279,
+      "file": "s15-279-8.png",
+      "pdfImage": "/Im8",
+      "x": 59.11899355,
+      "y": 147.38088055
+    },
+    {
+      "id": "book-s15-279-9",
+      "itemId": "s15-279-9",
+      "name": "Frelon",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 278,
+      "physicalPage": 279,
+      "file": "s15-279-9.png",
+      "pdfImage": "/Im9",
+      "x": 59.11899355,
+      "y": 105.96266775
+    },
+    {
+      "id": "book-s15-279-10",
+      "itemId": "s15-279-10",
+      "name": "Clou frénétique",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 278,
+      "physicalPage": 279,
+      "file": "s15-279-10.png",
+      "pdfImage": "/Im10",
+      "x": 59.11900875,
+      "y": 64.35698535
+    },
+    {
+      "id": "book-s15-280-0",
+      "itemId": "s15-280-0",
+      "name": "Langue de dragon",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 279,
+      "physicalPage": 280,
+      "file": "s15-280-0.png",
+      "pdfImage": "/Im0",
+      "x": 73.29233715,
+      "y": 457.49458905
+    },
+    {
+      "id": "book-s15-280-1",
+      "itemId": "s15-280-1",
+      "name": "Rossinante",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 279,
+      "physicalPage": 280,
+      "file": "s15-280-1.png",
+      "pdfImage": "/Im1",
+      "x": 73.29233715,
+      "y": 415.71220995
+    },
+    {
+      "id": "book-s15-280-2",
+      "itemId": "s15-280-2",
+      "name": "Lance ophidienne",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 279,
+      "physicalPage": 280,
+      "file": "s15-280-2.png",
+      "pdfImage": "/Im2",
+      "x": 73.29233715,
+      "y": 374.17986135
+    },
+    {
+      "id": "book-s15-280-3",
+      "itemId": "s15-280-3",
+      "name": "Hallebarde",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 279,
+      "physicalPage": 280,
+      "file": "s15-280-3.png",
+      "pdfImage": "/Im3",
+      "x": 73.29232195,
+      "y": 338.14748215000003
+    },
+    {
+      "id": "book-s15-280-4",
+      "itemId": "s15-280-4",
+      "name": "Corne de narval",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 279,
+      "physicalPage": 280,
+      "file": "s15-280-4.png",
+      "pdfImage": "/Im4",
+      "x": 73.29230665,
+      "y": 307.61510305
+    },
+    {
+      "id": "book-s15-280-5",
+      "itemId": "s15-280-5",
+      "name": "Fauchard du brave",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 279,
+      "physicalPage": 280,
+      "file": "s15-280-5.png",
+      "pdfImage": "/Im5",
+      "x": 73.29232195,
+      "y": 274.51576825
+    },
+    {
+      "id": "book-s15-280-6",
+      "itemId": "s15-280-6",
+      "name": "Morrigan",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 279,
+      "physicalPage": 280,
+      "file": "s15-280-6.png",
+      "pdfImage": "/Im6",
+      "x": 73.29232195,
+      "y": 228.30513595000002
+    },
+    {
+      "id": "book-s15-280-7",
+      "itemId": "s15-280-7",
+      "name": "Gae Bolga",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 279,
+      "physicalPage": 280,
+      "file": "s15-280-7.png",
+      "pdfImage": "/Im7",
+      "x": 73.29232195,
+      "y": 182.09450365
+    },
+    {
+      "id": "book-s15-280-8",
+      "itemId": "s15-280-8",
+      "name": "Longinus",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 279,
+      "physicalPage": 280,
+      "file": "s15-280-8.png",
+      "pdfImage": "/Im8",
+      "x": 73.29230665,
+      "y": 129.75435475
+    },
+    {
+      "id": "book-s15-280-9",
+      "itemId": "s15-280-9",
+      "name": "Râteau à neuf griffes",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 279,
+      "physicalPage": 280,
+      "file": "s15-280-9.png",
+      "pdfImage": "/Im9",
+      "x": 73.29230665,
+      "y": 99.22200605
+    },
+    {
+      "id": "book-s15-280-10",
+      "itemId": "s15-280-10",
+      "name": "Gungnir",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S15",
+      "page": 279,
+      "physicalPage": 280,
+      "file": "s15-280-10.png",
+      "pdfImage": "/Im10",
+      "x": 73.29230665,
+      "y": 68.50212695
+    },
+    {
+      "id": "book-s15-282-0",
+      "itemId": "s15-282-0",
+      "name": "Veste gluante",
+      "type": "armor",
+      "types": [
+        "armor"
+      ],
+      "source": "S15",
+      "page": 281,
+      "physicalPage": 282,
+      "file": "s15-282-0.png",
+      "pdfImage": "/Im0",
+      "x": 73.30904555000001,
+      "y": 461.78145435
+    },
+    {
+      "id": "book-s15-282-1",
+      "itemId": "s15-282-1",
+      "name": "Tenue de renard",
+      "type": "armor",
+      "types": [
+        "armor"
+      ],
+      "source": "S15",
+      "page": 281,
+      "physicalPage": 282,
+      "file": "s15-282-1.png",
+      "pdfImage": "/Im1",
+      "x": 73.30903025,
+      "y": 428.57277515
+    },
+    {
+      "id": "book-s15-282-2",
+      "itemId": "s15-282-2",
+      "name": "Tunique d’ombre",
+      "type": "armor",
+      "types": [
+        "armor"
+      ],
+      "source": "S15",
+      "page": 281,
+      "physicalPage": 282,
+      "file": "s15-282-2.png",
+      "pdfImage": "/Im2",
+      "x": 73.30903025,
+      "y": 395.61412645
+    },
+    {
+      "id": "book-s15-282-3",
+      "itemId": "s15-282-3",
+      "name": "Manteau de desperado",
+      "type": "armor",
+      "types": [
+        "armor"
+      ],
+      "source": "S15",
+      "page": 281,
+      "physicalPage": 282,
+      "file": "s15-282-3.png",
+      "pdfImage": "/Im3",
+      "x": 73.30904555000001,
+      "y": 356.38478685
+    },
+    {
+      "id": "book-s15-282-4",
+      "itemId": "s15-282-4",
+      "name": "Uniforme de bonne",
+      "type": "armor",
+      "types": [
+        "armor"
+      ],
+      "source": "S15",
+      "page": 281,
+      "physicalPage": 282,
+      "file": "s15-282-4.png",
+      "pdfImage": "/Im4",
+      "x": 73.30904555000001,
+      "y": 305.25731495
+    },
+    {
+      "id": "book-s15-282-5",
+      "itemId": "s15-282-5",
+      "name": "Uniforme de majordome",
+      "type": "armor",
+      "types": [
+        "armor"
+      ],
+      "source": "S15",
+      "page": 281,
+      "physicalPage": 282,
+      "file": "s15-282-5.png",
+      "pdfImage": "/Im5",
+      "x": 73.30904555000001,
+      "y": 254.12999555000002
+    },
+    {
+      "id": "book-s15-282-6",
+      "itemId": "s15-282-6",
+      "name": "Ailes de Valkyrie",
+      "type": "armor",
+      "types": [
+        "armor"
+      ],
+      "source": "S15",
+      "page": 281,
+      "physicalPage": 282,
+      "file": "s15-282-6.png",
+      "pdfImage": "/Im6",
+      "x": 73.30904555000001,
+      "y": 198.81906725000002
+    },
+    {
+      "id": "book-s15-282-7",
+      "itemId": "s15-282-7",
+      "name": "Plates de cristal",
+      "type": "armor",
+      "types": [
+        "armor"
+      ],
+      "source": "S15",
+      "page": 281,
+      "physicalPage": 282,
+      "file": "s15-282-7.png",
+      "pdfImage": "/Im7",
+      "x": 73.30907605,
+      "y": 160.28549795
+    },
+    {
+      "id": "book-s15-282-8",
+      "itemId": "s15-282-8",
+      "name": "Veste de bandit",
+      "type": "armor",
+      "types": [
+        "armor"
+      ],
+      "source": "S15",
+      "page": 281,
+      "physicalPage": 282,
+      "file": "s15-282-8.png",
+      "pdfImage": "/Im8",
+      "x": 73.30910655,
+      "y": 126.70624375
+    },
+    {
+      "id": "book-s15-282-9",
+      "itemId": "s15-282-9",
+      "name": "Armure de héros",
+      "type": "armor",
+      "types": [
+        "armor"
+      ],
+      "source": "S15",
+      "page": 281,
+      "physicalPage": 282,
+      "file": "s15-282-9.png",
+      "pdfImage": "/Im9",
+      "x": 73.30910655,
+      "y": 91.81056805
+    },
+    {
+      "id": "book-s15-283-0",
+      "itemId": "s15-283-0",
+      "name": "Ceinture noire",
+      "type": "armor",
+      "types": [
+        "armor"
+      ],
+      "source": "S15",
+      "page": 282,
+      "physicalPage": 283,
+      "file": "s15-283-0.png",
+      "pdfImage": "/Im0",
+      "x": 59.135823949999995,
+      "y": 489.06267385
+    },
+    {
+      "id": "book-s15-283-1",
+      "itemId": "s15-283-1",
+      "name": "Robe de méditation",
+      "type": "armor",
+      "types": [
+        "armor"
+      ],
+      "source": "S15",
+      "page": 282,
+      "physicalPage": 283,
+      "file": "s15-283-1.png",
+      "pdfImage": "/Im1",
+      "x": 59.13583155,
+      "y": 459.31807545000004
+    },
+    {
+      "id": "book-s15-283-2",
+      "itemId": "s15-283-2",
+      "name": "Robe d’archimage",
+      "type": "armor",
+      "types": [
+        "armor"
+      ],
+      "source": "S15",
+      "page": 282,
+      "physicalPage": 283,
+      "file": "s15-283-2.png",
+      "pdfImage": "/Im2",
+      "x": 59.135823949999995,
+      "y": 429.76100755
+    },
+    {
+      "id": "book-s15-283-3",
+      "itemId": "s15-283-3",
+      "name": "Combinaison d’automate",
+      "type": "armor",
+      "types": [
+        "armor"
+      ],
+      "source": "S15",
+      "page": 282,
+      "physicalPage": 283,
+      "file": "s15-283-3.png",
+      "pdfImage": "/Im3",
+      "x": 59.135823949999995,
+      "y": 389.20390915
+    },
+    {
+      "id": "book-s15-283-4",
+      "itemId": "s15-283-4",
+      "name": "Torse adamantin",
+      "type": "armor",
+      "types": [
+        "armor"
+      ],
+      "source": "S15",
+      "page": 282,
+      "physicalPage": 283,
+      "file": "s15-283-4.png",
+      "pdfImage": "/Im4",
+      "x": 59.13583155,
+      "y": 348.60936575
+    },
+    {
+      "id": "book-s15-283-5",
+      "itemId": "s15-283-5",
+      "name": "Yoroi ardent",
+      "type": "armor",
+      "types": [
+        "armor"
+      ],
+      "source": "S15",
+      "page": 282,
+      "physicalPage": 283,
+      "file": "s15-283-5.png",
+      "pdfImage": "/Im5",
+      "x": 59.13583155,
+      "y": 318.97740765000003
+    },
+    {
+      "id": "book-s15-283-6",
+      "itemId": "s15-283-6",
+      "name": "Sourire démoniaque",
+      "type": "armor",
+      "types": [
+        "armor"
+      ],
+      "source": "S15",
+      "page": 282,
+      "physicalPage": 283,
+      "file": "s15-283-6.png",
+      "pdfImage": "/Im6",
+      "x": 59.135823949999995,
+      "y": 286.32823775
+    },
+    {
+      "id": "book-s15-283-7",
+      "itemId": "s15-283-7",
+      "name": "Bioplates",
+      "type": "armor",
+      "types": [
+        "armor"
+      ],
+      "source": "S15",
+      "page": 282,
+      "physicalPage": 283,
+      "file": "s15-283-7.png",
+      "pdfImage": "/Im7",
+      "x": 59.13583155,
+      "y": 243.13478685
+    },
+    {
+      "id": "book-s15-283-8",
+      "itemId": "s15-283-8",
+      "name": "Tunique blanche",
+      "type": "armor",
+      "types": [
+        "armor"
+      ],
+      "source": "S15",
+      "page": 282,
+      "physicalPage": 283,
+      "file": "s15-283-8.png",
+      "pdfImage": "/Im8",
+      "x": 59.13581635,
+      "y": 208.04024335000003
+    },
+    {
+      "id": "book-s15-283-9",
+      "itemId": "s15-283-9",
+      "name": "Gilet de grand-mère",
+      "type": "armor",
+      "types": [
+        "armor"
+      ],
+      "source": "S15",
+      "page": 282,
+      "physicalPage": 283,
+      "file": "s15-283-9.png",
+      "pdfImage": "/Im9",
+      "x": 59.135823949999995,
+      "y": 169.92854905000002
+    },
+    {
+      "id": "book-s15-283-10",
+      "itemId": "s15-283-10",
+      "name": "Tunique noire",
+      "type": "armor",
+      "types": [
+        "armor"
+      ],
+      "source": "S15",
+      "page": 282,
+      "physicalPage": 283,
+      "file": "s15-283-10.png",
+      "pdfImage": "/Im10",
+      "x": 59.13580105,
+      "y": 125.35123275
+    },
+    {
+      "id": "book-s15-283-11",
+      "itemId": "s15-283-11",
+      "name": "Tunique rouge",
+      "type": "armor",
+      "types": [
+        "armor"
+      ],
+      "source": "S15",
+      "page": 282,
+      "physicalPage": 283,
+      "file": "s15-283-11.png",
+      "pdfImage": "/Im11",
+      "x": 59.135823949999995,
+      "y": 91.31822805
+    },
+    {
+      "id": "book-s15-284-0",
+      "itemId": "s15-284-0",
+      "name": "Égide, Fulgur",
+      "type": "shield",
+      "types": [
+        "shield"
+      ],
+      "source": "S15",
+      "page": 283,
+      "physicalPage": 284,
+      "file": "s15-284-0.png",
+      "pdfImage": "/Im0",
+      "x": 73.30910655,
+      "y": 463.34056685
+    },
+    {
+      "id": "book-s15-284-1",
+      "itemId": "s15-284-1",
+      "name": "Égide, Gelum",
+      "type": "shield",
+      "types": [
+        "shield"
+      ],
+      "source": "S15",
+      "page": 283,
+      "physicalPage": 284,
+      "file": "s15-284-1.png",
+      "pdfImage": "/Im1",
+      "x": 73.30909135,
+      "y": 428.99803755
+    },
+    {
+      "id": "book-s15-284-2",
+      "itemId": "s15-284-2",
+      "name": "Égide, Gorgonis",
+      "type": "shield",
+      "types": [
+        "shield"
+      ],
+      "source": "S15",
+      "page": 283,
+      "physicalPage": 284,
+      "file": "s15-284-2.png",
+      "pdfImage": "/Im2",
+      "x": 73.30909135,
+      "y": 394.90550825
+    },
+    {
+      "id": "book-s15-284-3",
+      "itemId": "s15-284-3",
+      "name": "Égide, Ignis",
+      "type": "shield",
+      "types": [
+        "shield"
+      ],
+      "source": "S15",
+      "page": 283,
+      "physicalPage": 284,
+      "file": "s15-284-3.png",
+      "pdfImage": "/Im3",
+      "x": 73.30909135,
+      "y": 360.81300955
+    },
+    {
+      "id": "book-s15-284-4",
+      "itemId": "s15-284-4",
+      "name": "Égide, Lux",
+      "type": "shield",
+      "types": [
+        "shield"
+      ],
+      "source": "S15",
+      "page": 283,
+      "physicalPage": 284,
+      "file": "s15-284-4.png",
+      "pdfImage": "/Im4",
+      "x": 73.30907605,
+      "y": 326.72048025000004
+    },
+    {
+      "id": "book-s15-284-5",
+      "itemId": "s15-284-5",
+      "name": "Égide, Terra",
+      "type": "shield",
+      "types": [
+        "shield"
+      ],
+      "source": "S15",
+      "page": 283,
+      "physicalPage": 284,
+      "file": "s15-284-5.png",
+      "pdfImage": "/Im5",
+      "x": 73.30907605,
+      "y": 292.62795095
+    },
+    {
+      "id": "book-s15-284-6",
+      "itemId": "s15-284-6",
+      "name": "Égide, Umbra",
+      "type": "shield",
+      "types": [
+        "shield"
+      ],
+      "source": "S15",
+      "page": 283,
+      "physicalPage": 284,
+      "file": "s15-284-6.png",
+      "pdfImage": "/Im6",
+      "x": 73.30910655,
+      "y": 258.53542165
+    },
+    {
+      "id": "book-s15-284-7",
+      "itemId": "s15-284-7",
+      "name": "Égide, Ventus",
+      "type": "shield",
+      "types": [
+        "shield"
+      ],
+      "source": "S15",
+      "page": 283,
+      "physicalPage": 284,
+      "file": "s15-284-7.png",
+      "pdfImage": "/Im7",
+      "x": 73.30910655,
+      "y": 224.44290755
+    },
+    {
+      "id": "book-s15-284-8",
+      "itemId": "s15-284-8",
+      "name": "Bouclier-démon",
+      "type": "shield",
+      "types": [
+        "shield"
+      ],
+      "source": "S15",
+      "page": 283,
+      "physicalPage": 284,
+      "file": "s15-284-8.png",
+      "pdfImage": "/Im8",
+      "x": 73.30909135,
+      "y": 189.56346725
+    },
+    {
+      "id": "book-s15-284-9",
+      "itemId": "s15-284-9",
+      "name": "Bouclier du printemps",
+      "type": "shield",
+      "types": [
+        "shield"
+      ],
+      "source": "S15",
+      "page": 283,
+      "physicalPage": 284,
+      "file": "s15-284-9.png",
+      "pdfImage": "/Im9",
+      "x": 73.30909135,
+      "y": 143.02161245000002
+    },
+    {
+      "id": "book-s15-284-10",
+      "itemId": "s15-284-10",
+      "name": "Bouclier séraphique",
+      "type": "shield",
+      "types": [
+        "shield"
+      ],
+      "source": "S15",
+      "page": 283,
+      "physicalPage": 284,
+      "file": "s15-284-10.png",
+      "pdfImage": "/Im10",
+      "x": 73.30910655,
+      "y": 108.85419295
+    },
+    {
+      "id": "book-s15-284-11",
+      "itemId": "s15-284-11",
+      "name": "Pavois adamantin",
+      "type": "shield",
+      "types": [
+        "shield"
+      ],
+      "source": "S15",
+      "page": 283,
+      "physicalPage": 284,
+      "file": "s15-284-11.png",
+      "pdfImage": "/Im11",
+      "x": 73.30910655,
+      "y": 74.49927355
+    },
+    {
+      "id": "accessoire",
+      "itemId": "s15-286-0",
+      "name": "Ceinture d’explorateur",
+      "type": "accessory",
+      "types": [
+        "accessory"
+      ],
+      "source": "S15",
+      "page": 285,
+      "physicalPage": 286,
+      "file": "s15-286-0.png",
+      "pdfImage": "/Im0",
+      "x": 73.30904555000001,
+      "y": 269.60304855000004
+    },
+    {
+      "id": "accessoire-1",
+      "itemId": "s15-286-1",
+      "name": "Gants douillets",
+      "type": "accessory",
+      "types": [
+        "accessory"
+      ],
+      "source": "S15",
+      "page": 285,
+      "physicalPage": 286,
+      "file": "s15-286-1.png",
+      "pdfImage": "/Im1",
+      "x": 73.30904555000001,
+      "y": 235.26050405
+    },
+    {
+      "id": "accessoire-2",
+      "itemId": "s15-286-2",
+      "name": "Gants élégants",
+      "type": "accessory",
+      "types": [
+        "accessory"
+      ],
+      "source": "S15",
+      "page": 285,
+      "physicalPage": 286,
+      "file": "s15-286-2.png",
+      "pdfImage": "/Im2",
+      "x": 73.30903025,
+      "y": 201.16797475
+    },
+    {
+      "id": "accessoire-3",
+      "itemId": "s15-286-3",
+      "name": "Gants grossiers",
+      "type": "accessory",
+      "types": [
+        "accessory"
+      ],
+      "source": "S15",
+      "page": 285,
+      "physicalPage": 286,
+      "file": "s15-286-3.png",
+      "pdfImage": "/Im3",
+      "x": 73.30903025,
+      "y": 167.07546065000002
+    },
+    {
+      "id": "accessoire-4",
+      "itemId": "s15-286-4",
+      "name": "Gants de soie",
+      "type": "accessory",
+      "types": [
+        "accessory"
+      ],
+      "source": "S15",
+      "page": 285,
+      "physicalPage": 286,
+      "file": "s15-286-4.png",
+      "pdfImage": "/Im4",
+      "x": 73.30903025,
+      "y": 132.98294665
+    },
+    {
+      "id": "accessoire-5",
+      "itemId": "s15-286-5",
+      "name": "Bottes de bleusaille",
+      "type": "accessory",
+      "types": [
+        "accessory"
+      ],
+      "source": "S15",
+      "page": 285,
+      "physicalPage": 286,
+      "file": "s15-286-5.png",
+      "pdfImage": "/Im5",
+      "x": 73.30903025,
+      "y": 98.10350635
+    },
+    {
+      "id": "bijou-0",
+      "itemId": "s15-287-0",
+      "name": "Masque han’nya",
+      "type": "accessory",
+      "types": [
+        "accessory"
+      ],
+      "source": "S15",
+      "page": 286,
+      "physicalPage": 287,
+      "file": "s15-287-0.png",
+      "pdfImage": "/Im0",
+      "x": 59.135823949999995,
+      "y": 479.10649705000003
+    },
+    {
+      "id": "bijou-1",
+      "itemId": "s15-287-1",
+      "name": "Pendentif d’ambre",
+      "type": "accessory",
+      "types": [
+        "accessory"
+      ],
+      "source": "S15",
+      "page": 286,
+      "physicalPage": 287,
+      "file": "s15-287-1.png",
+      "pdfImage": "/Im1",
+      "x": 59.13583155,
+      "y": 439.26396775
+    },
+    {
+      "id": "bijou-2",
+      "itemId": "s15-287-2",
+      "name": "Pendentif d’améthyste",
+      "type": "accessory",
+      "types": [
+        "accessory"
+      ],
+      "source": "S15",
+      "page": 286,
+      "physicalPage": 287,
+      "file": "s15-287-2.png",
+      "pdfImage": "/Im2",
+      "x": 59.13581635,
+      "y": 405.17143845000004
+    },
+    {
+      "id": "bijou-3",
+      "itemId": "s15-287-3",
+      "name": "Pendentif d’émeraude",
+      "type": "accessory",
+      "types": [
+        "accessory"
+      ],
+      "source": "S15",
+      "page": 286,
+      "physicalPage": 287,
+      "file": "s15-287-3.png",
+      "pdfImage": "/Im3",
+      "x": 59.13583155,
+      "y": 371.07893965
+    },
+    {
+      "id": "bijou-4",
+      "itemId": "s15-287-4",
+      "name": "Pendentif d’opale",
+      "type": "accessory",
+      "types": [
+        "accessory"
+      ],
+      "source": "S15",
+      "page": 286,
+      "physicalPage": 287,
+      "file": "s15-287-4.png",
+      "pdfImage": "/Im4",
+      "x": 59.13581635,
+      "y": 336.98641035
+    },
+    {
+      "id": "bijou-5",
+      "itemId": "s15-287-5",
+      "name": "Pendentif de diamant",
+      "type": "accessory",
+      "types": [
+        "accessory"
+      ],
+      "source": "S15",
+      "page": 286,
+      "physicalPage": 287,
+      "file": "s15-287-5.png",
+      "pdfImage": "/Im5",
+      "x": 59.13581635,
+      "y": 302.89388105
+    },
+    {
+      "id": "bijou-6",
+      "itemId": "s15-287-6",
+      "name": "Pendentif de rubis",
+      "type": "accessory",
+      "types": [
+        "accessory"
+      ],
+      "source": "S15",
+      "page": 286,
+      "physicalPage": 287,
+      "file": "s15-287-6.png",
+      "pdfImage": "/Im6",
+      "x": 59.13580105,
+      "y": 268.80135175000004
+    },
+    {
+      "id": "bijou-7",
+      "itemId": "s15-287-7",
+      "name": "Pendentif de saphir",
+      "type": "accessory",
+      "types": [
+        "accessory"
+      ],
+      "source": "S15",
+      "page": 286,
+      "physicalPage": 287,
+      "file": "s15-287-7.png",
+      "pdfImage": "/Im7",
+      "x": 59.13578585,
+      "y": 234.70883775000001
+    },
+    {
+      "id": "bijou-8",
+      "itemId": "s15-287-8",
+      "name": "Pendentif de topaze",
+      "type": "accessory",
+      "types": [
+        "accessory"
+      ],
+      "source": "S15",
+      "page": 286,
+      "physicalPage": 287,
+      "file": "s15-287-8.png",
+      "pdfImage": "/Im8",
+      "x": 59.13578585,
+      "y": 200.61630845000002
+    },
+    {
+      "id": "bijou-9",
+      "itemId": "s15-287-9",
+      "name": "Anneau de sorcellerie",
+      "type": "accessory",
+      "types": [
+        "accessory"
+      ],
+      "source": "S15",
+      "page": 286,
+      "physicalPage": 287,
+      "file": "s15-287-9.png",
+      "pdfImage": "/Im9",
+      "x": 59.13578585,
+      "y": 166.52377915000002
+    },
+    {
+      "id": "bijou-10",
+      "itemId": "s15-287-10",
+      "name": "Bottes du vagabond",
+      "type": "accessory",
+      "types": [
+        "accessory"
+      ],
+      "source": "S15",
+      "page": 286,
+      "physicalPage": 287,
+      "file": "s15-287-10.png",
+      "pdfImage": "/Im10",
+      "x": 59.13579345,
+      "y": 131.66889025
+    },
+    {
+      "id": "bijou-11",
+      "itemId": "s15-287-11",
+      "name": "Casque à crête",
+      "type": "accessory",
+      "types": [
+        "accessory"
+      ],
+      "source": "S15",
+      "page": 286,
+      "physicalPage": 287,
+      "file": "s15-287-11.png",
+      "pdfImage": "/Im11",
+      "x": 59.13580105,
+      "y": 86.08218984999999
+    },
+    {
+      "id": "book-s15-288-0",
+      "itemId": "s15-288-0",
+      "name": "Chapeau pointu jaune",
+      "type": "accessory",
+      "types": [
+        "accessory"
+      ],
+      "source": "S15",
+      "page": 287,
+      "physicalPage": 288,
+      "file": "s15-288-0.png",
+      "pdfImage": "/Im0",
+      "x": 73.30907225,
+      "y": 484.03160695
+    },
+    {
+      "id": "book-s15-288-1",
+      "itemId": "s15-288-1",
+      "name": "Gants cramoisis",
+      "type": "accessory",
+      "types": [
+        "accessory"
+      ],
+      "source": "S15",
+      "page": 287,
+      "physicalPage": 288,
+      "file": "s15-288-1.png",
+      "pdfImage": "/Im1",
+      "x": 73.30907605,
+      "y": 450.28243085
+    },
+    {
+      "id": "book-s15-288-2",
+      "itemId": "s15-288-2",
+      "name": "Anneau de l’élève",
+      "type": "accessory",
+      "types": [
+        "accessory"
+      ],
+      "source": "S15",
+      "page": 287,
+      "physicalPage": 288,
+      "file": "s15-288-2.png",
+      "pdfImage": "/Im2",
+      "x": 73.30907985,
+      "y": 402.68538495
+    },
+    {
+      "id": "book-s15-288-3",
+      "itemId": "s15-288-3",
+      "name": "Anneau des contes",
+      "type": "accessory",
+      "types": [
+        "accessory"
+      ],
+      "source": "S15",
+      "page": 287,
+      "physicalPage": 288,
+      "file": "s15-288-3.png",
+      "pdfImage": "/Im3",
+      "x": 73.30906465,
+      "y": 356.52379445
+    },
+    {
+      "id": "book-s15-288-4",
+      "itemId": "s15-288-4",
+      "name": "Anneau du hibou",
+      "type": "accessory",
+      "types": [
+        "accessory"
+      ],
+      "source": "S15",
+      "page": 287,
+      "physicalPage": 288,
+      "file": "s15-288-4.png",
+      "pdfImage": "/Im4",
+      "x": 73.30907985,
+      "y": 310.54970385
+    },
+    {
+      "id": "book-s15-288-5",
+      "itemId": "s15-288-5",
+      "name": "Anneau du lion",
+      "type": "accessory",
+      "types": [
+        "accessory"
+      ],
+      "source": "S15",
+      "page": 287,
+      "physicalPage": 288,
+      "file": "s15-288-5.png",
+      "pdfImage": "/Im5",
+      "x": 73.30906465,
+      "y": 275.30739425
+    },
+    {
+      "id": "book-s15-288-6",
+      "itemId": "s15-288-6",
+      "name": "Anneau des oignons",
+      "type": "accessory",
+      "types": [
+        "accessory"
+      ],
+      "source": "S15",
+      "page": 287,
+      "physicalPage": 288,
+      "file": "s15-288-6.png",
+      "pdfImage": "/Im6",
+      "x": 73.30906465,
+      "y": 239.87756945
+    },
+    {
+      "id": "book-s15-288-7",
+      "itemId": "s15-288-7",
+      "name": "Gant en peau de multigroa",
+      "type": "accessory",
+      "types": [
+        "accessory"
+      ],
+      "source": "S15",
+      "page": 287,
+      "physicalPage": 288,
+      "file": "s15-288-7.png",
+      "pdfImage": "/Im7",
+      "x": 73.30907605,
+      "y": 183.97257065000002
+    },
+    {
+      "id": "book-s15-288-8",
+      "itemId": "s15-288-8",
+      "name": "Anneau de givre",
+      "type": "accessory",
+      "types": [
+        "accessory"
+      ],
+      "source": "S15",
+      "page": 287,
+      "physicalPage": 288,
+      "file": "s15-288-8.png",
+      "pdfImage": "/Im8",
+      "x": 73.30907605,
+      "y": 149.88004135
+    },
+    {
+      "id": "book-s15-288-9",
+      "itemId": "s15-288-9",
+      "name": "Anneau de magma",
+      "type": "accessory",
+      "types": [
+        "accessory"
+      ],
+      "source": "S15",
+      "page": 287,
+      "physicalPage": 288,
+      "file": "s15-288-9.png",
+      "pdfImage": "/Im9",
+      "x": 73.30904555000001,
+      "y": 115.78751205
+    },
+    {
+      "id": "book-s15-288-10",
+      "itemId": "s15-288-10",
+      "name": "Anneau de l’œuf",
+      "type": "accessory",
+      "types": [
+        "accessory"
+      ],
+      "source": "S15",
+      "page": 287,
+      "physicalPage": 288,
+      "file": "s15-288-10.png",
+      "pdfImage": "/Im10",
+      "x": 73.30904935,
+      "y": 80.93262315
+    },
+    {
+      "id": "book-s01-80-0",
+      "itemId": "s01-80-0",
+      "name": "Pourvoyeur de Justice",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S01",
+      "page": 78,
+      "physicalPage": 80,
+      "file": "s01-80-0.png",
+      "pdfImage": "/Im0",
+      "x": 58.86039335,
+      "y": 455.60689185
+    },
+    {
+      "id": "book-s01-80-1",
+      "itemId": "s01-80-1",
+      "name": "Queue de chimère",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S01",
+      "page": 78,
+      "physicalPage": 80,
+      "file": "s01-80-1.png",
+      "pdfImage": "/Im2",
+      "x": 58.86039335,
+      "y": 389.36122535
+    },
+    {
+      "id": "book-s01-80-2",
+      "itemId": "s01-80-2",
+      "name": "Arcanes majeurs",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S01",
+      "page": 78,
+      "physicalPage": 80,
+      "file": "s01-80-2.png",
+      "pdfImage": "/Im1",
+      "x": 58.86039335,
+      "y": 322.20845435
+    },
+    {
+      "id": "book-s01-80-3",
+      "itemId": "s01-80-3",
+      "name": "Midas",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S01",
+      "page": 78,
+      "physicalPage": 80,
+      "file": "s01-80-3.png",
+      "pdfImage": "/Im3",
+      "x": 58.86039335,
+      "y": 254.48875825000002
+    },
+    {
+      "id": "book-s01-80-4",
+      "itemId": "s01-80-4",
+      "name": "Achille",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S01",
+      "page": 78,
+      "physicalPage": 80,
+      "file": "s01-80-4.png",
+      "pdfImage": "/Im4",
+      "x": 58.86039335,
+      "y": 198.73128145
+    },
+    {
+      "id": "book-s01-80-5",
+      "itemId": "s01-80-5",
+      "name": "Bestiarium",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S01",
+      "page": 78,
+      "physicalPage": 80,
+      "file": "s01-80-5.png",
+      "pdfImage": "/Im5",
+      "x": 58.86039335,
+      "y": 144.35431305
+    },
+    {
+      "id": "book-s01-80-6",
+      "itemId": "s01-80-6",
+      "name": "Chiaroscuro",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S01",
+      "page": 78,
+      "physicalPage": 80,
+      "file": "s01-80-6.png",
+      "pdfImage": "/Im6",
+      "x": 58.86039335,
+      "y": 87.86829015
+    },
+    {
+      "id": "book-s01-81-0",
+      "itemId": "s01-81-0",
+      "name": "Lame flottante",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S01",
+      "page": 79,
+      "physicalPage": 81,
+      "file": "s01-81-0.png",
+      "pdfImage": "/Im1",
+      "x": 73.15649395,
+      "y": 455.55019015
+    },
+    {
+      "id": "book-s01-81-1",
+      "itemId": "s01-81-1",
+      "name": "Valse macabre",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S01",
+      "page": 79,
+      "physicalPage": 81,
+      "file": "s01-81-1.png",
+      "pdfImage": "/Im2",
+      "x": 73.15649395,
+      "y": 399.28245945000003
+    },
+    {
+      "id": "book-s01-81-2",
+      "itemId": "s01-81-2",
+      "name": "Métal hurlant",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S01",
+      "page": 79,
+      "physicalPage": 81,
+      "file": "s01-81-2.png",
+      "pdfImage": "/Im0",
+      "x": 73.15649395,
+      "y": 332.10136815
+    },
+    {
+      "id": "book-s01-81-3",
+      "itemId": "s01-81-3",
+      "name": "Tametomo",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S01",
+      "page": 79,
+      "physicalPage": 81,
+      "file": "s01-81-3.png",
+      "pdfImage": "/Im3",
+      "x": 73.15649395,
+      "y": 280.36906835
+    },
+    {
+      "id": "book-s01-81-4",
+      "itemId": "s01-81-4",
+      "name": "Immernacht",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S01",
+      "page": 79,
+      "physicalPage": 81,
+      "file": "s01-81-4.png",
+      "pdfImage": "/Im4",
+      "x": 73.15649395,
+      "y": 231.65294285000002
+    },
+    {
+      "id": "book-s01-81-5",
+      "itemId": "s01-81-5",
+      "name": "Ultimatum",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S01",
+      "page": 79,
+      "physicalPage": 81,
+      "file": "s01-81-5.png",
+      "pdfImage": "/Im5",
+      "x": 73.15649395,
+      "y": 173.11751195
+    },
+    {
+      "id": "book-s01-81-6",
+      "itemId": "s01-81-6",
+      "name": "Représailles",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S01",
+      "page": 79,
+      "physicalPage": 81,
+      "file": "s01-81-6.png",
+      "pdfImage": "/Im6",
+      "x": 73.15649395,
+      "y": 119.50293364999999
+    },
+    {
+      "id": "book-s01-82-0",
+      "itemId": "s01-82-0",
+      "name": "Tunique de danse",
+      "type": "armor",
+      "types": [
+        "armor"
+      ],
+      "source": "S01",
+      "page": 80,
+      "physicalPage": 82,
+      "file": "s01-82-0.png",
+      "pdfImage": "/Im0",
+      "x": 58.86039335,
+      "y": 455.55019015
+    },
+    {
+      "id": "book-s01-82-1",
+      "itemId": "s01-82-1",
+      "name": "Robe élémentaire",
+      "type": "armor",
+      "types": [
+        "armor"
+      ],
+      "source": "S01",
+      "page": 80,
+      "physicalPage": 82,
+      "file": "s01-82-1.png",
+      "pdfImage": "/Im1",
+      "x": 58.86039335,
+      "y": 408.32500095
+    },
+    {
+      "id": "book-s01-82-2",
+      "itemId": "s01-82-2",
+      "name": "Orichalque",
+      "type": "armor",
+      "types": [
+        "armor"
+      ],
+      "source": "S01",
+      "page": 80,
+      "physicalPage": 82,
+      "file": "s01-82-2.png",
+      "pdfImage": "/Im2",
+      "x": 58.86039335,
+      "y": 361.04311005
+    },
+    {
+      "id": "book-s01-82-3",
+      "itemId": "s01-82-3",
+      "name": "Bouclier besace",
+      "type": "shield",
+      "types": [
+        "shield"
+      ],
+      "source": "S01",
+      "page": 80,
+      "physicalPage": 82,
+      "file": "s01-82-3.png",
+      "pdfImage": "/Im3",
+      "x": 58.86039335,
+      "y": 264.09822485
+    },
+    {
+      "id": "book-s01-82-4",
+      "itemId": "s01-82-4",
+      "name": "Bouclier tambour",
+      "type": "shield",
+      "types": [
+        "shield"
+      ],
+      "source": "S01",
+      "page": 80,
+      "physicalPage": 82,
+      "file": "s01-82-4.png",
+      "pdfImage": "/Im4",
+      "x": 58.86039335,
+      "y": 216.87302035000002
+    },
+    {
+      "id": "book-s01-82-5",
+      "itemId": "s01-82-5",
+      "name": "Argus",
+      "type": "shield",
+      "types": [
+        "shield"
+      ],
+      "source": "S01",
+      "page": 80,
+      "physicalPage": 82,
+      "file": "s01-82-5.png",
+      "pdfImage": "/Im5",
+      "x": 58.86039335,
+      "y": 171.06514375
+    },
+    {
+      "id": "book-s01-82-6",
+      "itemId": "s01-82-6",
+      "name": "Bouclier de lames",
+      "type": "shield",
+      "types": [
+        "shield"
+      ],
+      "source": "S01",
+      "page": 80,
+      "physicalPage": 82,
+      "file": "s01-82-6.png",
+      "pdfImage": "/Im6",
+      "x": 58.86039335,
+      "y": 124.49191685
+    },
+    {
+      "id": "book-s01-82-7",
+      "itemId": "s01-82-7",
+      "name": "Bouclier de parade",
+      "type": "shield",
+      "types": [
+        "shield"
+      ],
+      "source": "S01",
+      "page": 80,
+      "physicalPage": 82,
+      "file": "s01-82-7.png",
+      "pdfImage": "/Im7",
+      "x": 58.86039335,
+      "y": 79.34743135
+    },
+    {
+      "id": "book-s01-83-0",
+      "itemId": "s01-83-0",
+      "name": "Anneau de déni",
+      "type": "accessory",
+      "types": [
+        "accessory"
+      ],
+      "source": "S01",
+      "page": 81,
+      "physicalPage": 83,
+      "file": "s01-83-0.png",
+      "pdfImage": "/Im0",
+      "x": 73.15649395,
+      "y": 455.06828705
+    },
+    {
+      "id": "book-s01-83-1",
+      "itemId": "s01-83-1",
+      "name": "Anneau de l’occultiste",
+      "type": "accessory",
+      "types": [
+        "accessory"
+      ],
+      "source": "S01",
+      "page": 81,
+      "physicalPage": 83,
+      "file": "s01-83-1.png",
+      "pdfImage": "/Im1",
+      "x": 73.15649395,
+      "y": 407.84309785
+    },
+    {
+      "id": "book-s01-83-2",
+      "itemId": "s01-83-2",
+      "name": "Anneau d’ivoire",
+      "type": "accessory",
+      "types": [
+        "accessory"
+      ],
+      "source": "S01",
+      "page": 81,
+      "physicalPage": 83,
+      "file": "s01-83-2.png",
+      "pdfImage": "/Im2",
+      "x": 73.15649395,
+      "y": 352.08562105
+    },
+    {
+      "id": "book-s01-83-3",
+      "itemId": "s01-83-3",
+      "name": "Palette magique",
+      "type": "accessory",
+      "types": [
+        "accessory"
+      ],
+      "source": "S01",
+      "page": 81,
+      "physicalPage": 83,
+      "file": "s01-83-3.png",
+      "pdfImage": "/Im3",
+      "x": 73.15649395,
+      "y": 305.97734465
+    },
+    {
+      "id": "book-s01-83-4",
+      "itemId": "s01-83-4",
+      "name": "Diadème de tacticien",
+      "type": "accessory",
+      "types": [
+        "accessory"
+      ],
+      "source": "S01",
+      "page": 81,
+      "physicalPage": 83,
+      "file": "s01-83-4.png",
+      "pdfImage": "/Im4",
+      "x": 73.15649395,
+      "y": 260.01631564999997
+    },
+    {
+      "id": "book-s01-83-5",
+      "itemId": "s01-83-5",
+      "name": "Besace d’alchimiste",
+      "type": "accessory",
+      "types": [
+        "accessory"
+      ],
+      "source": "S01",
+      "page": 81,
+      "physicalPage": 83,
+      "file": "s01-83-5.png",
+      "pdfImage": "/Im7",
+      "x": 73.15649395,
+      "y": 204.82576385000002
+    },
+    {
+      "id": "book-s01-83-6",
+      "itemId": "s01-83-6",
+      "name": "Pendentif de sorcier",
+      "type": "accessory",
+      "types": [
+        "accessory"
+      ],
+      "source": "S01",
+      "page": 81,
+      "physicalPage": 83,
+      "file": "s01-83-6.png",
+      "pdfImage": "/Im5",
+      "x": 73.15649395,
+      "y": 158.31494535000002
+    },
+    {
+      "id": "book-s01-83-7",
+      "itemId": "s01-83-7",
+      "name": "Ruban dansant",
+      "type": "accessory",
+      "types": [
+        "accessory"
+      ],
+      "source": "S01",
+      "page": 81,
+      "physicalPage": 83,
+      "file": "s01-83-7.png",
+      "pdfImage": "/Im6",
+      "x": 73.15649395,
+      "y": 89.50096525000001
+    },
+    {
+      "id": "book-s02-84-0",
+      "itemId": "s02-84-0",
+      "name": "Connecteur",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S02",
+      "page": 82,
+      "physicalPage": 84,
+      "file": "s02-84-0.png",
+      "pdfImage": "/Im0",
+      "x": 58.86039335,
+      "y": 453.48088475000003
+    },
+    {
+      "id": "book-s02-84-1",
+      "itemId": "s02-84-1",
+      "name": "Déchireur Therion",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S02",
+      "page": 82,
+      "physicalPage": 84,
+      "file": "s02-84-1.png",
+      "pdfImage": "/Im1",
+      "x": 58.86039335,
+      "y": 402.35533545
+    },
+    {
+      "id": "book-s02-84-2",
+      "itemId": "s02-84-2",
+      "name": "Arc en carbone",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S02",
+      "page": 82,
+      "physicalPage": 84,
+      "file": "s02-84-2.png",
+      "pdfImage": "/Im2",
+      "x": 58.86039335,
+      "y": 322.06398405
+    },
+    {
+      "id": "book-s02-84-3",
+      "itemId": "s02-84-3",
+      "name": "Lance‑grenades",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S02",
+      "page": 82,
+      "physicalPage": 84,
+      "file": "s02-84-3.png",
+      "pdfImage": "/Im5",
+      "x": 58.86039335,
+      "y": 274.96062105
+    },
+    {
+      "id": "book-s02-84-4",
+      "itemId": "s02-84-4",
+      "name": "Lance à ignition",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S02",
+      "page": 82,
+      "physicalPage": 84,
+      "file": "s02-84-4.png",
+      "pdfImage": "/Im6",
+      "x": 58.86039335,
+      "y": 205.85824985
+    },
+    {
+      "id": "book-s02-84-5",
+      "itemId": "s02-84-5",
+      "name": "Anneau d’interface",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S02",
+      "page": 82,
+      "physicalPage": 84,
+      "file": "s02-84-5.png",
+      "pdfImage": "/Im4",
+      "x": 58.86039335,
+      "y": 147.62892545
+    },
+    {
+      "id": "book-s02-84-6",
+      "itemId": "s02-84-6",
+      "name": "Broyeuse",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S02",
+      "page": 82,
+      "physicalPage": 84,
+      "file": "s02-84-6.png",
+      "pdfImage": "/Im3",
+      "x": 58.86039335,
+      "y": 78.63876744999999
+    },
+    {
+      "id": "book-s02-85-0",
+      "itemId": "s02-85-0",
+      "name": "Générateur RN",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S02",
+      "page": 83,
+      "physicalPage": 85,
+      "file": "s02-85-0.png",
+      "pdfImage": "/Im6",
+      "x": 73.15649395,
+      "y": 450.64625945
+    },
+    {
+      "id": "book-s02-85-1",
+      "itemId": "s02-85-1",
+      "name": "Phalanges fermes",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S02",
+      "page": 83,
+      "physicalPage": 85,
+      "file": "s02-85-1.png",
+      "pdfImage": "/Im0",
+      "x": 73.15649395,
+      "y": 370.22734465
+    },
+    {
+      "id": "book-s02-85-2",
+      "itemId": "s02-85-2",
+      "name": "Rêve de papillon",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S02",
+      "page": 83,
+      "physicalPage": 85,
+      "file": "s02-85-2.png",
+      "pdfImage": "/Im1",
+      "x": 73.15649395,
+      "y": 302.02458585
+    },
+    {
+      "id": "book-s02-85-3",
+      "itemId": "s02-85-3",
+      "name": "Azotophore",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S02",
+      "page": 83,
+      "physicalPage": 85,
+      "file": "s02-85-3.png",
+      "pdfImage": "/Im2",
+      "x": 73.15649395,
+      "y": 243.61514685
+    },
+    {
+      "id": "book-s02-85-4",
+      "itemId": "s02-85-4",
+      "name": "Pilier sismique",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S02",
+      "page": 83,
+      "physicalPage": 85,
+      "file": "s02-85-4.png",
+      "pdfImage": "/Im3",
+      "x": 73.15649395,
+      "y": 195.38483065
+    },
+    {
+      "id": "book-s02-85-5",
+      "itemId": "s02-85-5",
+      "name": "Fusil de sniper",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S02",
+      "page": 83,
+      "physicalPage": 85,
+      "file": "s02-85-5.png",
+      "pdfImage": "/Im4",
+      "x": 73.15649395,
+      "y": 137.59939975
+    },
+    {
+      "id": "book-s02-85-6",
+      "itemId": "s02-85-6",
+      "name": "Tonnerre de Vulcain",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S02",
+      "page": 83,
+      "physicalPage": 85,
+      "file": "s02-85-6.png",
+      "pdfImage": "/Im5",
+      "x": 73.15649395,
+      "y": 80.44151704999999
+    },
+    {
+      "id": "book-s02-86-0",
+      "itemId": "s02-86-0",
+      "name": "Trompeuse",
+      "type": "armor",
+      "types": [
+        "armor"
+      ],
+      "source": "S02",
+      "page": 84,
+      "physicalPage": 86,
+      "file": "s02-86-0.png",
+      "pdfImage": "/Im0",
+      "x": 58.86039335,
+      "y": 452.00688575
+    },
+    {
+      "id": "book-s02-86-1",
+      "itemId": "s02-86-1",
+      "name": "Blouse de labo",
+      "type": "armor",
+      "types": [
+        "armor"
+      ],
+      "source": "S02",
+      "page": 84,
+      "physicalPage": 86,
+      "file": "s02-86-1.png",
+      "pdfImage": "/Im1",
+      "x": 58.86039335,
+      "y": 414.63679905
+    },
+    {
+      "id": "book-s02-86-2",
+      "itemId": "s02-86-2",
+      "name": "Biocape",
+      "type": "armor",
+      "types": [
+        "armor"
+      ],
+      "source": "S02",
+      "page": 84,
+      "physicalPage": 86,
+      "file": "s02-86-2.png",
+      "pdfImage": "/Im2",
+      "x": 58.86039335,
+      "y": 358.48131195
+    },
+    {
+      "id": "book-s02-86-3",
+      "itemId": "s02-86-3",
+      "name": "Psysquelette",
+      "type": "armor",
+      "types": [
+        "armor"
+      ],
+      "source": "S02",
+      "page": 84,
+      "physicalPage": 86,
+      "file": "s02-86-3.png",
+      "pdfImage": "/Im3",
+      "x": 58.86039335,
+      "y": 299.59685155
+    },
+    {
+      "id": "book-s02-86-4",
+      "itemId": "s02-86-4",
+      "name": "Brise‑glace",
+      "type": "shield",
+      "types": [
+        "shield"
+      ],
+      "source": "S02",
+      "page": 84,
+      "physicalPage": 86,
+      "file": "s02-86-4.png",
+      "pdfImage": "/Im4",
+      "x": 58.86039335,
+      "y": 200.43207185
+    },
+    {
+      "id": "book-s02-86-5",
+      "itemId": "s02-86-5",
+      "name": "Bouclier balistique",
+      "type": "shield",
+      "types": [
+        "shield"
+      ],
+      "source": "S02",
+      "page": 84,
+      "physicalPage": 86,
+      "file": "s02-86-5.png",
+      "pdfImage": "/Im5",
+      "x": 58.86039335,
+      "y": 162.73128145
+    },
+    {
+      "id": "book-s02-86-6",
+      "itemId": "s02-86-6",
+      "name": "Pare‑brise",
+      "type": "shield",
+      "types": [
+        "shield"
+      ],
+      "source": "S02",
+      "page": 84,
+      "physicalPage": 86,
+      "file": "s02-86-6.png",
+      "pdfImage": "/Im6",
+      "x": 58.86039335,
+      "y": 125.45569244999999
+    },
+    {
+      "id": "book-s02-86-7",
+      "itemId": "s02-86-7",
+      "name": "Bouclier d’Hekat",
+      "type": "shield",
+      "types": [
+        "shield"
+      ],
+      "source": "S02",
+      "page": 84,
+      "physicalPage": 86,
+      "file": "s02-86-7.png",
+      "pdfImage": "/Im7",
+      "x": 58.86039335,
+      "y": 76.55804845
+    },
+    {
+      "id": "book-s02-87-0",
+      "itemId": "s02-87-0",
+      "name": "Chargeur de rechange",
+      "type": "accessory",
+      "types": [
+        "accessory"
+      ],
+      "source": "S02",
+      "page": 85,
+      "physicalPage": 87,
+      "file": "s02-87-0.png",
+      "pdfImage": "/Im0",
+      "x": 73.15649395,
+      "y": 451.52498265
+    },
+    {
+      "id": "book-s02-87-1",
+      "itemId": "s02-87-1",
+      "name": "Grenades aveuglantes",
+      "type": "accessory",
+      "types": [
+        "accessory"
+      ],
+      "source": "S02",
+      "page": 85,
+      "physicalPage": 87,
+      "file": "s02-87-1.png",
+      "pdfImage": "/Im1",
+      "x": 73.15649395,
+      "y": 403.59114475
+    },
+    {
+      "id": "book-s02-87-2",
+      "itemId": "s02-87-2",
+      "name": "Masque à gaz",
+      "type": "accessory",
+      "types": [
+        "accessory"
+      ],
+      "source": "S02",
+      "page": 85,
+      "physicalPage": 87,
+      "file": "s02-87-2.png",
+      "pdfImage": "/Im2",
+      "x": 73.15649395,
+      "y": 355.06200045
+    },
+    {
+      "id": "book-s02-87-3",
+      "itemId": "s02-87-3",
+      "name": "Casque de casse‑cou",
+      "type": "accessory",
+      "types": [
+        "accessory"
+      ],
+      "source": "S02",
+      "page": 85,
+      "physicalPage": 87,
+      "file": "s02-87-3.png",
+      "pdfImage": "/Im3",
+      "x": 73.15649395,
+      "y": 307.01475925
+    },
+    {
+      "id": "book-s02-87-4",
+      "itemId": "s02-87-4",
+      "name": "Masque d’ego",
+      "type": "accessory",
+      "types": [
+        "accessory"
+      ],
+      "source": "S02",
+      "page": 85,
+      "physicalPage": 87,
+      "file": "s02-87-4.png",
+      "pdfImage": "/Im4",
+      "x": 73.15649395,
+      "y": 248.59938445
+    },
+    {
+      "id": "book-s02-87-5",
+      "itemId": "s02-87-5",
+      "name": "Médikit",
+      "type": "accessory",
+      "types": [
+        "accessory"
+      ],
+      "source": "S02",
+      "page": 85,
+      "physicalPage": 87,
+      "file": "s02-87-5.png",
+      "pdfImage": "/Im5",
+      "x": 73.15649395,
+      "y": 179.23227325000002
+    },
+    {
+      "id": "book-s02-87-6",
+      "itemId": "s02-87-6",
+      "name": "Assembleur portable",
+      "type": "accessory",
+      "types": [
+        "accessory"
+      ],
+      "source": "S02",
+      "page": 85,
+      "physicalPage": 87,
+      "file": "s02-87-6.png",
+      "pdfImage": "/Im7",
+      "x": 73.15649395,
+      "y": 122.78541965
+    },
+    {
+      "id": "book-s02-87-7",
+      "itemId": "s02-87-7",
+      "name": "Omnidex",
+      "type": "accessory",
+      "types": [
+        "accessory"
+      ],
+      "source": "S02",
+      "page": 85,
+      "physicalPage": 87,
+      "file": "s02-87-7.png",
+      "pdfImage": "/Im6",
+      "x": 73.15649395,
+      "y": 73.43994535
+    },
+    {
+      "id": "book-s02-88-0",
+      "itemId": "s02-88-0",
+      "name": "Poigne de Richter",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S02",
+      "page": 86,
+      "physicalPage": 88,
+      "file": "s02-88-0.png",
+      "pdfImage": "/Im0",
+      "x": 58.86039335,
+      "y": 452.77223605
+    },
+    {
+      "id": "book-s02-88-1",
+      "itemId": "s02-88-1",
+      "name": "Racloir",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S02",
+      "page": 86,
+      "physicalPage": 88,
+      "file": "s02-88-1.png",
+      "pdfImage": "/Im1",
+      "x": 58.86039335,
+      "y": 403.77263275
+    },
+    {
+      "id": "book-s02-88-2",
+      "itemId": "s02-88-2",
+      "name": "Batterie de Fimbulvetr",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S02",
+      "page": 86,
+      "physicalPage": 88,
+      "file": "s02-88-2.png",
+      "pdfImage": "/Im2",
+      "x": 58.86039335,
+      "y": 356.90452975
+    },
+    {
+      "id": "book-s02-88-3",
+      "itemId": "s02-88-3",
+      "name": "Canon IEM",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S02",
+      "page": 86,
+      "physicalPage": 88,
+      "file": "s02-88-3.png",
+      "pdfImage": "/Im7",
+      "x": 58.86039335,
+      "y": 319.79899995
+    },
+    {
+      "id": "book-s02-88-4",
+      "itemId": "s02-88-4",
+      "name": "Pique Vanguard",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S02",
+      "page": 86,
+      "physicalPage": 88,
+      "file": "s02-88-4.png",
+      "pdfImage": "/Im3",
+      "x": 58.86039335,
+      "y": 262.36909885
+    },
+    {
+      "id": "book-s02-88-5",
+      "itemId": "s02-88-5",
+      "name": "Crescens",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S02",
+      "page": 86,
+      "physicalPage": 88,
+      "file": "s02-88-5.png",
+      "pdfImage": "/Im4",
+      "x": 58.86039335,
+      "y": 204.12292875
+    },
+    {
+      "id": "book-s02-88-6",
+      "itemId": "s02-88-6",
+      "name": "Griffe‑crochet",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S02",
+      "page": 86,
+      "physicalPage": 88,
+      "file": "s02-88-6.png",
+      "pdfImage": "/Im5",
+      "x": 58.86039335,
+      "y": 155.80904025
+    },
+    {
+      "id": "book-s02-88-7",
+      "itemId": "s02-88-7",
+      "name": "Arbalest Mk II",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S02",
+      "page": 86,
+      "physicalPage": 88,
+      "file": "s02-88-7.png",
+      "pdfImage": "/Im6",
+      "x": 58.86039335,
+      "y": 108.91244904999999
+    },
+    {
+      "id": "book-s02-89-0",
+      "itemId": "s02-89-0",
+      "name": "Déflecteur réactif",
+      "type": "shield",
+      "types": [
+        "shield",
+        "accessory"
+      ],
+      "source": "S02",
+      "page": 87,
+      "physicalPage": 89,
+      "file": "s02-89-0.png",
+      "pdfImage": "/Im0",
+      "x": 73.15649395,
+      "y": 452.38679905
+    },
+    {
+      "id": "book-s02-89-1",
+      "itemId": "s02-89-1",
+      "name": "Mercurialis",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S02",
+      "page": 87,
+      "physicalPage": 89,
+      "file": "s02-89-1.png",
+      "pdfImage": "/Im1",
+      "x": 73.15649395,
+      "y": 372.60039155
+    },
+    {
+      "id": "book-s02-89-2",
+      "itemId": "s02-89-2",
+      "name": "Morphobouclier",
+      "type": "shield",
+      "types": [
+        "shield",
+        "accessory"
+      ],
+      "source": "S02",
+      "page": 87,
+      "physicalPage": 89,
+      "file": "s02-89-2.png",
+      "pdfImage": "/Im3",
+      "x": 73.15649395,
+      "y": 315.13618865
+    },
+    {
+      "id": "book-s02-89-3",
+      "itemId": "s02-89-3",
+      "name": "Carabine à plasma",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S02",
+      "page": 87,
+      "physicalPage": 89,
+      "file": "s02-89-3.png",
+      "pdfImage": "/Im2",
+      "x": 73.15649395,
+      "y": 245.60524385
+    },
+    {
+      "id": "book-s02-89-4",
+      "itemId": "s02-89-4",
+      "name": "Aérowitzer",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S02",
+      "page": 87,
+      "physicalPage": 89,
+      "file": "s02-89-4.png",
+      "pdfImage": "/Im4",
+      "x": 73.15649395,
+      "y": 187.53444305
+    },
+    {
+      "id": "book-s02-89-5",
+      "itemId": "s02-89-5",
+      "name": "Canon Warp",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S02",
+      "page": 87,
+      "physicalPage": 89,
+      "file": "s02-89-5.png",
+      "pdfImage": "/Im5",
+      "x": 73.15649395,
+      "y": 129.99112335
+    },
+    {
+      "id": "book-s01-111-0",
+      "itemId": "s01-111-0",
+      "name": "Couteaux de danse",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S01",
+      "page": 109,
+      "physicalPage": 111,
+      "file": "s01-111-0.png",
+      "pdfImage": "/Im0",
+      "x": 74.53440465,
+      "y": 317.98100675
+    },
+    {
+      "id": "book-s01-111-1",
+      "itemId": "s01-111-1",
+      "name": "Chaînes ardentes",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S01",
+      "page": 109,
+      "physicalPage": 111,
+      "file": "s01-111-1.png",
+      "pdfImage": "/Im1",
+      "x": 74.53441225,
+      "y": 174.94285985000002
+    },
+    {
+      "id": "book-s01-112-0",
+      "itemId": "s01-112-0",
+      "name": "Claymore gardienne",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S01",
+      "page": 110,
+      "physicalPage": 112,
+      "file": "s01-112-0.png",
+      "pdfImage": "/Im0",
+      "x": 60.36122495,
+      "y": 461.53215425
+    },
+    {
+      "id": "book-s01-112-1",
+      "itemId": "s01-112-1",
+      "name": "Gardereine",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S01",
+      "page": 110,
+      "physicalPage": 112,
+      "file": "s01-112-1.png",
+      "pdfImage": "/Im1",
+      "x": 60.36125545,
+      "y": 353.26079195
+    },
+    {
+      "id": "book-s01-112-2",
+      "itemId": "s01-112-2",
+      "name": "Grimoire de force",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S01",
+      "page": 110,
+      "physicalPage": 112,
+      "file": "s01-112-2.png",
+      "pdfImage": "/Im2",
+      "x": 60.36128605,
+      "y": 179.21883025
+    },
+    {
+      "id": "book-s01-113-0",
+      "itemId": "s01-113-0",
+      "name": "Grimoire du vent",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S01",
+      "page": 111,
+      "physicalPage": 113,
+      "file": "s01-113-0.png",
+      "pdfImage": "/Im0",
+      "x": 74.53444275000001,
+      "y": 495.57063695
+    },
+    {
+      "id": "book-s01-113-1",
+      "itemId": "s01-113-1",
+      "name": "Hache de hoplite",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S01",
+      "page": 111,
+      "physicalPage": 113,
+      "file": "s01-113-1.png",
+      "pdfImage": "/Im1",
+      "x": 74.53444275000001,
+      "y": 335.36336155
+    },
+    {
+      "id": "book-s01-113-2",
+      "itemId": "s01-113-2",
+      "name": "Échine de dragon",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S01",
+      "page": 111,
+      "physicalPage": 113,
+      "file": "s01-113-2.png",
+      "pdfImage": "/Im2",
+      "x": 74.53453435,
+      "y": 192.59126685
+    },
+    {
+      "id": "book-s01-114-0",
+      "itemId": "s01-114-0",
+      "name": "Gantelets canon",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S01",
+      "page": 112,
+      "physicalPage": 114,
+      "file": "s01-114-0.png",
+      "pdfImage": "/Im0",
+      "x": 60.36122495,
+      "y": 453.36681005
+    },
+    {
+      "id": "book-s01-114-1",
+      "itemId": "s01-114-1",
+      "name": "Briseterres",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S01",
+      "page": 112,
+      "physicalPage": 114,
+      "file": "s01-114-1.png",
+      "pdfImage": "/Im1",
+      "x": 60.36131655,
+      "y": 310.32863255
+    },
+    {
+      "id": "book-s01-114-2",
+      "itemId": "s01-114-2",
+      "name": "Shuriken géant",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S01",
+      "page": 112,
+      "physicalPage": 114,
+      "file": "s01-114-2.png",
+      "pdfImage": "/Im2",
+      "x": 60.36131655,
+      "y": 104.47951144999999
+    },
+    {
+      "id": "book-s01-115-0",
+      "itemId": "s01-115-0",
+      "name": "Pâle présence",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S01",
+      "page": 113,
+      "physicalPage": 115,
+      "file": "s01-115-0.png",
+      "pdfImage": "/Im0",
+      "x": 74.53444275000001,
+      "y": 495.57063695
+    },
+    {
+      "id": "book-s01-115-1",
+      "itemId": "s01-115-1",
+      "name": "Souvenir funeste",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S01",
+      "page": 113,
+      "physicalPage": 115,
+      "file": "s01-115-1.png",
+      "pdfImage": "/Im1",
+      "x": 74.53441225,
+      "y": 335.36336155
+    },
+    {
+      "id": "book-s01-115-2",
+      "itemId": "s01-115-2",
+      "name": "Tueuse d’anges",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S01",
+      "page": 113,
+      "physicalPage": 115,
+      "file": "s01-115-2.png",
+      "pdfImage": "/Im2",
+      "x": 74.53444275000001,
+      "y": 238.09212125000002
+    },
+    {
+      "id": "book-s02-117-0",
+      "itemId": "s02-117-0",
+      "name": "Brise murs",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S02",
+      "page": 115,
+      "physicalPage": 117,
+      "file": "s02-117-0.png",
+      "pdfImage": "/Im0",
+      "x": 74.42615875,
+      "y": 217.89999785
+    },
+    {
+      "id": "book-s02-117-1",
+      "itemId": "s02-117-1",
+      "name": "Bottes mégatonne",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S02",
+      "page": 115,
+      "physicalPage": 117,
+      "file": "s02-117-1.png",
+      "pdfImage": "/Im1",
+      "x": 74.42614345,
+      "y": 126.19121185
+    },
+    {
+      "id": "book-s02-118-0",
+      "itemId": "s02-118-0",
+      "name": "Ectofusil",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S02",
+      "page": 116,
+      "physicalPage": 118,
+      "file": "s02-118-0.png",
+      "pdfImage": "/Im0",
+      "x": 60.25295245,
+      "y": 453.31334325
+    },
+    {
+      "id": "book-s02-118-1",
+      "itemId": "s02-118-1",
+      "name": "Asclepius",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S02",
+      "page": 116,
+      "physicalPage": 118,
+      "file": "s02-118-1.png",
+      "pdfImage": "/Im1",
+      "x": 60.25295245,
+      "y": 310.43431485
+    },
+    {
+      "id": "book-s02-119-0",
+      "itemId": "s02-119-0",
+      "name": "Clef de mécano",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S02",
+      "page": 117,
+      "physicalPage": 119,
+      "file": "s02-119-0.png",
+      "pdfImage": "/Im0",
+      "x": 74.42615875,
+      "y": 453.31334325
+    },
+    {
+      "id": "book-s02-119-1",
+      "itemId": "s02-119-1",
+      "name": "Étau manuel de bidouilleur",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S02",
+      "page": 117,
+      "physicalPage": 119,
+      "file": "s02-119-1.png",
+      "pdfImage": "/Im1",
+      "x": 74.42614345,
+      "y": 361.60448095
+    },
+    {
+      "id": "book-s02-119-2",
+      "itemId": "s02-119-2",
+      "name": "Pique déflagrante",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S02",
+      "page": 117,
+      "physicalPage": 119,
+      "file": "s02-119-2.png",
+      "pdfImage": "/Im2",
+      "x": 74.42608245,
+      "y": 206.91705725
+    },
+    {
+      "id": "book-s02-119-3",
+      "itemId": "s02-119-3",
+      "name": "Gueuletonnerre",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S02",
+      "page": 117,
+      "physicalPage": 119,
+      "file": "s02-119-3.png",
+      "pdfImage": "/Im3",
+      "x": 74.42608245,
+      "y": 115.20822544999999
+    },
+    {
+      "id": "book-s02-120-0",
+      "itemId": "s02-120-0",
+      "name": "Bouclier gladius",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S02",
+      "page": 118,
+      "physicalPage": 120,
+      "file": "s02-120-0.png",
+      "pdfImage": "/Im0",
+      "x": 60.25295245,
+      "y": 453.31334325
+    },
+    {
+      "id": "book-s02-120-1",
+      "itemId": "s02-120-1",
+      "name": "Aegis ardent",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S02",
+      "page": 118,
+      "physicalPage": 120,
+      "file": "s02-120-1.png",
+      "pdfImage": "/Im1",
+      "x": 60.25295245,
+      "y": 361.60448095
+    },
+    {
+      "id": "book-s02-120-2",
+      "itemId": "s02-120-2",
+      "name": "Calibre instantané",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S02",
+      "page": 118,
+      "physicalPage": 120,
+      "file": "s02-120-2.png",
+      "pdfImage": "/Im2 + /Im3",
+      "x": 57.56003935,
+      "y": 187.67430515
+    },
+    {
+      "id": "book-s02-121-0",
+      "itemId": "s02-121-0",
+      "name": "Affaire glacée",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S02",
+      "page": 119,
+      "physicalPage": 121,
+      "file": "s02-121-0.png",
+      "pdfImage": "/Im0 + /Im1",
+      "x": 70.87154755,
+      "y": 498.11424655
+    },
+    {
+      "id": "book-s02-121-1",
+      "itemId": "s02-121-1",
+      "name": "Tourbillon à combustion",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S02",
+      "page": 119,
+      "physicalPage": 121,
+      "file": "s02-121-1.png",
+      "pdfImage": "/Im2",
+      "x": 74.42609775,
+      "y": 267.56120695
+    },
+    {
+      "id": "book-s02-121-2",
+      "itemId": "s02-121-2",
+      "name": "Tornade infernale",
+      "type": "weapon",
+      "types": [
+        "weapon"
+      ],
+      "source": "S02",
+      "page": 119,
+      "physicalPage": 121,
+      "file": "s02-121-2.png",
+      "pdfImage": "/Im3",
+      "x": 74.42608245,
+      "y": 176.11841215
+    }
+  ]
+}

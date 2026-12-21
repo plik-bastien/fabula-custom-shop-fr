@@ -1,0 +1,24 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
+const {pathToFileURL}=require('node:url');const {chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
+(async()=>{const browser=await chromium.launch({headless:true,channel:'chrome'});try{
+ const page=await browser.newPage({viewport:{width:1440,height:1000}}),errors=[];page.on('pageerror',e=>errors.push(e.message));
+ await page.goto(pathToFileURL(path.resolve(__dirname,'../../output/atelier-fabula.html')).href);
+ const ids=await page.evaluate(()=>FabulaBookIcons.map(x=>x.id));assert.equal(ids.length,53);
+ for(const b of await page.evaluate(()=>Fabula.bases))assert.ok(ids.includes(b.id));
+ async function generate(name,expectedIcon){
+  await page.locator('#generateItemImage').click();await page.waitForFunction(()=>!document.getElementById('downloadItemImage').disabled);
+  assert.equal(await page.locator('[data-visual-index="0"]').getAttribute('data-visual-id'),expectedIcon);assert.equal(await page.locator('#itemImageDialog select').count(),0);
+  assert.ok(await page.locator('#itemImagePreview').evaluate(img=>img.complete&&img.naturalWidth===1600&&img.naturalHeight>120));
+  const dl=page.waitForEvent('download');await page.locator('#downloadItemImage').click();const download=await dl;const bytes=fs.readFileSync(await download.path());assert.equal(bytes.subarray(1,4).toString(),'PNG');assert.equal(bytes.readUInt32BE(16),1600);fs.writeFileSync(path.resolve(__dirname,'../../output/'+name),bytes);
+  await page.locator('#closeItemImage').click();
+ }
+ await generate('exemple-bandeau-arme.png','shuriken');
+ await page.locator('#base').selectOption('katana');await generate('exemple-bandeau-katana.png','katana');
+ await page.locator('#type').selectOption('shield');await page.locator('#qualityOrigin').selectOption('maison');await page.locator('#quality').selectOption('armor-def-2');await generate('exemple-bandeau-bouclier.png','bouclier');
+ await page.locator('#type').selectOption('armor');await page.locator('#base').selectOption('acier');await page.locator('#quality').selectOption('armor-mdef-2');await generate('exemple-bandeau-armure.png','acier');
+ await page.locator('#type').selectOption('accessory');await page.locator('#qualityOrigin').selectOption('glacial');await page.locator('#quality').selectOption('bonus9');await page.locator('#name').fill('Pendentif des glaces éternelles');await page.locator('#notes').fill('Un cristal pâle enchâssé dans un métal ancien.');
+ await page.locator('#generateItemImage').click();await page.waitForFunction(()=>!document.getElementById('downloadItemImage').disabled);await page.locator('[data-visual-index="0"]').click();assert.ok(await page.locator('#iconPickerDialog').isVisible());await page.locator('[data-icon-id="bijou-7"]').click();await page.waitForFunction(()=>!document.getElementById('downloadItemImage').disabled);assert.equal(await page.locator('[data-visual-index="0"]').getAttribute('data-visual-id'),'bijou-7');const dl=page.waitForEvent('download');await page.locator('#downloadItemImage').click();fs.copyFileSync(await(await dl).path(),path.resolve(__dirname,'../../output/exemple-bandeau-accessoire.png'));
+ await page.setViewportSize({width:390,height:844});await page.screenshot({path:path.resolve(__dirname,'../../output/atelier-image-mobile.png')});assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));await page.keyboard.press('Escape');assert.equal(await page.locator('#itemImageDialog').evaluate(x=>x.open),false);
+ await page.locator('#save').click();await page.locator('[data-mode="collection"]').click();await page.locator('[data-open]').click();await page.locator('#generateItemImage').click();await page.waitForFunction(()=>!document.getElementById('downloadItemImage').disabled);assert.equal(await page.locator('[data-visual-index="0"]').getAttribute('data-visual-id'),'bijou-7');await page.locator('[data-visual-index="0"]').click();await page.keyboard.press('End');assert.equal(await page.evaluate(()=>document.activeElement.dataset.iconId),'gen-des');await page.keyboard.press('Home');assert.equal(await page.evaluate(()=>document.activeElement.dataset.iconId),'accessoire');await page.screenshot({path:path.resolve(__dirname,'../../output/atelier-carrousel-mobile.png')});assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));await page.keyboard.press('Escape');assert.equal(await page.locator('#iconPickerDialog').evaluate(x=>x.open),false);assert.equal(await page.locator('#itemImageDialog').evaluate(x=>x.open),true);assert.deepEqual(errors,[]);
+ console.log('Icônes originales, quatre types, PNG 1600 px, changement de visuel, sauvegarde et aperçu mobile : OK.');
+}finally{await browser.close();}})().catch(e=>{console.error(e);process.exit(1);});

@@ -1,0 +1,305 @@
+{
+  "source": "D:\\jdr\\fabula\\Fabula Ultima - livre de base.pdf",
+  "icons": [
+    {
+      "file": "page-131-Im0.png",
+      "physicalPage": 131,
+      "printedPage": 130,
+      "pdfImage": "Im0.jp2"
+    },
+    {
+      "file": "page-131-Im1.png",
+      "physicalPage": 131,
+      "printedPage": 130,
+      "pdfImage": "Im1.jp2"
+    },
+    {
+      "file": "page-131-Im2.png",
+      "physicalPage": 131,
+      "printedPage": 130,
+      "pdfImage": "Im2.jp2"
+    },
+    {
+      "file": "page-131-Im3.png",
+      "physicalPage": 131,
+      "printedPage": 130,
+      "pdfImage": "Im3.jp2"
+    },
+    {
+      "file": "page-131-Im4.png",
+      "physicalPage": 131,
+      "printedPage": 130,
+      "pdfImage": "Im4.jp2"
+    },
+    {
+      "file": "page-131-Im5.png",
+      "physicalPage": 131,
+      "printedPage": 130,
+      "pdfImage": "Im5.jp2"
+    },
+    {
+      "file": "page-131-Im6.png",
+      "physicalPage": 131,
+      "printedPage": 130,
+      "pdfImage": "Im6.jp2"
+    },
+    {
+      "file": "page-131-Im7.png",
+      "physicalPage": 131,
+      "printedPage": 130,
+      "pdfImage": "Im7.jp2"
+    },
+    {
+      "file": "page-131-Im8.png",
+      "physicalPage": 131,
+      "printedPage": 130,
+      "pdfImage": "Im8.jp2"
+    },
+    {
+      "file": "page-131-Im9.png",
+      "physicalPage": 131,
+      "printedPage": 130,
+      "pdfImage": "Im9.jp2"
+    },
+    {
+      "file": "page-132-Im0.png",
+      "physicalPage": 132,
+      "printedPage": 131,
+      "pdfImage": "Im0.jp2"
+    },
+    {
+      "file": "page-132-Im1.png",
+      "physicalPage": 132,
+      "printedPage": 131,
+      "pdfImage": "Im1.jp2"
+    },
+    {
+      "file": "page-132-Im10.png",
+      "physicalPage": 132,
+      "printedPage": 131,
+      "pdfImage": "Im10.jp2"
+    },
+    {
+      "file": "page-132-Im2.png",
+      "physicalPage": 132,
+      "printedPage": 131,
+      "pdfImage": "Im2.jp2"
+    },
+    {
+      "file": "page-132-Im3.png",
+      "physicalPage": 132,
+      "printedPage": 131,
+      "pdfImage": "Im3.jp2"
+    },
+    {
+      "file": "page-132-Im4.png",
+      "physicalPage": 132,
+      "printedPage": 131,
+      "pdfImage": "Im4.jp2"
+    },
+    {
+      "file": "page-132-Im5.png",
+      "physicalPage": 132,
+      "printedPage": 131,
+      "pdfImage": "Im5.jp2"
+    },
+    {
+      "file": "page-132-Im6.png",
+      "physicalPage": 132,
+      "printedPage": 131,
+      "pdfImage": "Im6.jp2"
+    },
+    {
+      "file": "page-132-Im7.png",
+      "physicalPage": 132,
+      "printedPage": 131,
+      "pdfImage": "Im7.jp2"
+    },
+    {
+      "file": "page-132-Im8.png",
+      "physicalPage": 132,
+      "printedPage": 131,
+      "pdfImage": "Im8.jp2"
+    },
+    {
+      "file": "page-132-Im9.png",
+      "physicalPage": 132,
+      "printedPage": 131,
+      "pdfImage": "Im9.jp2"
+    },
+    {
+      "file": "page-133-Im0.png",
+      "physicalPage": 133,
+      "printedPage": 132,
+      "pdfImage": "Im0.jp2"
+    },
+    {
+      "file": "page-133-Im1.png",
+      "physicalPage": 133,
+      "printedPage": 132,
+      "pdfImage": "Im1.jp2"
+    },
+    {
+      "file": "page-133-Im2.png",
+      "physicalPage": 133,
+      "printedPage": 132,
+      "pdfImage": "Im2.jp2"
+    },
+    {
+      "file": "page-133-Im3.png",
+      "physicalPage": 133,
+      "printedPage": 132,
+      "pdfImage": "Im3.jp2"
+    },
+    {
+      "file": "page-133-Im4.png",
+      "physicalPage": 133,
+      "printedPage": 132,
+      "pdfImage": "Im4.jp2"
+    },
+    {
+      "file": "page-133-Im5.png",
+      "physicalPage": 133,
+      "printedPage": 132,
+      "pdfImage": "Im5.jp2"
+    },
+    {
+      "file": "page-133-Im6.png",
+      "physicalPage": 133,
+      "printedPage": 132,
+      "pdfImage": "Im6.jp2"
+    },
+    {
+      "file": "page-133-Im7.png",
+      "physicalPage": 133,
+      "printedPage": 132,
+      "pdfImage": "Im7.jp2"
+    },
+    {
+      "file": "page-133-Im8.png",
+      "physicalPage": 133,
+      "printedPage": 132,
+      "pdfImage": "Im8.jp2"
+    },
+    {
+      "file": "page-134-Im0.png",
+      "physicalPage": 134,
+      "printedPage": 133,
+      "pdfImage": "Im0.jp2"
+    },
+    {
+      "file": "page-134-Im1.png",
+      "physicalPage": 134,
+      "printedPage": 133,
+      "pdfImage": "Im1.jp2"
+    },
+    {
+      "file": "page-286-Im0.png",
+      "physicalPage": 286,
+      "printedPage": 285,
+      "pdfImage": "Im0.jp2"
+    },
+    {
+      "file": "page-286-Im1.png",
+      "physicalPage": 286,
+      "printedPage": 285,
+      "pdfImage": "Im1.jp2"
+    },
+    {
+      "file": "page-286-Im2.png",
+      "physicalPage": 286,
+      "printedPage": 285,
+      "pdfImage": "Im2.jp2"
+    },
+    {
+      "file": "page-286-Im3.png",
+      "physicalPage": 286,
+      "printedPage": 285,
+      "pdfImage": "Im3.jp2"
+    },
+    {
+      "file": "page-286-Im4.png",
+      "physicalPage": 286,
+      "printedPage": 285,
+      "pdfImage": "Im4.jp2"
+    },
+    {
+      "file": "page-286-Im5.png",
+      "physicalPage": 286,
+      "printedPage": 285,
+      "pdfImage": "Im5.jp2"
+    },
+    {
+      "file": "page-287-Im0.png",
+      "physicalPage": 287,
+      "printedPage": 286,
+      "pdfImage": "Im0.jp2"
+    },
+    {
+      "file": "page-287-Im1.png",
+      "physicalPage": 287,
+      "printedPage": 286,
+      "pdfImage": "Im1.jp2"
+    },
+    {
+      "file": "page-287-Im10.png",
+      "physicalPage": 287,
+      "printedPage": 286,
+      "pdfImage": "Im10.jp2"
+    },
+    {
+      "file": "page-287-Im11.png",
+      "physicalPage": 287,
+      "printedPage": 286,
+      "pdfImage": "Im11.jp2"
+    },
+    {
+      "file": "page-287-Im2.png",
+      "physicalPage": 287,
+      "printedPage": 286,
+      "pdfImage": "Im2.jp2"
+    },
+    {
+      "file": "page-287-Im3.png",
+      "physicalPage": 287,
+      "printedPage": 286,
+      "pdfImage": "Im3.jp2"
+    },
+    {
+      "file": "page-287-Im4.png",
+      "physicalPage": 287,
+      "printedPage": 286,
+      "pdfImage": "Im4.jp2"
+    },
+    {
+      "file": "page-287-Im5.png",
+      "physicalPage": 287,
+      "printedPage": 286,
+      "pdfImage": "Im5.jp2"
+    },
+    {
+      "file": "page-287-Im6.png",
+      "physicalPage": 287,
+      "printedPage": 286,
+      "pdfImage": "Im6.jp2"
+    },
+    {
+      "file": "page-287-Im7.png",
+      "physicalPage": 287,
+      "printedPage": 286,
+      "pdfImage": "Im7.jp2"
+    },
+    {
+      "file": "page-287-Im8.png",
+      "physicalPage": 287,
+      "printedPage": 286,
+      "pdfImage": "Im8.jp2"
+    },
+    {
+      "file": "page-287-Im9.png",
+      "physicalPage": 287,
+      "printedPage": 286,
+      "pdfImage": "Im9.jp2"
+    }
+  ]
+}

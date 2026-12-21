@@ -1,0 +1,16 @@
+node_modules/
+dist/
+coverage/
+test-output/
+*.log
+*.zip
+.env
+.env.*
+data/objets-crees.json
+data/boutiques-locales.json
+api/config.local.php
+api/storage/*
+!api/storage/.htaccess
+!api/storage/index.php
+book-icon-data.js
+shop-data.js

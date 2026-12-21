@@ -1,0 +1,14 @@
+{
+  "name": "atelier-fabula",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Forge, catalogue et boutiques de jeu partageables pour Fabula Ultima",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "node build.cjs",
+    "start": "node serve.cjs",
+    "test": "node checks.cjs && node bonus-checks.cjs && node merchant-model-checks.cjs",
+    "test:browser": "node run-browser-checks.cjs",
+    "catalogue:refresh": "node build-shop.cjs"
+  }
+}
