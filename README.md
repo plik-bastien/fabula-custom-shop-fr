@@ -84,7 +84,11 @@ Modifier et republier une boutique conserve son lien. Une nouvelle boutique obti
 
 ## Liste d’achat du joueur
 
-Le joueur ajoute les objets à sa liste et choisit les quantités. « Générer l’image de ma liste » produit un PNG au format des fiches, avec les visuels, statistiques, prix unitaires et total général.
+Une illustration manga est affichée automatiquement en en-tête de chaque boutique, avec son nom. La boutique commence par les catégories (Armes, Boucliers, Armures, Accessoires). Seules les armes proposent des sous-catégories : Épées, Arcs, Arbalètes, Pistolets, Fusils, etc. Armures, boucliers et accessoires affichent directement leurs objets. Les sous-catégories remplacent la grille des catégories, avec une flèche « Retour » dans la première case. Les fiches s’affichent après ce choix. Le fil de navigation permet de remonter et « Tous les équipements » donne accès au catalogue complet. Ces regroupements servent uniquement à la navigation et ne changent pas les règles.
+
+Sur mobile (850 px et moins), la sélection est accessible par une barre fixe en bas de l’écran, avec le nombre d’objets et le total. Elle ouvre une fenêtre pour voir les fiches, retirer des objets et valider vers la préparation de l’image. Sur grand écran, la sélection reste dans la colonne de droite.
+
+La boutique et la sélection du joueur occupent chacune une moitié de la page : catalogue à gauche, sélection à droite avec une icône de sac en pixels et le total. Les deux colonnes utilisent les mêmes fiches avec visuel, prix, statistiques et effets. Chaque objet ne peut être sélectionné qu’une fois ; aucun champ de quantité. « Valider » ouvre la page de préparation (`/shop/?etape=impression#boutique-…`) : les flèches changent l’ordre et un clic sur un visuel ouvre la galerie. L’aperçu se met à jour automatiquement et « Télécharger l’image à imprimer » produit un PNG au format des fiches, avec les statistiques et les prix des objets. Le total reste affiché dans l’interface et aucun récapitulatif de commande n’est ajouté aux fiches de l’image. L’ordre, les visuels et le nom du personnage sont conservés dans le navigateur pour chaque boutique.
 
 Cette liste reste dans le navigateur : **aucun envoi au MJ ni enregistrement du panier sur le serveur**. Le nom du personnage est facultatif.
 
