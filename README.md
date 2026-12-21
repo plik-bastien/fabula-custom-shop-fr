@@ -41,7 +41,7 @@ Pour revenir en arrière : remettez les anciens fichiers du site et conservez le
 ## Créer une boutique
 
 1. **Nom** : ouvrez l’onglet « Créer une boutique », donnez un nom, puis cliquez sur Suivant.
-2. **Choix des objets** : ouvrez l’accordéon « Filtre » pour rechercher par nom, type ou source, puis cliquez sur les équipements dans la même présentation que le catalogue. Ils s’ajoutent dans la colonne de droite, où le bouton × permet de les retirer. Vos créations sauvegardées sont disponibles aussi.
+2. **Choix des objets** : ouvrez l’accordéon « Filtre » pour rechercher par nom, type ou source, puis cliquez sur les équipements dans la même présentation que le catalogue. Ils s’ajoutent dans la colonne de droite, où le bouton × permet de les retirer. Un second clic sur un objet dans le catalogue le retire également. Vos créations sauvegardées sont disponibles aussi.
 3. **Publier** : cliquez sur Publier. Le serveur enregistre la sélection et renvoie un identifiant unique.
 
 Le lien ressemble à `https://votre-site.fr/atelier/#boutique=boutique-…`. Copiez-le aux joueurs. Il ouvre uniquement cette boutique. Modifier puis republier la même boutique conserve son lien. Une nouvelle boutique obtient un autre identifiant. Le lien est public : il ne constitue pas un compte joueur ni une permission d’administration.
