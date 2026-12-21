@@ -23,7 +23,7 @@ Les créations sont dans `api/storage/creations.json`, les boutiques dans `bouti
 ## Boutique en trois étapes
 
 1. Donner un nom.
-2. Cocher les objets, avec recherche et filtres dans la présentation du catalogue.
+2. Cliquer sur les objets pour les ajouter dans la colonne de sélection à droite. Ouvrir l’accordéon « Filtre » pour rechercher et filtrer.
 3. Publier, puis copier le lien `adresse-du-site/#boutique=code-unique`.
 
 Le code est créé et enregistré par le serveur. Modifier la boutique conserve son lien. Le joueur compose sa liste personnelle avec les quantités et génère un PNG formaté, avec les prix et le total. La liste reste locale : aucun envoi au MJ ni écriture de panier sur le serveur.
