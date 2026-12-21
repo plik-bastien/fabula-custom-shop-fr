@@ -1,17 +1,14 @@
 <?php
 declare(strict_types=1);
-// Same-origin JSON API. Only MJ writes persist creations and published shops.
+// API JSON publique : créations et boutiques, sans authentification.
 ini_set('display_errors', '0');
 header('Content-Type: application/json; charset=utf-8');
 header('Cache-Control: no-store');
 header('X-Content-Type-Options: nosniff');
-session_set_cookie_params(['httponly'=>true,'samesite'=>'Strict','secure'=>!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off']);
-if (!@session_start()) { http_response_code(503); echo json_encode(['error'=>'Les sessions PHP sont indisponibles. Vérifiez le dossier de sessions de l’hébergement.']); exit; }
-$configFile = __DIR__ . '/config.local.php';
-$config = is_file($configFile) ? require $configFile : [];
-$hash = (string)($config['admin_password_hash'] ?? getenv('FABULA_ADMIN_PASSWORD_HASH') ?: '');
-$configured = !empty(password_get_info($hash)['algo']);
-$storage = $config['storage_dir'] ?? (getenv('FABULA_STORAGE_DIR') ?: __DIR__ . '/storage');
+// Configuration facultative : seul le chemin de stockage est utilisé.
+$configFile=__DIR__.'/config.local.php';
+$config=is_file($configFile)?require $configFile:[];
+$storage=$config['storage_dir']??(getenv('FABULA_STORAGE_DIR')?:__DIR__.'/storage');
 function reply(array $data, int $status=200): never { http_response_code($status); echo json_encode($data, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_THROW_ON_ERROR); exit; }
 function fail(string $message, int $status=400): never { reply(['error'=>$message],$status); }
 function body(): array {
@@ -22,10 +19,6 @@ function body(): array {
     try { $value=json_decode($raw,true,32,JSON_THROW_ON_ERROR); } catch (Throwable $e) { fail('JSON invalide.'); }
     if (!is_array($value)) fail('Objet JSON requis.');
     return $value;
-}
-function admin(bool $write=false): void {
-    if (empty($_SESSION['admin'])) fail('Connexion MJ requise.',401);
-    if ($write && (!is_string($_SERVER['HTTP_X_CSRF_TOKEN'] ?? null) || !hash_equals($_SESSION['csrf'] ?? '',$_SERVER['HTTP_X_CSRF_TOKEN']))) fail('Session expirée : reconnectez-vous.',403);
 }
 function text(mixed $value,int $max,bool $empty=false): string { if(!is_string($value)||strlen($value)>$max||(!$empty&&trim($value)===''))fail('Texte absent ou trop long.');return $value; }
 function id(mixed $value): string { if(!is_string($value)||!preg_match('/^[a-zA-Z0-9_-]{1,120}$/D',$value))fail('Identifiant invalide.');return $value; }
@@ -58,11 +51,12 @@ function readData(string $name): array {
     if(!is_array($data)||!is_array($data['entries']??null))fail('Fichier de données invalide.',500);return $data;
 }
 function mutate(string $name,callable $change): array {
-    global $storage;if(!is_dir($storage)&&!@mkdir($storage,0700,true))fail('Le dossier JSON ne peut pas être créé.',500);
-    $lock=@fopen($storage.'/'.$name.'.lock','c');if(!$lock||!flock($lock,LOCK_EX))fail('Le stockage JSON est indisponible.',503);
+    global $storage;if(!is_dir($storage)&&!@mkdir($storage,0775,true))fail('Le dossier JSON ne peut pas être créé.',500);
+    if(!is_writable($storage))fail('Le dossier de stockage JSON n’est pas accessible en écriture à PHP.',503);
+    $lock=@fopen($storage.'/'.$name.'.lock','c');if(!$lock)fail('Impossible de créer le verrou JSON. PHP doit pouvoir écrire dans le dossier storage.',503);if(!flock($lock,LOCK_EX)){fclose($lock);fail('Le serveur ne permet pas le verrouillage des fichiers JSON.',503);}
     try{$data=$change(readData($name));$file=$storage.'/'.$name.'.json';$tmp=tempnam($storage,'write-');if($tmp===false)throw new RuntimeException();
         $json=json_encode($data,JSON_UNESCAPED_UNICODE|JSON_UNESCAPED_SLASHES|JSON_PRETTY_PRINT|JSON_THROW_ON_ERROR)."\n";
-        if(file_put_contents($tmp,$json,LOCK_EX)===false)throw new RuntimeException();@chmod($tmp,0600);
+        if(file_put_contents($tmp,$json,LOCK_EX)===false)throw new RuntimeException();@chmod($tmp,0664);
         if(is_file($file)&&!copy($file,$storage.'/'.$name.'.backup.json'))throw new RuntimeException();
         if(!rename($tmp,$file))throw new RuntimeException();
         return $data;
@@ -72,22 +66,14 @@ function mutate(string $name,callable $change): array {
 function upsert(string $name,array $entry): void { mutate($name,function($data)use($entry){$found=false;foreach($data['entries'] as &$old){if($old['id']===$entry['id']){$old=$entry;$found=true;break;}}unset($old);if(!$found)$data['entries'][]=$entry;return $data;}); }
 $action=$_GET['action']??'health';$method=$_SERVER['REQUEST_METHOD'];
 try {
- if($action==='health'&&$method==='GET')reply(['configured'=>$configured,'authenticated'=>!empty($_SESSION['admin']),'csrf'=>!empty($_SESSION['admin'])?($_SESSION['csrf']??''):null]);
- if(!$configured)fail('Configurez le mot de passe MJ dans api/config.local.php.',503);
- if($action==='login'&&$method==='POST'){
-    $input=body();$password=text($input['password']??null,1024);
-    if(($_SESSION['login_blocked_until']??0)>time())fail('Trop de tentatives. Réessayez dans quelques minutes.',429);
-    if(!password_verify($password,$hash)){$_SESSION['failures']=($_SESSION['failures']??0)+1;if($_SESSION['failures']>=8)$_SESSION['login_blocked_until']=time()+300;fail('Mot de passe incorrect.',401);}
-    session_regenerate_id(true);$_SESSION=['admin'=>true,'csrf'=>bin2hex(random_bytes(32))];reply(['authenticated'=>true,'csrf'=>$_SESSION['csrf']]);
- }
- if($action==='logout'&&$method==='POST'){admin(true);$_SESSION=[];session_destroy();reply(['ok'=>true]);}
+ if($action==='health'&&$method==='GET')reply(['ok'=>true,'storageWritable'=>is_dir($storage)?is_writable($storage):is_writable(dirname($storage))]);
  if($action==='creations'&&$method==='GET')reply(readData('creations'));
- if($action==='creation'&&$method==='POST'){admin(true);$entry=creation(body());upsert('creations',$entry);reply(['entry'=>$entry]);}
- if($action==='creation'&&$method==='DELETE'){admin(true);$key=id($_GET['id']??null);mutate('creations',function($d)use($key){$d['entries']=array_values(array_filter($d['entries'],fn($e)=>$e['id']!==$key));return $d;});reply(['ok'=>true]);}
- if($action==='shops'&&$method==='GET'){admin();reply(readData('boutiques'));}
+ if($action==='creation'&&$method==='POST'){$entry=creation(body());upsert('creations',$entry);reply(['entry'=>$entry]);}
+ if($action==='creation'&&$method==='DELETE'){$key=id($_GET['id']??null);mutate('creations',function($d)use($key){$d['entries']=array_values(array_filter($d['entries'],fn($e)=>$e['id']!==$key));return $d;});reply(['ok'=>true]);}
+ if($action==='shops'&&$method==='GET'){reply(readData('boutiques'));}
  if($action==='shop'&&$method==='GET'){$key=id($_GET['id']??null);foreach(readData('boutiques')['entries'] as $s)if($s['id']===$key&&!empty($s['published']))reply(['shop'=>$s]);fail('Boutique introuvable ou non publiée.',404);}
- if($action==='shop'&&$method==='POST'){admin(true);$input=body();$entry=shop($input['shop']??[]);$requested=$input['published']??null;if($requested!==null&&!is_bool($requested))fail('Publication invalide.');
+ if($action==='shop'&&$method==='POST'){$input=body();$entry=shop($input['shop']??[]);$requested=$input['published']??null;if($requested!==null&&!is_bool($requested))fail('Publication invalide.');
     mutate('boutiques',function($data)use(&$entry,$requested){if($requested===true&&str_starts_with($entry['id'],'draft-')){$ids=array_column($data['entries'],'id');do{$entry['id']='boutique-'.bin2hex(random_bytes(12));}while(in_array($entry['id'],$ids,true));}$old=null;foreach($data['entries'] as $e)if($e['id']===$entry['id'])$old=$e;$entry['published']=$requested??($old['published']??false);$entry['updatedAt']=gmdate('c');$data['entries']=array_values(array_filter($data['entries'],fn($e)=>$e['id']!==$entry['id']));$data['entries'][]=$entry;return $data;});reply(['shop'=>$entry]);}
- if($action==='shop'&&$method==='DELETE'){admin(true);$key=id($_GET['id']??null);mutate('boutiques',function($d)use($key){$d['entries']=array_values(array_filter($d['entries'],fn($e)=>$e['id']!==$key));return $d;});reply(['ok'=>true]);}
+ if($action==='shop'&&$method==='DELETE'){$key=id($_GET['id']??null);mutate('boutiques',function($d)use($key){$d['entries']=array_values(array_filter($d['entries'],fn($e)=>$e['id']!==$key));return $d;});reply(['ok'=>true]);}
  fail('Action ou méthode inconnue.',404);
 } catch(Throwable $e) { fail('Erreur serveur. Vérifiez la configuration et les fichiers JSON.',500); }

@@ -14,3 +14,5 @@ api/storage/*
 !api/storage/index.php
 book-icon-data.js
 shop-data.js
+
+public/

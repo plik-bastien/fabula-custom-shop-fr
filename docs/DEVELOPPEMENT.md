@@ -1,64 +1,67 @@
-# Architecture et maintenance
+# Architecture Vue et maintenance
 
-## Organisation
+## Interface active
 
-Le site utilise des scripts JavaScript classiques, chargés dans un ordre explicite par `build.cjs`. Il n’y a pas de framework, de transpilation ni de base SQL. Le build regroupe les scripts, styles et visuels dans `dist/index.html`, puis copie l’API PHP et les données publiques.
+L’application est une SPA Vue 3 construite avec Vite. Les versions exactes des dépendances sont verrouillées dans `package-lock.json`. `src/main.js` monte `App.vue`, importe les styles du livre et installe Vue Router.
 
 | Fichier | Responsabilité |
 | --- | --- |
-| `index.html` | Structure des onglets et formulaires |
-| `merchant-ui.html`, `server-ui.html` | Fragments intégrés au build : assistant boutique et connexion MJ |
-| `style.css`, `book-style.css` | Mise en page générale et style inspiré du livre |
-| `engine.js` | Bases, qualités, prix et calcul d’une création via `Fabula.equipment(config)` |
-| `bonus-complete.js` | 40 qualités du bonus Noël |
-| `app.js` | État de la forge, navigation, fiches, validation des champs et colonnes par type |
-| `basket.js` | Panier d’images de l’atelier ; distinct du panier d’achat joueur |
-| `item-image.js` | Génération PNG et choix d’un visuel |
-| `icon-effects.js` | Résolution des icônes et effets de couleur |
-| `build-icons.cjs` | Bibliothèque de visuels intégrée, issue des PNG et du manifeste |
-| `shop.js` | Catalogue, recherche, filtres, conversion d’une référence en fiche exportable |
-| `server.js` | Client API, connexion MJ et synchronisation des créations |
-| `merchant-model.js` | Validation des données de boutique, panier, quantités et récapitulatif |
-| `merchants.js` | Assistant Nom → Objets → Publication ; vitrine et liste d’achat locale exportable en PNG |
-| `api/index.php` | Sessions, accès MJ, JSON sur disque, publication des boutiques |
-| `build.cjs`, `serve.cjs` | Préparation de `dist/` et aperçu local PHP |
+| `src/router.js` | Navigation HTML5 : forge, catalogue, fiches, panier, shop et shop-edit |
+| `src/views/Forge.vue` | Formulaire réactif, validation, génération aléatoire, aperçu et sauvegarde |
+| `src/views/Catalogue.vue` | Catalogue, tri, filtres et pagination |
+| `src/views/Collection.vue` | Fiches sauvegardées, import/export et chargement dans la forge |
+| `src/views/Basket.vue` | Panier d’images, ordre des équipements et export PNG |
+| `src/views/ShopEdit.vue` | Assistant Nom → Sélection → Publication, clic réversible et colonne de droite |
+| `src/views/Shop.vue` | Chargement par fragment, liste d’achat locale et PNG du joueur |
+| `src/components/EquipmentList.vue` | Présentation commune des équipements et colonnes par type |
+| `src/components/Filters.vue` | Accordéon Filtre réutilisable |
+| `src/components/IconPicker.vue`, `IconImage.vue` | Galerie, miniature réactive et effets de couleur |
+| `src/components/ImageDialog.vue` | Aperçu et téléchargement du PNG, changement de visuels |
+| `src/state.js` | État partagé réactif, copies locales et synchronisation des créations |
+| `src/lib/domain.js` | Adaptation du moteur, instantanés et colonnes |
+| `src/lib/image.js` | Rendu Canvas pur des bandeaux, sans manipulation des écrans |
+| `src/lib/base.js` | Détection du dossier de déploiement depuis le module d’entrée |
+| `src/lib/api.js` | Requêtes JSON vers PHP, sans authentification ni session |
+| `engine.js`, `bonus-complete.js` | Moteur existant et qualités Noël, conservés pour ne pas modifier les règles |
+| `icon-effects.js` | Palette et effets magiques des visuels |
+| `api/index.php` | Lecture et écritures JSON des créations et boutiques |
+| `prepare-vue.cjs` | Prépare les images et JSON publics depuis les ressources versionnées |
+| `build.cjs`, `package-vue.cjs` | Compilation Vite et paquet PHP/FTP |
 
-Ordre important : moteur → application → visuels/panier → client serveur → catalogue → modèle boutique → interface boutique. `FabulaServer.ready` et `FabulaShop.ready` évitent de lire les données avant leur chargement.
+Les anciens scripts d’interface à la racine sont conservés comme historique de travail mais ne sont pas chargés par l’application Vue. Les tests de référence de l’interface sont désormais dans `tests/vue-browser-checks.cjs`.
 
-## Modifier un comportement
+## Mise en page
 
-- Prix ou calcul d’une amélioration : `engine.js` ; ajouter un contrôle dans `checks.cjs` ou un fichier de test ciblé.
-- Colonnes armes/armures/accessoires : fonction `equipmentColumns` dans `app.js`. Les listes de fiches, catalogue et boutiques la partagent.
-- Présentation : `book-style.css`. Tester le format ordinateur et mobile, notamment les cinq colonnes des protections.
-- Catalogue d’un objet existant : `data/equipements.json`, puis `npm run build`.
-- Nouvelle image de catalogue : PNG dans `assets/catalogue-icons/` et correspondance dans `manifest.json`, puis `build-icons.cjs`.
-- Étapes de la boutique : `merchant-ui.html` et `merchants.js` ; conserver la génération des identifiants côté PHP.
-- Nouveau champ persistant : validation dans le client ET `api/index.php`, puis documentation de son format.
+Les classes des tableaux et du livre sont réutilisées depuis `style.css` et `book-style.css`. `src/vue.css` adapte la navigation RouterLink et les composants Vue. Les protections affichent Défense, Défense magique et Initiative ; leur rendu ne dépend jamais de la simple présence d’un tableau d’attributs.
 
-Une création reste une configuration recalculée par le moteur. Un objet du livre ajouté au panier d’images garde un instantané de ses statistiques pour ne pas modifier les effets publiés dans le livre.
+Les modales sont pilotées par l’état Vue. Le DOM des listes et formulaires est rendu par des templates, sans `innerHTML`. Le Canvas est réservé à la création des images à télécharger.
 
-## Construire sans les PDF
+## Routes et déploiement
 
-Le dépôt contient les JSON, les PNG extraits et leur manifeste. `npm run build` n’exige pas le dossier documentaire externe. Les fichiers `book-icon-data.js` et `shop-data.js` sont générés et ignorés par Git.
+Vue Router utilise `createWebHistory`. Le chemin du dossier d’installation est dérivé du module d’entrée : il n’est pas nécessaire de recompiler spécialement pour `/atelier/`.
 
-`npm run catalogue:refresh` est une opération distincte, réservée à l’actualisation depuis le corpus documentaire local. Elle exige le dossier `../../base-connaissances/`. Les scripts Python d’extraction exigent pypdf/Pillow et les PDF locaux. Ils ne modifient jamais les PDF.
+Le paquet fournit `forge/index.html`, `shop/index.html`, `shop-edit/index.html`, `catalogue/index.html`, `fiches/index.html` et `panier/index.html`. Les chemins de leurs ressources sont adaptés. Ces entrées permettent l’ouverture et le rafraîchissement directs des routes sur un hébergement FTP, même sans réécriture Apache.
 
-Dans le dossier de travail d’origine, le build maintient aussi les anciens chemins `../../output/atelier-fabula*.html` et `../../output/atelier-fabula-ftp/` pour les raccourcis existants. Un checkout autonome construit dans son propre `dist/`.
+Le fragment de `/shop/#boutique-…` sert seulement d’identifiant pour PHP. Le contenu n’est pas encodé dans le fragment. L’ancien format `/#boutique=…` reste reconnu. Le nom et le contenu d’une boutique peuvent changer sans changement de code.
 
-## Persistance
+## Données et images
 
-Le serveur est la référence pour les créations synchronisées et les boutiques. Les fiches locales non synchronisées sont conservées et peuvent être envoyées au serveur. Les réussites et erreurs sont affichées séparément.
+Le build prépare `public/data/equipements.json`, `public/data/visuels.json` et les PNG sous `public/assets/icons/`. Ces fichiers générés sont copiés dans `dist/` par Vite. Les visuels sont chargés à la demande au lieu d’intégrer toutes les images en base64 dans le JavaScript.
 
-PHP sérialise chaque mutation JSON avec un fichier `.lock`, écrit un fichier temporaire, garde la version précédente, puis remplace le JSON. Ne pas modifier les JSON par FTP pendant que des utilisateurs enregistrent : faire une sauvegarde et effectuer la maintenance au calme.
+`data/equipements.json` contient le catalogue de référence. Les scripts d’extraction et `npm run catalogue:refresh` restent des opérations séparées nécessitant le corpus documentaire local ; le build normal n’utilise aucun PDF.
 
-Le code public est un identifiant aléatoire produit par `random_bytes`, enregistré dans le JSON et placé dans `#boutique=…`. Il ne contient pas la sélection encodée et ne donne aucun droit MJ. Une modification du contenu conserve l’identifiant.
+Les créations sont enregistrées comme configurations, recalculées par le moteur. Les éléments du panier d’images sont des instantanés pour préserver les statistiques exactes des objets des livres.
 
-Le panier joueur est une liste locale. `shoppingList()` prépare des instantanés dont le nom contient la quantité et le prix correspond au sous-total ; les notes de la dernière ligne contiennent le total général, le nom de la boutique et, facultativement, le personnage. `FabulaCard.openItems` reçoit un titre d’aperçu et un nom de PNG. Aucun appel d’écriture serveur n’est effectué depuis cette liste.
+## API sans compte
 
-## Tests
+Aucun mot de passe, jeton CSRF ou cookie de session n’est demandé. Les interfaces accèdent directement à l’API du même site. `config.local.php` est facultatif et sert uniquement à personnaliser `storage_dir`. Les anciens champs d’authentification sont ignorés.
 
-`npm test` : moteur, bonus et modèle des boutiques. `npm run test:browser` : contrôles ciblés des menus, créations PV/PM, catalogue, visuels, puis parcours serveur complet.
+Les fichiers JSON sont toujours protégés par verrou et remplacés après écriture d’un fichier temporaire, avec une sauvegarde précédente. Les noms de fichiers sont fixés par le code ; le code public d’une boutique ne devient jamais un chemin disque. Les erreurs distinguent dossier non inscriptible et verrouillage non supporté.
 
-`server-checks.cjs` lance un vrai serveur PHP sur un port local libre, utilise un répertoire temporaire, ouvre des contextes MJ/joueur séparés et vérifie les fichiers JSON, le code public, les quantités et le PNG de la liste sans envoi au serveur. Il n’emploie pas la configuration privée de production.
+## Tester
 
-Les anciens scripts relatifs aux monstres et au loot sont conservés comme historique de travail mais ne sont pas chargés par le site ni inclus dans les tests de référence.
+`npm test` vérifie le moteur et le modèle de liste. `npm run test:browser` ouvre la vraie application compilée avec Playwright et un PHP local sur port libre. Les JSON sont isolés dans un dossier temporaire.
+
+Le parcours couvre les entrées directes et un sous-dossier, l’absence de connexion, les créations et leurs visuels, les armures, les listes, le clic réversible, la publication avec code, le PNG joueur sans écriture serveur et plusieurs tailles d’écran.
+
+Pour modifier un écran, éditer son composant dans `src/views/`. Pour modifier un calcul, intervenir dans `engine.js` et compléter les tests du moteur. Pour modifier un format persistant, modifier et documenter aussi sa validation PHP.

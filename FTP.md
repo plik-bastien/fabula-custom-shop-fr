@@ -1,37 +1,41 @@
-# Mise en ligne et mises à jour FTP
+# Déploiement Vue et PHP par FTP
 
 ## Première installation
 
-1. Dans le dossier du code, lancez `php tools/create-admin.php` et choisissez votre mot de passe MJ.
-2. Lancez `npm run build`.
-3. Transférez le contenu de `dist/` par FTP dans votre dossier web.
-4. Vérifiez la présence de `api/config.local.php` et que PHP peut écrire dans `api/storage/`.
-5. Ouvrez le site et cliquez sur Connexion MJ.
+1. Dans le dossier du code : `npm ci`, puis `npm run build`.
+2. Transférer **tout le contenu de dist/** dans le dossier web.
+3. Vérifier que PHP peut écrire dans `api/storage/`.
+4. Ouvrir `adresse-du-site/forge/`.
 
-Hébergement requis : PHP 8.1 ou plus récent, sessions PHP actives. Aucun SQL requis. Les PDF ne sont pas à transférer. Ouvrir le fichier HTML directement sur l’ordinateur donne un aperçu local sans sauvegarde serveur.
+Aucun compte MJ et aucun mot de passe ne sont nécessaires. PHP 8.1 minimum est requis pour les JSON ; Node.js 22.18 minimum est utilisé uniquement pour compiler le site. Aucun PDF ni base SQL à transférer.
+
+## Les adresses
+
+- `forge/` : création des objets.
+- `shop-edit/` : nom → choix des objets → publication.
+- `shop/#code-unique` : consultation d’une boutique et liste d’achat PNG.
+- `catalogue/`, `fiches/`, `panier/` : autres écrans de l’atelier.
+
+Les routes fonctionnent aussi dans un sous-dossier, par exemple `mon-site.fr/atelier/shop/#boutique-…`. Transférer les dossiers de routes et assets/ : ils permettent l’ouverture et le rafraîchissement directs des pages.
 
 ## Mettre à jour sans perdre les créations
 
-1. Téléchargez une sauvegarde de `api/storage/` et de `api/config.local.php`.
-2. Préparez la version avec `npm test` puis `npm run build`.
-3. Transférez les nouveaux `index.html`, `api/index.php`, `assets/` et `data/`.
-4. Gardez le dossier serveur `api/storage/` et sa configuration : ne les supprimez pas et ne les remplacez pas par des fichiers vides.
-5. Rechargez avec Ctrl+F5.
+1. Télécharger une sauvegarde de `api/storage/` et de l’éventuel `api/config.local.php`.
+2. Préparer la nouvelle version avec `npm ci`, `npm test` puis `npm run build`.
+3. Transférer les nouveaux fichiers et dossiers de dist/.
+4. Ne pas supprimer ni remplacer les JSON du stockage serveur par des fichiers vides.
+5. Recharger avec Ctrl+F5.
 
-Les créations sont dans `api/storage/creations.json`, les boutiques dans `boutiques.json`. Ils sont créés par PHP après les premiers enregistrements. Le site affiche explicitement les erreurs d’écriture.
+La configuration locale est facultative et sert seulement au chemin de stockage. Un ancien admin_password_hash est ignoré ; ne pas créer un nouveau mot de passe.
 
-## Boutique en trois étapes
+## Si une sauvegarde échoue
 
-1. Donner un nom.
-2. Cliquer sur les objets pour les ajouter dans la colonne de sélection à droite. Ouvrir l’accordéon « Filtre » pour rechercher et filtrer.
-3. Publier, puis copier le lien `adresse-du-site/#boutique=code-unique`.
+Vérifier que `api/storage/` existe, que PHP en est propriétaire ou dispose des droits d’écriture, et que les fichiers JSON/verrou sont modifiables. Des permissions 775 pour le dossier et 664 pour les fichiers peuvent convenir selon l’hébergement.
 
-Le code est créé et enregistré par le serveur. Modifier la boutique conserve son lien. Le joueur compose sa liste personnelle avec les quantités et génère un PNG formaté, avec les prix et le total. La liste reste locale : aucun envoi au MJ ni écriture de panier sur le serveur.
+Le message affiché distingue un problème de dossier, de verrou et d’écriture JSON. Les fiches gardent aussi une copie locale ; le bouton « Envoyer mes fiches locales » est dans Mes fiches.
 
-## Anciennes créations locales
+## Aperçu sur l’ordinateur
 
-Après connexion MJ, utilisez « Envoyer mes fiches locales » pour transférer les fiches de ce navigateur vers le serveur. L’ancien fichier `data/objets-crees.json` reste un format de compatibilité ; les nouvelles sauvegardes passent par PHP.
+Lancer `npm start`, puis ouvrir http://127.0.0.1:4318/forge/. Une application Vue avec ces routes doit être servie par HTTP : ne pas ouvrir directement un fichier HTML.
 
-Pour Apache, garder `api/storage/.htaccess`. Sur un hébergement différent, bloquer l’accès HTTP au stockage ou configurer un dossier hors de l’espace public. Les exports et sauvegardes se font en conservant les JSON originaux ; le build ne les reconstruit pas.
-
-Documentation complète : README.md et docs/ dans le dossier du code.
+Le joueur compose sa liste personnelle, ajuste les quantités et génère un PNG avec les visuels, statistiques, prix et total. La liste n’est pas soumise au MJ.

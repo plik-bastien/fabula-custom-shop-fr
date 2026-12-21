@@ -1,80 +1,90 @@
-# L’Atelier Fabula
+# L’Atelier Fabula · Vue 3
 
-Forge d’équipements, catalogue illustré et boutiques de jeu pour Fabula Ultima. Interface en français, inspirée du livre. Les objets créés et les boutiques sont enregistrés dans des fichiers JSON sur le serveur PHP.
+Forge, catalogue illustré, fiches, panier d’images et boutiques partagées. Toutes les interfaces actives sont des composants Vue 3. Vue Router gère la navigation et le style du livre est conservé.
+
+## Routes
+
+| Adresse | Utilisation |
+| --- | --- |
+| `/forge/` | Créer des armes, armures, boucliers et accessoires |
+| `/shop/#boutique-…` | Afficher une boutique et préparer sa liste d’achat PNG |
+| `/shop-edit/` | Créer ou modifier une boutique en trois étapes |
+| `/catalogue/` | Catalogue complet et filtres |
+| `/fiches/` | Objets créés et sauvegardés |
+| `/panier/` | Assembler plusieurs fiches dans une image |
+
+Le site fonctionne à la racine d’un domaine ou dans un sous-dossier : par exemple `/atelier/forge/`. Les liens de boutique pointent automatiquement vers `/atelier/shop/#code`. Les anciens liens `/#boutique=code` continuent d’ouvrir la boutique.
 
 ## Installer une première fois
 
-Il faut **Node.js 22 ou plus récent** sur votre ordinateur pour préparer les fichiers, et **PHP 8.1 ou plus récent** sur l’hébergement. Aucune base SQL ni dépendance npm n’est nécessaire pour utiliser le site.
+Il faut **Node.js 22.18 ou plus récent** pour préparer les fichiers, et **PHP 8.1 ou plus récent** sur l’hébergement. Aucune base SQL. Aucune connexion MJ et aucun mot de passe à configurer.
 
-Depuis ce dossier :
+Dans le dossier du code :
 
 ```powershell
-php tools/create-admin.php
+npm ci
 npm run build
 ```
 
-La première commande vous fait choisir le mot de passe MJ et crée `api/config.local.php`. La seconde prépare **`dist/`**, le dossier à transférer par FTP.
+Transférez **le contenu de `dist/`** par FTP dans votre dossier web, puis ouvrez `adresse-du-site/forge/`.
 
-1. Transférez **le contenu de `dist/`** dans le dossier web de votre choix.
-2. Vérifiez que `api/config.local.php` a bien été transféré.
-3. Le dossier `api/storage/` doit être accessible en écriture à PHP. Votre hébergeur peut vous indiquer les permissions nécessaires.
-4. Ouvrez l’adresse du site, cliquez sur **Connexion MJ** et utilisez votre mot de passe.
-5. Créez une fiche : le message « Fiche enregistrée dans le JSON du serveur » confirme la sauvegarde.
+Le dossier **`api/storage/` doit être accessible en écriture à PHP**. Les JSON sont créés automatiquement au premier enregistrement. Si nécessaire, utilisez les permissions adaptées à votre hébergement (souvent 775 pour le dossier et 664 pour les fichiers), avec le bon propriétaire.
 
-Les PDF originaux ne sont pas nécessaires sur l’hébergement. Le site fonctionne à la racine d’un domaine ou dans un sous-dossier. Utilisez l’adresse HTTPS de votre hébergement pour l’utilisation normale.
+`api/config.local.php` est facultatif. Il ne sert plus qu’à choisir un autre dossier de stockage :
 
-Pour un essai sur votre ordinateur : `npm start`, puis `http://127.0.0.1:4318`. La commande utilise PHP. Définissez `FABULA_PHP` si `php` n’est pas dans votre PATH. Ouvrir directement `dist/index.html` permet seulement un aperçu avec copies locales, sans publication serveur.
+```php
+<?php
+return ['storage_dir' => __DIR__ . '/storage'];
+```
+
+Un ancien `admin_password_hash` peut rester dans ce fichier : il est ignoré. Les écritures sont disponibles depuis les interfaces sans compte.
+
+## Tester sur son ordinateur
+
+```powershell
+npm run build
+npm start
+```
+
+Ouvrir **http://127.0.0.1:4318/forge/**. PHP est nécessaire pour les sauvegardes. Si `php` n’est pas dans votre PATH, renseignez `FABULA_PHP` avec son chemin.
+
+L’application Vue doit être ouverte par HTTP, pas en ouvrant directement un fichier HTML avec `file://`.
+
+Pour développer avec rechargement automatique : garder le serveur PHP lancé, puis `npm run dev` dans un second terminal. Vite utilise le serveur PHP local pour `/api/`.
 
 ## Mettre à jour facilement par FTP
 
-1. **Sauvegardez sur votre ordinateur** le dossier serveur `api/storage/` et le fichier `api/config.local.php`.
-2. Modifiez le code, ou récupérez la nouvelle version avec `git pull` si un dépôt distant a été configuré.
-3. Lancez `npm test`, puis `npm run build`.
-4. Transférez les nouveaux fichiers de `dist/` par FTP : `index.html`, `api/index.php`, `assets/` et `data/`.
-5. **Conservez sur le serveur `api/storage/` et `api/config.local.php`** : ne les supprimez pas et ne les remplacez pas par un dossier vide.
-6. Rechargez la page avec Ctrl+F5, puis vérifiez une fiche et une boutique.
+1. Sauvegarder sur l’ordinateur le dossier serveur **`api/storage/`** et votre éventuel **`api/config.local.php`**.
+2. Récupérer/modifier le code. Lancer `npm ci` si les dépendances ont changé.
+3. Lancer `npm test`, puis `npm run build`.
+4. Transférer les fichiers de `dist/`, notamment `index.html`, les dossiers de routes (`forge/`, `shop/`, `shop-edit/`, etc.), `assets/`, `data/` et `api/index.php`.
+5. **Conserver les JSON et la configuration du serveur** : ne pas remplacer `api/storage/` par un dossier vide.
+6. Recharger avec Ctrl+F5, puis vérifier `/forge/` et un lien de boutique.
 
-Vous n’avez pas à réexporter les créations à chaque mise à jour. Elles restent dans le JSON du serveur. Le build normal utilise le catalogue JSON déjà présent dans le dépôt et ne relit pas les PDF.
-
-Pour revenir en arrière : remettez les anciens fichiers du site et conservez les JSON actuels. Si vous devez restaurer les données, arrêtez les modifications puis remettez votre sauvegarde de `api/storage/`.
+Les dossiers de routes contiennent de vrais points d’entrée HTML : recharger directement `/shop-edit/` fonctionne aussi sur les hébergements FTP sans réécriture d’URL. Le build normal utilise les données déjà présentes dans le dépôt et ne relit pas les PDF.
 
 ## Créer une boutique
 
-1. **Nom** : ouvrez l’onglet « Créer une boutique », donnez un nom, puis cliquez sur Suivant.
-2. **Choix des objets** : ouvrez l’accordéon « Filtre » pour rechercher par nom, type ou source, puis cliquez sur les équipements dans la même présentation que le catalogue. Ils s’ajoutent dans la colonne de droite, où le bouton × permet de les retirer. Un second clic sur un objet dans le catalogue le retire également. Vos créations sauvegardées sont disponibles aussi.
-3. **Publier** : cliquez sur Publier. Le serveur enregistre la sélection et renvoie un identifiant unique.
+1. **Nom** : donner un nom à la boutique.
+2. **Choix des objets** : ouvrir l’accordéon « Filtre » pour rechercher par nom, type ou source. Cliquer sur un équipement l’ajoute dans la colonne de droite ; recliquer le retire. Le bouton × permet aussi de le retirer.
+3. **Publier** : PHP enregistre la boutique et crée son code unique. Copier le lien `/shop/#code` aux joueurs.
 
-Le lien ressemble à `https://votre-site.fr/atelier/#boutique=boutique-…`. Copiez-le aux joueurs. Il ouvre uniquement cette boutique. Modifier puis republier la même boutique conserve son lien. Une nouvelle boutique obtient un autre identifiant. Le lien est public : il ne constitue pas un compte joueur ni une permission d’administration.
+Modifier et republier une boutique conserve son lien. Une nouvelle boutique obtient un autre code. Les créations de la forge sont proposées dans la sélection.
 
 ## Liste d’achat du joueur
 
-Le joueur ajoute les objets à sa liste, ajuste les quantités et peut indiquer son personnage. Le bouton **« Générer l’image de ma liste »** prépare un PNG au format des fiches du livre : visuel, nom et quantité, prix de la ligne, statistiques, effets, prix unitaire et total général.
+Le joueur ajoute les objets à sa liste et choisit les quantités. « Générer l’image de ma liste » produit un PNG au format des fiches, avec les visuels, statistiques, prix unitaires et total général.
 
-La liste reste dans le navigateur du joueur et n’est pas envoyée au MJ ni enregistrée sur le serveur. Il n’y a pas de validation d’achat, de réservation de stock ni de débit de fiche de personnage. Le joueur télécharge simplement son image.
+Cette liste reste dans le navigateur : **aucun envoi au MJ ni enregistrement du panier sur le serveur**. Le nom du personnage est facultatif.
 
-## Où sont les sauvegardes ?
+## Sauvegardes et Git
 
-| Fichier serveur | Contenu |
-| --- | --- |
-| `api/storage/creations.json` | Objets créés avec la forge |
-| `api/storage/boutiques.json` | Nom, sélection et publication des boutiques |
-| `api/storage/*.backup.json` | Copie précédente avant une écriture |
+- `api/storage/creations.json` : configurations des objets créés.
+- `api/storage/boutiques.json` : boutiques, objets sélectionnés et codes publics.
+- `*.backup.json` : version précédente avant écriture.
+- Le navigateur conserve aussi les fiches non synchronisées et les paniers locaux. « Envoyer mes fiches locales » dans Mes fiches permet de migrer les anciennes créations.
 
-Ces fichiers apparaissent après les premières sauvegardes. Ils sont écrits sous verrou pour éviter que deux enregistrements se remplacent. Avec Apache, `.htaccess` bloque leur téléchargement direct ; les lectures utiles passent par l’API. Sur un autre serveur, bloquez également l’accès HTTP à `api/storage/` ou choisissez un `storage_dir` hors du dossier public dans `api/config.local.php`.
-
-Le navigateur garde une copie locale des fiches. Le bouton « Envoyer mes fiches locales » permet de transférer vos anciennes fiches vers le serveur après connexion MJ. Une erreur de sauvegarde serveur est affichée et ne doit pas être confondue avec un enregistrement réussi.
-
-## Développer et vérifier
-
-```powershell
-npm run build
-npm test
-npm run test:browser
-```
-
-Les tests navigateur demandent Playwright et Chrome, et les tests serveur demandent PHP. Ils utilisent un dossier temporaire et un mot de passe de test, sans toucher à vos JSON réels. `PLAYWRIGHT_MODULE` permet de préciser le chemin d’une installation Playwright existante. Voir [docs/DEVELOPPEMENT.md](docs/DEVELOPPEMENT.md).
-
-Le code est suivi par un **dépôt Git local** dans ce dossier. Aucun dépôt distant n’est configuré automatiquement.
+Le dépôt Git local est dans ce dossier. Aucun dépôt distant n’est configuré automatiquement. `dist/`, `node_modules/`, `public/` généré, les JSON serveur et `config.local.php` sont ignorés.
 
 ```powershell
 git status
@@ -82,12 +92,17 @@ git add .
 git commit -m "Description de la modification"
 ```
 
-`api/config.local.php`, les sauvegardes serveur, les données personnelles locales, `dist/` et les fichiers générés ne sont pas versionnés.
+## Code et vérifications
 
-## Documentation du code
+```powershell
+npm test
+npm run test:browser
+```
 
-- [Architecture et points de modification](docs/DEVELOPPEMENT.md)
-- [API et formats JSON](docs/API.md)
+Les tests navigateur demandent Playwright et Chrome ; ils utilisent un vrai PHP avec un stockage temporaire. `PLAYWRIGHT_MODULE` permet de préciser le chemin d’une installation Playwright existante.
+
+- [Architecture Vue et maintenance](docs/DEVELOPPEMENT.md)
+- [API PHP et formats JSON](docs/API.md)
 - [Installation FTP](FTP.md)
 
 Les règles de base, les options des Atlas et les améliorations maison sont distinguées dans les fiches. La présence d’un objet dans le catalogue n’active pas automatiquement une option de campagne.

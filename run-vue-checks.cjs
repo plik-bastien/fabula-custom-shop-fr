@@ -1,0 +1,4 @@
+const fs=require('node:fs'),path=require('node:path'),{spawnSync,execFileSync}=require('node:child_process');
+const env={...process.env};if(!env.PLAYWRIGHT_MODULE){try{env.PLAYWRIGHT_MODULE=require.resolve('playwright');}catch{if(process.platform==='win32'){try{const executable=execFileSync('where.exe',['pdftoppm'],{encoding:'utf8',windowsHide:true}).trim().split(/\r?\n/)[0],runtime=executable.replace(/\\dependencies\\.*$/,'');const modulePath=path.join(runtime,'dependencies/node/node_modules/playwright');if(fs.existsSync(modulePath))env.PLAYWRIGHT_MODULE=modulePath;}catch{}}}}
+if(!env.PLAYWRIGHT_MODULE){console.error('Installez Playwright et Chrome, ou précisez PLAYWRIGHT_MODULE.');process.exit(1);}
+const result=spawnSync(process.execPath,[path.join(__dirname,'tests/vue-browser-checks.cjs')],{stdio:'inherit',env,windowsHide:true});process.exit(result.status||0);

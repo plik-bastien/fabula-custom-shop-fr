@@ -1,0 +1,13 @@
+/* Publish Vue entry points without touching the live JSON store or local config.
+ * Each route has a real index.html, allowing FTP hosts without rewrite support. */
+const fs=require('node:fs'),path=require('node:path');
+const root=__dirname,dist=path.join(root,'dist'),html=fs.readFileSync(path.join(dist,'index.html'),'utf8');
+for(const route of ['forge','shop','shop-edit','catalogue','fiches','panier']){const dir=path.join(dist,route);fs.mkdirSync(dir,{recursive:true});fs.writeFileSync(path.join(dir,'index.html'),html.replace(/(["'])\.\/assets\//g,'$1../assets/'));}
+fs.mkdirSync(path.join(dist,'api/storage'),{recursive:true});for(const file of ['index.php','config.example.php'])fs.copyFileSync(path.join(root,'api',file),path.join(dist,'api',file));for(const file of ['.htaccess','index.php'])fs.copyFileSync(path.join(root,'api/storage',file),path.join(dist,'api/storage',file));
+if(fs.existsSync(path.join(root,'api/config.local.php'))&&!fs.existsSync(path.join(dist,'api/config.local.php')))fs.copyFileSync(path.join(root,'api/config.local.php'),path.join(dist,'api/config.local.php'));
+fs.copyFileSync(path.join(root,'deploy.htaccess'),path.join(dist,'.htaccess'));
+for(const [from,to] of [['README.md','README.md'],['FTP.md','LIRE-MOI.txt']])fs.copyFileSync(path.join(root,from),path.join(dist,to));fs.cpSync(path.join(root,'docs'),path.join(dist,'docs'),{recursive:true});
+for(const name of ['atelier-fabula.html','atelier-fabula-visuels.html','atelier-fabula-detaille.html','atelier-fabula-style-livre.html','essai-style-livre.html'])fs.writeFileSync(path.join(dist,name),html);
+const oldRoot=path.resolve(root,'../../output');if(fs.existsSync(path.resolve(root,'../../base-connaissances'))){fs.cpSync(dist,path.join(oldRoot,'atelier-fabula-ftp'),{recursive:true,filter:src=>!(/[/\\]api[/\\]storage[/\\].+\.(json|lock)$/.test(src))});for(const name of ['atelier-fabula.html','atelier-fabula-visuels.html','atelier-fabula-detaille.html','atelier-fabula-style-livre.html'])fs.writeFileSync(path.join(oldRoot,name),'<!doctype html><meta charset="utf-8"><title>L’Atelier Vue</title><h1>L’Atelier utilise désormais Vue et Vue Router</h1><p>Ouvrez l’application via le serveur PHP :</p><p><a href="http://127.0.0.1:4318/forge/">Ouvrir la forge</a></p><p>Dans le dossier du code : <code>npm start</code>. Sur votre hébergement : ouvrez <code>/forge/</code>, <code>/shop/#code</code> ou <code>/shop-edit/</code>.</p>');}
+if(fs.existsSync(path.join(dist,'tools/create-admin.php')))fs.unlinkSync(path.join(dist,'tools/create-admin.php'));
+console.log('Vue prêt pour FTP : '+dist+' — routes /forge/, /shop/#code et /shop-edit/');
