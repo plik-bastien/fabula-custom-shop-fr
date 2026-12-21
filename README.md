@@ -1,6 +1,6 @@
 # L’Atelier Fabula
 
-Forge d’équipements, catalogue illustré et boutiques de jeu pour Fabula Ultima. Interface en français, inspirée du livre. Les objets créés, boutiques et demandes d’achat sont enregistrés dans des fichiers JSON sur le serveur PHP.
+Forge d’équipements, catalogue illustré et boutiques de jeu pour Fabula Ultima. Interface en français, inspirée du livre. Les objets créés et les boutiques sont enregistrés dans des fichiers JSON sur le serveur PHP.
 
 ## Installer une première fois
 
@@ -46,11 +46,11 @@ Pour revenir en arrière : remettez les anciens fichiers du site et conservez le
 
 Le lien ressemble à `https://votre-site.fr/atelier/#boutique=boutique-…`. Copiez-le aux joueurs. Il ouvre uniquement cette boutique. Modifier puis republier la même boutique conserve son lien. Une nouvelle boutique obtient un autre identifiant. Le lien est public : il ne constitue pas un compte joueur ni une permission d’administration.
 
-## Panier et achats en jeu
+## Liste d’achat du joueur
 
-Le joueur ajoute les objets au panier, ajuste les quantités, renseigne son personnage et, s’il le souhaite, sa bourse. « Envoyer l’achat au MJ » enregistre une demande dans `achats.json`. Le serveur recalcule le prix depuis la boutique publiée.
+Le joueur ajoute les objets à sa liste, ajuste les quantités et peut indiquer son personnage. Le bouton **« Générer l’image de ma liste »** prépare un PNG au format des fiches du livre : visuel, nom et quantité, prix de la ligne, statistiques, effets, prix unitaire et total général.
 
-Le MJ retrouve les demandes dans « Créer une boutique » → « Demandes d’achat des joueurs », puis peut valider ou refuser. Le panier est propre au navigateur du joueur. Il n’y a pas de débit automatique d’une fiche de personnage, de stock commun, ni de paiement réel. Une modification des prix pendant les achats impose de recharger la boutique.
+La liste reste dans le navigateur du joueur et n’est pas envoyée au MJ ni enregistrée sur le serveur. Il n’y a pas de validation d’achat, de réservation de stock ni de débit de fiche de personnage. Le joueur télécharge simplement son image.
 
 ## Où sont les sauvegardes ?
 
@@ -58,7 +58,6 @@ Le MJ retrouve les demandes dans « Créer une boutique » → « Demandes d’a
 | --- | --- |
 | `api/storage/creations.json` | Objets créés avec la forge |
 | `api/storage/boutiques.json` | Nom, sélection et publication des boutiques |
-| `api/storage/achats.json` | Demandes d’achat et décisions du MJ |
 | `api/storage/*.backup.json` | Copie précédente avant une écriture |
 
 Ces fichiers apparaissent après les premières sauvegardes. Ils sont écrits sous verrou pour éviter que deux enregistrements se remplacent. Avec Apache, `.htaccess` bloque leur téléchargement direct ; les lectures utiles passent par l’API. Sur un autre serveur, bloquez également l’accès HTTP à `api/storage/` ou choisissez un `storage_dir` hors du dossier public dans `api/config.local.php`.

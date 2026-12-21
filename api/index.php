@@ -1,7 +1,6 @@
 <?php
 declare(strict_types=1);
-// Small, same-origin JSON API. Sessions protect MJ writes; player orders are
-// recalculated against the published shop, never against client-supplied prices.
+// Same-origin JSON API. Only MJ writes persist creations and published shops.
 ini_set('display_errors', '0');
 header('Content-Type: application/json; charset=utf-8');
 header('Cache-Control: no-store');
@@ -90,20 +89,5 @@ try {
  if($action==='shop'&&$method==='POST'){admin(true);$input=body();$entry=shop($input['shop']??[]);$requested=$input['published']??null;if($requested!==null&&!is_bool($requested))fail('Publication invalide.');
     mutate('boutiques',function($data)use(&$entry,$requested){if($requested===true&&str_starts_with($entry['id'],'draft-')){$ids=array_column($data['entries'],'id');do{$entry['id']='boutique-'.bin2hex(random_bytes(12));}while(in_array($entry['id'],$ids,true));}$old=null;foreach($data['entries'] as $e)if($e['id']===$entry['id'])$old=$e;$entry['published']=$requested??($old['published']??false);$entry['updatedAt']=gmdate('c');$data['entries']=array_values(array_filter($data['entries'],fn($e)=>$e['id']!==$entry['id']));$data['entries'][]=$entry;return $data;});reply(['shop'=>$entry]);}
  if($action==='shop'&&$method==='DELETE'){admin(true);$key=id($_GET['id']??null);mutate('boutiques',function($d)use($key){$d['entries']=array_values(array_filter($d['entries'],fn($e)=>$e['id']!==$key));return $d;});reply(['ok'=>true]);}
- if($action==='orders'&&$method==='GET'){admin();reply(readData('achats'));}
- if($action==='order'&&$method==='POST'){
-    $input=body();$key=id($input['shopId']??null);$selected=null;foreach(readData('boutiques')['entries'] as $s)if($s['id']===$key&&!empty($s['published']))$selected=$s;if(!$selected)fail('Boutique introuvable.',404);
-    if(($_SESSION['order_count']??0)>=30&&($_SESSION['order_since']??0)>time()-60)fail('Trop de demandes. Patientez une minute.',429);
-    if(($_SESSION['order_since']??0)<time()-60){$_SESSION['order_count']=0;$_SESSION['order_since']=time();}$_SESSION['order_count']=($_SESSION['order_count']??0)+1;
-    $cart=$input['cart']??null;if(!is_array($cart)||!count($cart)||count($cart)>350)fail('Panier invalide.');
-    $catalog=json_decode((string)file_get_contents(dirname(__DIR__).'/data/equipements.json'),true,64,JSON_THROW_ON_ERROR);$names=[];foreach($catalog['items'] as $item)$names[$item['id']]=$item['name'];$offers=[];foreach($selected['items'] as $item)$offers[$item['id']]=$item;
-    $lines=[];$total=0;$quantity=0;foreach($cart as $itemId=>$n){if(!isset($offers[$itemId])||!is_int($n)||$n<1||$n>99)fail('Article ou quantité invalide.');$item=$offers[$itemId];$name=$item['config']['name']??($names[$itemId]??null);if(!$name)fail('Article indisponible.');$sum=$item['price']*$n;$total+=$sum;$quantity+=$n;$lines[]=['id'=>$itemId,'name'=>$name,'quantity'=>$n,'unitPrice'=>$item['price'],'total'=>$sum];}
-    // Reject a cart calculated from an old shop version rather than silently charging a new price.
-    if(($input['expectedTotal']??null)!==$total)fail('Les prix ont changé. Rechargez la boutique avant de confirmer.',409);
-    $budget=$input['budget']??null;if($budget!==null&&(!is_int($budget)||$budget<$total||$budget>1000000000))fail('Bourse insuffisante ou invalide.');
-    $entry=['version'=>1,'id'=>'achat-'.bin2hex(random_bytes(8)),'shopId'=>$key,'shopName'=>$selected['name'],'player'=>text($input['player']??null,400),'quantity'=>$quantity,'total'=>$total,'lines'=>$lines,'budget'=>$budget,'balance'=>$budget===null?null:$budget-$total,'status'=>'À valider par le MJ','createdAt'=>gmdate('c')];
-    mutate('achats',function($data)use($entry){if(count($data['entries'])>=5000)fail('Le registre des achats est plein. Contactez le MJ.',503);$data['entries'][]=$entry;return $data;});reply(['order'=>$entry],201);
- }
- if($action==='order-status'&&$method==='POST'){admin(true);$input=body();$key=id($input['id']??null);$state=$input['status']??'';if(!in_array($state,['Validé par le MJ','Refusé par le MJ'],true))fail('Statut invalide.');$found=false;mutate('achats',function($data)use($key,$state,&$found){foreach($data['entries'] as &$e)if($e['id']===$key){$e['status']=$state;$e['reviewedAt']=gmdate('c');$found=true;}unset($e);return $data;});if(!$found)fail('Achat introuvable.',404);reply(['ok'=>true]);}
  fail('Action ou méthode inconnue.',404);
 } catch(Throwable $e) { fail('Erreur serveur. Vérifiez la configuration et les fichiers JSON.',500); }

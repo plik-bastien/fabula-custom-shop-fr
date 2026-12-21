@@ -19,8 +19,8 @@ Le site utilise des scripts JavaScript classiques, chargés dans un ordre explic
 | `shop.js` | Catalogue, recherche, filtres, conversion d’une référence en fiche exportable |
 | `server.js` | Client API, connexion MJ et synchronisation des créations |
 | `merchant-model.js` | Validation des données de boutique, panier, quantités et récapitulatif |
-| `merchants.js` | Assistant Nom → Objets → Publication ; vitrine et panier joueur ; demandes d’achat |
-| `api/index.php` | Sessions, accès MJ, JSON sur disque, publication et prix vérifiés des achats |
+| `merchants.js` | Assistant Nom → Objets → Publication ; vitrine et liste d’achat locale exportable en PNG |
+| `api/index.php` | Sessions, accès MJ, JSON sur disque, publication des boutiques |
 | `build.cjs`, `serve.cjs` | Préparation de `dist/` et aperçu local PHP |
 
 Ordre important : moteur → application → visuels/panier → client serveur → catalogue → modèle boutique → interface boutique. `FabulaServer.ready` et `FabulaShop.ready` évitent de lire les données avant leur chargement.
@@ -47,18 +47,18 @@ Dans le dossier de travail d’origine, le build maintient aussi les anciens che
 
 ## Persistance
 
-Le serveur est la référence pour les créations synchronisées, les boutiques et les demandes d’achat. Les fiches locales non synchronisées sont conservées et peuvent être envoyées au serveur. Les réussites et erreurs sont affichées séparément.
+Le serveur est la référence pour les créations synchronisées et les boutiques. Les fiches locales non synchronisées sont conservées et peuvent être envoyées au serveur. Les réussites et erreurs sont affichées séparément.
 
 PHP sérialise chaque mutation JSON avec un fichier `.lock`, écrit un fichier temporaire, garde la version précédente, puis remplace le JSON. Ne pas modifier les JSON par FTP pendant que des utilisateurs enregistrent : faire une sauvegarde et effectuer la maintenance au calme.
 
 Le code public est un identifiant aléatoire produit par `random_bytes`, enregistré dans le JSON et placé dans `#boutique=…`. Il ne contient pas la sélection encodée et ne donne aucun droit MJ. Une modification du contenu conserve l’identifiant.
 
-Les achats sont des demandes à valider. Le serveur ignore tout prix transmis par le joueur et calcule les lignes à partir de la boutique. Il rejette un total devenu obsolète. La bourse est déclarative : aucune fiche de personnage externe n’est liée.
+Le panier joueur est une liste locale. `shoppingList()` prépare des instantanés dont le nom contient la quantité et le prix correspond au sous-total ; les notes de la dernière ligne contiennent le total général, le nom de la boutique et, facultativement, le personnage. `FabulaCard.openItems` reçoit un titre d’aperçu et un nom de PNG. Aucun appel d’écriture serveur n’est effectué depuis cette liste.
 
 ## Tests
 
 `npm test` : moteur, bonus et modèle des boutiques. `npm run test:browser` : contrôles ciblés des menus, créations PV/PM, catalogue, visuels, puis parcours serveur complet.
 
-`server-checks.cjs` lance un vrai serveur PHP sur un port local libre, utilise un répertoire temporaire, ouvre des contextes MJ/joueur séparés et vérifie les fichiers JSON, le code public, les prix recalculés et la validation MJ. Il n’emploie pas la configuration privée de production.
+`server-checks.cjs` lance un vrai serveur PHP sur un port local libre, utilise un répertoire temporaire, ouvre des contextes MJ/joueur séparés et vérifie les fichiers JSON, le code public, les quantités et le PNG de la liste sans envoi au serveur. Il n’emploie pas la configuration privée de production.
 
 Les anciens scripts relatifs aux monstres et au loot sont conservés comme historique de travail mais ne sont pas chargés par le site ni inclus dans les tests de référence.

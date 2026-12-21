@@ -1,7 +1,7 @@
 'use strict';
 (function(){
 const icons=globalThis.FabulaBookIcons,dialog=$('itemImageDialog');
-let snapshots=[],filename='',previewUrl='',renderNumber=0,visualCallback=null;
+let snapshots=[],filename='',previewUrl='',renderNumber=0,visualCallback=null,imageOptions={};
 globalThis.FabulaCard={visualId:'',visualEffect:'none',visualColor:'',openItems,chooseIcon,attributes};
 function wrap(ctx,text,width){const lines=[];for(const paragraph of String(text||'').split('\n')){let line='';for(const word of paragraph.split(/\s+/)){const trial=line?line+' '+word:word;if(ctx.measureText(trial).width<=width){line=trial;continue;}if(line){lines.push(line);line='';}let piece='';for(const ch of word){if(piece&&ctx.measureText(piece+ch).width>width){lines.push(piece);piece='';}piece+=ch;}line=piece;}lines.push(line);}return lines;}
 function loadIcon(data){return new Promise((resolve,reject)=>{const img=new Image();img.onload=()=>resolve(img);img.onerror=()=>reject(Error('Impossible de charger le visuel du livre.'));img.src=data;});}
@@ -34,6 +34,7 @@ async function createImage(){const token=++renderNumber;if(!snapshots.length)ret
  if(previewUrl)URL.revokeObjectURL(previewUrl);previewUrl=URL.createObjectURL(blob);$('itemImagePreview').src=previewUrl;$('itemImagePreview').hidden=false;$('itemImagePreview').alt=snapshots.map(x=>x.name).join(' ; ');
  let offset=0;$('imageHotspots').replaceChildren();entries.forEach((entry,index)=>{const button=document.createElement('button');button.type='button';button.className='imageHotspot';button.dataset.visualIndex=index;button.dataset.visualId=selectedIcon(entry.x).id;button.dataset.visualEffect=FabulaVisuals.style(entry.x.config).effect;button.style.top=(offset/height*100)+'%';button.style.height=(entry.height/height*100)+'%';button.setAttribute('aria-label','Changer le visuel de '+entry.x.name);button.title='Changer le visuel de '+entry.x.name;button.onclick=()=>openPicker(index);$('imageHotspots').append(button);offset+=entry.height;});
  filename=snapshots.length>1?'panier-equipements.png':(snapshots[0].name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-zA-Z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,70)||'equipement')+'.png';
+ if(imageOptions.filename)filename=imageOptions.filename;
  $('downloadItemImage').disabled=false;$('imageStatus').textContent='Image prête · '+snapshots.length+' objet(s) · 1600 × '+height+' pixels.';
  }catch(error){if(token===renderNumber)$('imageStatus').textContent=error.message;}}
 function openPicker(index){chooseIcon(snapshots[index],(id,style)=>{Object.assign(snapshots[index].config,{visualId:id},style);if(visualCallback)visualCallback(index,id,style);createImage();});}
@@ -51,7 +52,7 @@ function chooseIcon(x,onSelect){
  $('visualColorInput').oninput=()=>{draft={effect:draft.effect==='none'?'custom':draft.effect,color:$('visualColorInput').value};redraw();};
  redraw();$('iconPickerDialog').showModal();const active=$('iconCarousel').querySelector('[aria-pressed="true"]')||$('iconCarousel').querySelector('.iconChoice');if(active){active.scrollIntoView({block:'nearest',inline:'center'});active.focus({preventScroll:true});}
 }
-function openItems(items,onVisualChange=null){snapshots=JSON.parse(JSON.stringify(items));if(!snapshots.length)return;visualCallback=onVisualChange;$('imageDialogTitle').textContent=snapshots.length>1?'Bandeaux du panier':'Bandeau de l’objet';$('imageHotspots').replaceChildren();if(!dialog.open)dialog.showModal();createImage();}
+function openItems(items,onVisualChange=null,options={}){imageOptions=options;snapshots=JSON.parse(JSON.stringify(items));if(!snapshots.length)return;visualCallback=onVisualChange;$('imageDialogTitle').textContent=options.title||(snapshots.length>1?'Bandeaux du panier':'Bandeau de l’objet');$('imageHotspots').replaceChildren();if(!dialog.open)dialog.showModal();createImage();}
 $('generateItemImage').onclick=()=>{const x=JSON.parse(JSON.stringify(current));x.config.visualId=FabulaCard.visualId||x.config.visualId;x.config.visualEffect=FabulaCard.visualEffect;x.config.visualColor=FabulaCard.visualColor;openItems([x],(_,id,style)=>{FabulaCard.visualId=id;FabulaCard.visualEffect=style.visualEffect;FabulaCard.visualColor=style.visualColor;});};
 $('chooseVisual').onclick=()=>chooseIcon(F.equipment(config()),(id,style)=>{FabulaCard.visualId=id;FabulaCard.visualEffect=style.visualEffect;FabulaCard.visualColor=style.visualColor;render();feedback('Visuel sélectionné : '+icons.find(i=>i.id===id).name);});
 $('closeIconPicker').onclick=()=>$('iconPickerDialog').close();

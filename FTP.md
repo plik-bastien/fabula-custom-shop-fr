@@ -18,7 +18,7 @@ Hébergement requis : PHP 8.1 ou plus récent, sessions PHP actives. Aucun SQL r
 4. Gardez le dossier serveur `api/storage/` et sa configuration : ne les supprimez pas et ne les remplacez pas par des fichiers vides.
 5. Rechargez avec Ctrl+F5.
 
-Les créations sont dans `api/storage/creations.json`, les boutiques dans `boutiques.json`, les achats à valider dans `achats.json`. Ils sont créés par PHP après les premiers enregistrements. Le site affiche explicitement les erreurs d’écriture.
+Les créations sont dans `api/storage/creations.json`, les boutiques dans `boutiques.json`. Ils sont créés par PHP après les premiers enregistrements. Le site affiche explicitement les erreurs d’écriture.
 
 ## Boutique en trois étapes
 
@@ -26,7 +26,7 @@ Les créations sont dans `api/storage/creations.json`, les boutiques dans `bouti
 2. Cocher les objets, avec recherche et filtres dans la présentation du catalogue.
 3. Publier, puis copier le lien `adresse-du-site/#boutique=code-unique`.
 
-Le code est créé et enregistré par le serveur. Modifier la boutique conserve son lien. Le panier joueur calcule les achats en zénits puis envoie une demande que le MJ peut valider. Aucun paiement réel ni débit automatique de fiche de personnage.
+Le code est créé et enregistré par le serveur. Modifier la boutique conserve son lien. Le joueur compose sa liste personnelle avec les quantités et génère un PNG formaté, avec les prix et le total. La liste reste locale : aucun envoi au MJ ni écriture de panier sur le serveur.
 
 ## Anciennes créations locales
 

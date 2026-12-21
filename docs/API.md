@@ -16,13 +16,10 @@ Toutes les routes sont relatives au site : `api/index.php?action=...`. Les répo
 | `shop&id=...` | GET | Public | Une boutique publiée uniquement |
 | `shop` | POST | MJ + CSRF | `{ "shop": { ... }, "published": true }` |
 | `shop&id=...` | DELETE | MJ + CSRF | Supprime la boutique ; le lien devient indisponible |
-| `orders` | GET | MJ | Liste des demandes d’achat |
-| `order` | POST | Public | Panier, personnage, total attendu et bourse facultative |
-| `order-status` | POST | MJ + CSRF | `{ "id": "achat-...", "status": "Validé par le MJ" }` ou « Refusé par le MJ » |
 
 Les écritures utilisent `Content-Type: application/json`. Les écritures MJ ajoutent `X-CSRF-Token` reçu à la connexion, et le cookie de session HTTP-only du même site. Il n’y a pas d’accès CORS interdomaines.
 
-Codes utiles : 400 données invalides, 401 connexion requise, 403 session/CSRF invalide, 404 boutique absente, 409 prix devenus obsolètes, 413 requête trop grande, 429 rythme excessif, 503 configuration ou stockage indisponible.
+Codes utiles : 400 données invalides, 401 connexion requise, 403 session/CSRF invalide, 404 boutique absente, 413 requête trop grande, 429 rythme excessif, 503 configuration ou stockage indisponible.
 
 ## Créations
 
@@ -86,19 +83,9 @@ Un brouillon client porte un identifiant `draft-...`. À sa première publicatio
 
 Les références de catalogue sont reliées au JSON public `data/equipements.json`. Les créations embarquent leur configuration dans la boutique : leur apparence et leur effet ne dépendent pas du carnet local d’un joueur.
 
-## Demandes d’achat
+## Liste d’achat
 
-```json
-{
-  "shopId": "boutique-0123456789abcdef01234567",
-  "player": "Barth",
-  "cart": { "s15-131-0": 2 },
-  "budget": 1000,
-  "expectedTotal": 300
-}
-```
-
-Le serveur vérifie que chaque objet figure dans la boutique, impose une quantité entière de 1 à 99, reprend le prix publié et recalcule le total. La bourse est facultative (`null`) et déclarative. Si le total attendu diffère du total actuel, l’API renvoie 409. Un achat réussi reçoit un identifiant `achat-...`, les lignes calculées, le total et le statut « À valider par le MJ » dans `achats.json`.
+La liste du joueur n’utilise aucune route d’écriture. Elle est conservée dans son navigateur, calculée depuis les prix de la boutique reçue et exportée en PNG. Seules les créations et boutiques sont persistées par l’API.
 
 ## Stockage et configuration
 
@@ -106,4 +93,4 @@ Le serveur vérifie que chaque objet figure dans la boutique, impose une quantit
 
 Pour les tests ou un déploiement administré, les variables d’environnement `FABULA_ADMIN_PASSWORD_HASH` et `FABULA_STORAGE_DIR` peuvent fournir ces valeurs lorsque la configuration locale ne les définit pas. Les tests emploient un dossier temporaire et un dossier de sessions PHP accessible en écriture.
 
-Chaque fichier JSON possède son verrou et une sauvegarde précédente. Les noms de fichiers sont fixés par le code ; un identifiant d’objet ne devient jamais un chemin disque. Les écritures remplacent un fichier complet sous verrou. La limite d’une boutique est de 350 références ; les prix sont des entiers de 0 à 1 000 000 z. Le registre d’achats accepte 5 000 demandes avant archivage manuel.
+Chaque fichier JSON possède son verrou et une sauvegarde précédente. Les noms de fichiers sont fixés par le code ; un identifiant d’objet ne devient jamais un chemin disque. Les écritures remplacent un fichier complet sous verrou. La limite d’une boutique est de 350 références ; les prix sont des entiers de 0 à 1 000 000 z.
