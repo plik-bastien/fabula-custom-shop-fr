@@ -9,11 +9,22 @@ Forge, catalogue illustré, fiches, panier d’images et boutiques partagées. T
 | `/forge/` | Créer des armes, armures, boucliers et accessoires |
 | `/shop/#boutique-…` | Afficher une boutique et préparer sa liste d’achat PNG |
 | `/shop-edit/` | Créer ou modifier une boutique en trois étapes |
+| `/boutiques/` | Retrouver, ouvrir et modifier les boutiques créées |
 | `/catalogue/` | Catalogue complet et filtres |
 | `/fiches/` | Objets créés et sauvegardés |
 | `/panier/` | Assembler plusieurs fiches dans une image |
 
 Le site fonctionne à la racine d’un domaine ou dans un sous-dossier : par exemple `/atelier/forge/`. Les liens de boutique pointent automatiquement vers `/atelier/shop/#code`. Les anciens liens `/#boutique=code` continuent d’ouvrir la boutique.
+
+## Menu latéral
+
+Le bouton « Menu » déplie ou replie la navigation à gauche. Chaque rubrique est dépliable :
+
+- **FORGE** : Créer des objets ; Voir mes objets créés.
+- **CATALOGUE** : Voir le catalogue complet.
+- **BOUTIQUES** : Créer les boutiques ; Voir mes boutiques.
+
+Le panier d’images reste accessible dans l’en-tête. Sur mobile, le menu s’ouvre par-dessus la page et se referme après le choix d’un lien.
 
 ## Installer une première fois
 

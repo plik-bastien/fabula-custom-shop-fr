@@ -6,4 +6,5 @@ import Collection from './views/Collection.vue';
 import Basket from './views/Basket.vue';
 import ShopEdit from './views/ShopEdit.vue';
 import Shop from './views/Shop.vue';
-export const router=createRouter({history:createWebHistory(BASE),routes:[{path:'/',redirect:to=>({path:to.hash?'/shop/':'/forge/',hash:to.hash})},{path:'/forge/',component:Forge},{path:'/catalogue/',component:Catalogue},{path:'/fiches/',component:Collection},{path:'/panier/',component:Basket},{path:'/shop-edit/',component:ShopEdit},{path:'/shop/',component:Shop},{path:'/:pathMatch(.*)*',redirect:'/forge/'}],scrollBehavior:()=>({top:0})});
+import ShopList from './views/ShopList.vue';
+export const router=createRouter({history:createWebHistory(BASE),routes:[{path:'/',redirect:to=>({path:to.hash?'/shop/':'/forge/',hash:to.hash})},{path:'/forge/',component:Forge},{path:'/catalogue/',component:Catalogue},{path:'/fiches/',component:Collection},{path:'/panier/',component:Basket},{path:'/shop-edit/',component:ShopEdit},{path:'/boutiques/',component:ShopList},{path:'/shop/',component:Shop},{path:'/:pathMatch(.*)*',redirect:'/forge/'}],scrollBehavior:()=>({top:0})});
