@@ -11,7 +11,7 @@ Aucun compte MJ et aucun mot de passe ne sont nécessaires. PHP 8.1 minimum est 
 
 ## Les adresses
 
-- `forge/` : création des objets.
+- `forge/` : liste des objets créés ; `forge/creer/` : formulaire de création. Transférer aussi ce sous-dossier.
 - `shop-edit/` : nom → choix des objets → publication.
 - `shop/#code-unique` : consultation d’une boutique et liste d’achat PNG.
 - `catalogue/`, `fiches/`, `panier/` : autres écrans de l’atelier.

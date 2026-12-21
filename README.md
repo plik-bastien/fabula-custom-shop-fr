@@ -6,25 +6,23 @@ Forge, catalogue illustré, fiches, panier d’images et boutiques partagées. T
 
 | Adresse | Utilisation |
 | --- | --- |
-| `/forge/` | Créer des armes, armures, boucliers et accessoires |
+| `/` | Accueil illustré sans menu, avec accès Forge, Catalogue et Boutiques |
+| `/forge/` | Mes objets créés, avec bandeau « Créer un objet » |
+| `/forge/creer/` | Formulaire de création des armes, armures, boucliers et accessoires |
 | `/shop/#boutique-…` | Afficher une boutique et préparer sa liste d’achat PNG |
 | `/shop-edit/` | Créer ou modifier une boutique en trois étapes |
 | `/boutiques/` | Retrouver, ouvrir et modifier les boutiques créées |
 | `/catalogue/` | Catalogue complet et filtres |
-| `/fiches/` | Objets créés et sauvegardés |
+| `/fiches/` | Ancienne adresse, conservée pour la liste des objets créés |
 | `/panier/` | Assembler plusieurs fiches dans une image |
 
 Le site fonctionne à la racine d’un domaine ou dans un sous-dossier : par exemple `/atelier/forge/`. Les liens de boutique pointent automatiquement vers `/atelier/shop/#code`. Les anciens liens `/#boutique=code` continuent d’ouvrir la boutique.
 
-## Menu latéral
+## Navigation
 
-Le bouton « Menu » déplie ou replie la navigation à gauche. Chaque rubrique est dépliable :
+L’accueil donne accès à trois espaces distincts : Forge, Catalogue et Boutiques, tous dans le même onglet. L’en-tête avec le menu et le raccourci « Pour imprimer » est retiré. Un fil d’Ariane commun indique « Accueil › section › page courante » ; les étapes précédentes sont cliquables et la page courante est signalée. Les rayons et l’impression des boutiques publiques reprennent la même présentation pour leur navigation locale.
 
-- **FORGE** : Créer des objets ; Voir mes objets créés.
-- **CATALOGUE** : Voir le catalogue complet.
-- **BOUTIQUES** : Créer les boutiques ; Voir mes boutiques.
-
-Le panier d’images reste accessible dans l’en-tête. Sur mobile, le menu s’ouvre par-dessus la page et se referme après le choix d’un lien.
+La forge démarre par les objets créés et le bouton « Créer un objet ». La création et la gestion des boutiques sont dans Boutiques. Les boutiques publiques conservent leur présentation indépendante.
 
 ## Installer une première fois
 
@@ -97,7 +95,7 @@ Cette liste reste dans le navigateur : **aucun envoi au MJ ni enregistrement du 
 - `api/storage/creations.json` : configurations des objets créés.
 - `api/storage/boutiques.json` : boutiques, objets sélectionnés et codes publics.
 - `*.backup.json` : version précédente avant écriture.
-- Le navigateur conserve aussi les fiches non synchronisées et les paniers locaux. « Envoyer mes fiches locales » dans Mes fiches permet de migrer les anciennes créations.
+- Le navigateur conserve aussi les fiches non synchronisées et les paniers locaux. Les boutons « Exporter » et « Importer » dans Mes objets créés permettent de transférer les créations via un fichier JSON.
 
 Le dépôt Git local est dans ce dossier. Aucun dépôt distant n’est configuré automatiquement. `dist/`, `node_modules/`, `public/` généré, les JSON serveur et `config.local.php` sont ignorés.
 
@@ -121,3 +119,5 @@ Les tests navigateur demandent Playwright et Chrome ; ils utilisent un vrai PHP 
 - [Installation FTP](FTP.md)
 
 Les règles de base, les options des Atlas et les améliorations maison sont distinguées dans les fiches. La présence d’un objet dans le catalogue n’active pas automatiquement une option de campagne.
+
+Dans Mes objets créés, « Modifier à la forge » ouvre la fiche avec son identifiant (`/forge/creer/?id=…`). « Enregistrer les modifications » met à jour la même entrée du JSON serveur, sans créer de doublon. Le bouton « Créer un objet » du bandeau démarre une nouvelle fiche.

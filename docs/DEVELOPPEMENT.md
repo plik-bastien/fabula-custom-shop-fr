@@ -13,7 +13,6 @@ L’application est une SPA Vue 3 construite avec Vite. Les versions exactes des
 | `src/views/Basket.vue` | Panier d’images, ordre des équipements et export PNG |
 | `src/views/ShopEdit.vue` | Assistant Nom → Sélection → Publication, clic réversible et colonne de droite |
 | `src/views/ShopList.vue` | Liste des boutiques, recherche, liens et modification via /shop-edit/?id=… |
-| `src/components/Sidebar.vue` | Navigation latérale en trois rubriques dépliables |
 | `src/views/Shop.vue` | Chargement par fragment, liste d’achat locale et PNG du joueur |
 | `src/components/EquipmentList.vue` | Présentation commune des équipements et colonnes par type |
 | `src/components/Filters.vue` | Accordéon Filtre réutilisable |
@@ -42,7 +41,7 @@ Les modales sont pilotées par l’état Vue. Le DOM des listes et formulaires e
 
 Vue Router utilise `createWebHistory`. Le chemin du dossier d’installation est dérivé du module d’entrée : il n’est pas nécessaire de recompiler spécialement pour `/atelier/`.
 
-Le paquet fournit `forge/index.html`, `shop/index.html`, `shop-edit/index.html`, `boutiques/index.html`, `catalogue/index.html`, `fiches/index.html` et `panier/index.html`. Les chemins de leurs ressources sont adaptés. Ces entrées permettent l’ouverture et le rafraîchissement directs des routes sur un hébergement FTP, même sans réécriture Apache.
+Le paquet fournit `forge/index.html`, `forge/creer/index.html`, `shop/index.html`, `shop-edit/index.html`, `boutiques/index.html`, `catalogue/index.html`, `fiches/index.html` et `panier/index.html`. Les chemins de leurs ressources sont adaptés. Ces entrées permettent l’ouverture et le rafraîchissement directs des routes sur un hébergement FTP, même sans réécriture Apache.
 
 Le fragment de `/shop/#boutique-…` sert seulement d’identifiant pour PHP. Le contenu n’est pas encodé dans le fragment. L’ancien format `/#boutique=…` reste reconnu. Le nom et le contenu d’une boutique peuvent changer sans changement de code.
 

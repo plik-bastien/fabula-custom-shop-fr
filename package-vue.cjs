@@ -2,7 +2,7 @@
  * Each route has a real index.html, allowing FTP hosts without rewrite support. */
 const fs=require('node:fs'),path=require('node:path');
 const root=__dirname,dist=path.join(root,'dist'),html=fs.readFileSync(path.join(dist,'index.html'),'utf8');
-for(const route of ['forge','shop','shop-edit','boutiques','catalogue','fiches','panier']){const dir=path.join(dist,route);fs.mkdirSync(dir,{recursive:true});fs.writeFileSync(path.join(dir,'index.html'),html.replace(/(["'])\.\/assets\//g,'$1../assets/'));}
+for(const route of ['forge','forge/creer','shop','shop-edit','boutiques','catalogue','fiches','panier']){const dir=path.join(dist,route);fs.mkdirSync(dir,{recursive:true});fs.writeFileSync(path.join(dir,'index.html'),html.replace(/(["'])\.\/assets\//g,'$1'+'../'.repeat(route.split('/').length)+'assets/'));}
 fs.mkdirSync(path.join(dist,'api/storage'),{recursive:true});for(const file of ['index.php','config.example.php'])fs.copyFileSync(path.join(root,'api',file),path.join(dist,'api',file));for(const file of ['.htaccess','index.php'])fs.copyFileSync(path.join(root,'api/storage',file),path.join(dist,'api/storage',file));
 if(fs.existsSync(path.join(root,'api/config.local.php'))&&!fs.existsSync(path.join(dist,'api/config.local.php')))fs.copyFileSync(path.join(root,'api/config.local.php'),path.join(dist,'api/config.local.php'));
 fs.copyFileSync(path.join(root,'deploy.htaccess'),path.join(dist,'.htaccess'));
