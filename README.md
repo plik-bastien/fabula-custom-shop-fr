@@ -121,3 +121,9 @@ Les tests navigateur demandent Playwright et Chrome ; ils utilisent un vrai PHP 
 Les règles de base, les options des Atlas et les améliorations maison sont distinguées dans les fiches. La présence d’un objet dans le catalogue n’active pas automatiquement une option de campagne.
 
 Dans Mes objets créés, « Modifier à la forge » ouvre la fiche avec son identifiant (`/forge/creer/?id=…`). « Enregistrer les modifications » met à jour la même entrée du JSON serveur, sans créer de doublon. Le bouton « Créer un objet » du bandeau démarre une nouvelle fiche.
+
+Les niveaux ne sont pas affichés sur les fiches ni dans les images. Le filtre de niveau utilise en interne la valeur d’origine de l’objet divisée par 60, arrondie au supérieur ; le prix de vente choisi par une boutique ne change pas ce calcul.
+
+Le filtre « Niveau maximum » conserve les objets dont le niveau minimum est inférieur ou égal au seuil choisi. Un champ vide affiche tous les niveaux. Ce filtre est disponible dans le catalogue, les objets créés, le choix des articles d’une boutique et les rayons de la boutique joueur. Il ne retire pas les objets déjà sélectionnés.
+
+Dans le Catalogue, dès que la sélection pour impression contient un objet, un bouton flottant en bas à droite affiche son nombre d’objets. Il ouvre la liste dans une fenêtre : retrait, ordre des fiches et « Afficher l’image » pour prévisualiser et télécharger le PNG. Cette sélection est conservée dans le navigateur.

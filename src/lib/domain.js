@@ -12,3 +12,5 @@ export function snapshot(x,index=0){const form=x.forms?.[index],item=clone({...x
 export function effectText(x){const parts=String(x.effect||'').split('◆');if(parts.length>1&&normalize(parts[0].trim())===normalize(x.category))parts.shift();return parts.join(' ◆ ').trim();}
 
 export function sourceTitle(item){if(item.creation||item.source?.id==='created')return 'Créations de la forge';return item.source?.title||(typeof item.source==='string'?item.source:'Source non précisée');}
+
+export function minimumLevel(item){return Number.isFinite(item.minimumLevel)?item.minimumLevel:Math.ceil(Number(item.price||0)/60);}
